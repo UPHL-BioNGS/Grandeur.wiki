@@ -1,30 +1,30 @@
-* Home
+* [Home](https://github.com/UPHL-BioNGS/Grandeur/wiki)
 * [Installation](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation)
   * [Nextflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#nextflow)
   * [Docker](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#docker)
   * [Singularity/Apptainer](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#singularity)
 
-* Usage
-  * Stadalone
-  * After PHOENIX or another workflow
-  * Phylogenetic analysis
+* [Usage](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE)
+  * [Stadalone](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#standalone)
+  * [After PHOENIX or another workflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#after-phoenix)
+  * [Phylogenetic analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
 
-* Subworkflows
-  * average_nucleotide_identity
-  * blobtools
-  * de_novo_alignment
-  * information
-  * kraken2
-  * krakenuniq
-  * min_hash_distance
-  * phylogenetic_analysis
-  * report
-  * test
+* [Subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows)
+  * [average_nucleotide_identity](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity)
+  * [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools)
+  * [de_novo_alignment](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment)
+  * [information](https://github.com/UPHL-BioNGS/Grandeur/wiki/information)
+  * [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2)
+  * [krakenuniq](https://github.com/UPHL-BioNGS/Grandeur/wiki/krakenuniq)
+  * [min_hash_distance](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance)
+  * [phylogenetic_analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/MSA)
+  * [report](https://github.com/UPHL-BioNGS/Grandeur/wiki/report)
+  * [test](https://github.com/UPHL-BioNGS/Grandeur/wiki/test)
 
-* User supplied reference files and databases (optional)
-  * blobtools
-  * mash
-  * fastani
-  * kraken2
+* [User supplied reference files and databases (optional)](https://github.com/UPHL-BioNGS/Grandeur/wiki/User-supplied-reference-files-and-databases)
+  * [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools_ref)
+  * [mash](https://github.com/UPHL-BioNGS/Grandeur/wiki/mash)
+  * [fastani](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastani)
+  * [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2_ref)
 
-* FAQ
+* [FAQ](https://github.com/UPHL-BioNGS/Grandeur/wiki/FAQ)
