@@ -4,10 +4,10 @@ Grandeur is a nextflow workflow primarily used to glean useful information (from
 
 We have created pages with further explanation that is (hopefully) helpful:
 
-Installing nextflow and its dependencies:
-- installing nextflow and java
-- installing singularity
-- installing docker
+[Installing nextflow and its dependencies](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation):
+- [nextflow and java](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#nextflow)
+- [docker](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#docker)
+- [singularity](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#singularity)
 
 Using Grandeur:
 - with PHOENIX (or another workflow)
