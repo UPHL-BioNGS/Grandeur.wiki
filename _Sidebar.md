@@ -8,6 +8,7 @@
   * [Stadalone](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#standalone)
   * [After PHOENIX or another workflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#after-phoenix)
   * [Phylogenetic analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
+  * [examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples)
 
 * [Subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows)
   * [average_nucleotide_identity](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity)
