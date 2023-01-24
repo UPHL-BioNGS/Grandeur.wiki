@@ -1,8 +1,8 @@
 * Home
-* Installation
-  * Nextflow and Java
-  * Docker
-  * Singularity/Apptainer
+* [Installation](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation)
+  * [Nextflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#nextflow)
+  * [Docker](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#docker)
+  * [Singularity/Apptainer](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#singularity)
 
 * Usage
   * Stadalone
