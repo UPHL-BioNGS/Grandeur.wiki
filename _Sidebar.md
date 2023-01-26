@@ -7,7 +7,7 @@
 * [Usage](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE)
   * [Stadalone](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#standalone)
   * [After PHOENIX or another workflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#after-phoenix)
-  * [Phylogenetic analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
+  * [Phylogenetic or Relatedness Analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/Phylogenetic-Analysis)
   * [examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples)
   * [using configs](https://github.com/UPHL-BioNGS/Grandeur/wiki/config-file)
 
