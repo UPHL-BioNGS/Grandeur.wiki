@@ -9,7 +9,7 @@
   * [After PHOENIX or another workflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#after-phoenix)
   * [Phylogenetic or Relatedness Analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/Phylogenetic-Analysis)
   * [examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples)
-  * [using configs](https://github.com/UPHL-BioNGS/Grandeur/wiki/config-file)
+  * [Using Config Files](https://github.com/UPHL-BioNGS/Grandeur/wiki/config-file)
 
 * [Subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows)
   * [average_nucleotide_identity](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity)
