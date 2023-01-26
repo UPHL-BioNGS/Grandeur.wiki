@@ -1,3 +1,71 @@
-# standalone
+Nextflow workflows are fairly portable in general. 
 
-# after PHOENIX
+Grandeur is a nextflow workflow should work on 
+1. local linux instances (as long as the cpu and memory is sufficient for the tools used)
+2. HPC environments
+3. cloud-based systems that support nextflow workflows (such as AWS)
+
+Grandeur is portable due to using containers for each process and requires either Docker or Singularity. 
+
+Grandeur can run as a standalone workflow and start from paired-end Illumina fastq files or on the contig/fasta files from other sources including
+- fasta/contig files from [PHOENIX](https://github.com/CDCgov/phoenix)
+- fasta files from [Donut Falls](https://github.com/UPHL-BioNGS/Donut_Falls)
+- fasta files downloaded from NCBI
+
+# Standalone
+
+## Paired-end fastq.gz (ending with 'fastq', 'fastq.gz', 'fq', or 'fq.gz') reads in a directory named 'directory/reads'
+(can be set in a config file with 'params.reads')
+```
+directory
+└── reads
+     └── *fastq.gz
+```
+
+Usage:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile docker --reads directory/reads
+```
+## From a sample sheet
+When using a sample sheet, Grandeur is expecting a csv file with columns 'sample', 'fastq_1', and 'fastq_2'. 
+
+- sample : value used in Grandeur for filenames
+- fastq_1 : forward read or read 1 of a paired-end fastq file
+- fastq_2 : reverse read or read 2 of a paired-end fastq file
+
+Example sample sheet:
+```
+sample,fastq_1,fastq_2
+SRR11725329,/home/eriny/sandbox/test_files/grandeur/reads/SRR11725329_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR11725329_2.fastq.gz
+SRR13643280,/home/eriny/sandbox/test_files/grandeur/reads/SRR13643280_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR13643280_2.fastq.gz
+SRR14436834,/home/eriny/sandbox/test_files/grandeur/reads/SRR14436834_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR14436834_2.fastq.gz
+SRR14634837,/home/eriny/sandbox/test_files/grandeur/reads/SRR14634837_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR14634837_2.fastq.gz
+SRR7738178,/home/eriny/sandbox/test_files/grandeur/reads/SRR7738178_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR7738178_2.fastq.gz
+SRR7889058,/home/eriny/sandbox/test_files/grandeur/reads/SRR7889058_1.fastq.gz,/home/eriny/sandbox/test_files/grandeur/reads/SRR7889058_2.fastq.gz
+```
+
+Usage:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.csv
+```
+
+# After PHOENIX
+
+[PHOENIX](https://github.com/CDCgov/phoenix/wiki/) is a nextflow workflow developed for the identification of known antimicrobial resistance (AMR) genes, and has the core features of _de novo_ alignment for contig file generation. The authors of Grandeur do not see any real benefit of running a new _de novo_ alignment on reads again, so the resultant contig/fasta files from PHOENIX can be used as input instead of fastq files.
+
+PHOENIX outputs contig files at X. These files can then be moved into the same directory.
+
+## Fasta files (ending with 'fa', 'fasta', or 'fna')
+(can be set in a config file with 'params.fastas')
+```
+directory
+└── fastas
+     └── *fasta
+```
+
+Usage:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile docker --fastas directory/fastas
+```
+
+This does essentially mean that any fasta file fed into Grandeur will attempt to go through the subworkflows and processes, so we request that users only post issues about using microbial sequence files. (Do not give Grandeur [Candida] auris files!)
