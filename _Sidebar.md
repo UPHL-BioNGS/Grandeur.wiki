@@ -19,7 +19,7 @@
   * [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2)
   * [krakenuniq](https://github.com/UPHL-BioNGS/Grandeur/wiki/krakenuniq)
   * [min_hash_distance](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance)
-  * [phylogenetic_analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/MSA)
+  * [phylogenetic_analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
   * [report](https://github.com/UPHL-BioNGS/Grandeur/wiki/report)
   * [test](https://github.com/UPHL-BioNGS/Grandeur/wiki/test)
 
