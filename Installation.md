@@ -8,7 +8,7 @@ To run Grandeur needs
 
 Other container managers may also work, but we are not as familiar with those and may not be able to troubleshoot issues.
 
-# Nextflow
+## Nextflow
 
 Nextflow has the most up-to-date installation instructions at https://www.nextflow.io/docs/latest/getstarted.html , but its something like
 
@@ -23,7 +23,7 @@ Java version 11+ is required for nextflow. More instructions are found here: htt
 sudo apt-get install openjdk-11-jdk
 ```
 
-# Docker
+## Docker
 
 Docker requires root access and instructions can be found here: https://docs.docker.com/desktop/install/linux-install/
 
@@ -39,7 +39,7 @@ sudo systemctl start docker
 
 Don't forget to follow the post-install instructions here: https://docs.docker.com/engine/install/linux-postinstall/
 
-# Singularity
+## Singularity
 
 Singularity installation instructions can be found here : https://docs.sylabs.io/guides/3.0/user-guide/installation.html
 
@@ -54,3 +54,10 @@ sudo yum update -y && \
     wget \
     squashfs-tools
 ```
+
+## Pulling the workflow with Nextflow (recommended)
+
+```bash
+nextflow pull UPHL-BioNGS/Grandeur
+```
+The end user can also just clone this github repository, and use your local path.
