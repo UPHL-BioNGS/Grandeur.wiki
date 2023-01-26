@@ -24,5 +24,6 @@ nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --fastas directory/fa
 ```
 
 ```bash
+# using singularity with params.msa = true and params.extras = false
 nextflow run UPHL-BioNGS/Grandeur -profile singularity,just_msa --fastas directory/fastas
 ```
