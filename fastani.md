@@ -16,5 +16,5 @@ Then set the `params.fastani_ref` parameter to your new compressed file and set 
 
 ```
 params.current_datasets = false
-params.fastani_ref = "/db/fastani_refs.tar.gz"
+params.fastani_ref = "/path/to/fastani_refs.tar.gz"
 ```
