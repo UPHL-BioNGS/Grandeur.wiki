@@ -69,3 +69,18 @@ nextflow run UPHL-BioNGS/Grandeur -profile docker --fastas directory/fastas
 ```
 
 This does essentially mean that any fasta file fed into Grandeur will attempt to go through the subworkflows and processes, so we request that users only post issues about using microbial sequence files. (Do not give Grandeur [Candida] auris files!)
+
+## Choosing the right profile
+For simplificity, Grandeur has some profiles which _should_ fit the majority of uses. The workflow is meant to work with containers and has basic profiles for both docker and singularity.
+
+### Choose a container manager
+- singularity : use singularity to manage containers
+- docker : use docker to manage containers
+
+## Choose the start and end point
+- msa                    : for multiple sequence alignment with roary (all inputs should be related) of input files
+- just_msa               : for multiple sequence alignment with roary (all inputs should be related) of input files, and turns off processes not directly used
+- uphl                   : the profile used at UPHL (is not intended to work on other systems)
+
+WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
+
