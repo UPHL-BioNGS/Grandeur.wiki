@@ -1,6 +1,16 @@
-Welcome to the Grandeur wiki! 
+# How To : Running Grandeur
 
-# The Problem
+Grandeur is a nextflow workflow for working with bacterial isolates in a public health setting.
+
+## Quickstart
+
+See [USAGE](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE) for more information and [Examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples) for examples.
+
+```
+nextflow run UPHL-BioNGS/Grandeur -profile docker --reads /path/to/reads/directory --fastas /path/to/fastas/directory 
+```
+
+## The Problem
 
 All "good" bioinformatic tools and workflows are trying to solve a problem. At UPHL, we ran into a problem that there was not a workflow that met our sequencing analysis needs for bacterial isolates. 
 
