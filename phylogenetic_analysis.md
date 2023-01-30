@@ -12,3 +12,5 @@ fastp --> A[other subworkflows]
 spades --> contigs
 contigs --> A
 ```
+
+Relevant params with their default values:
