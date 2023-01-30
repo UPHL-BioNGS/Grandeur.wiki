@@ -7,10 +7,18 @@ Downloading a blast database is not particularly complicated, but it does requir
 UPHL downloads the `ref_prok_rep_genomes` with the commands found in [Grandeur/bin/download_blast.sh]()
 
 ```bash
+mkdir blast_db 
+cd blast_db
 for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19
 do
     wget --continue --show-progress "https://ftp.ncbi.nlm.nih.gov/blast/db/v5/ref_prok_rep_genomes.$i.tar.gz"
     tar -xvf ref_prok_rep_genomes.$i.tar.gz
     rm ref_prok_rep_genomes.$i.tar.gz
 done
+```
+
+Then set the params.blast_db parameter to your new directory on the command line, or in a config file.
+
+```
+params.blast_db = '/path/to/blast_db'
 ```
