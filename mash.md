@@ -38,7 +38,7 @@ cat  ncbi_dataset/data/*/*.fna  | sed 's/ /_/g' | sed 's/,//g' > rep-genomes.fas
 mash sketch -i -p 20 rep-genomes.fasta -o rep-genomes
 ```
 
-Grandeur parses the output file from mash dist and is particular about genus and species being at the beginning of the id line (i.e. `${genus}_${species}_...`), so there may be compatibility issues with other mash references.
+Grandeur parses the output file from mash dist and is particular about genus and species being at the beginning of the id line (i.e. `> ${genus}_${species}_...`), so there may be compatibility issues with other mash references.
 
 More information about this and other RefSeq released can be found at [https://ftp.ncbi.nlm.nih.gov/refseq/release/release-notes/](https://ftp.ncbi.nlm.nih.gov/refseq/release/release-notes/).
 
