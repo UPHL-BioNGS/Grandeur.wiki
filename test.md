@@ -15,10 +15,11 @@ If the test profiles do not work, the SRA accession can be downloaded from the S
 
 Relevant params with their default values:
 ```
-params.sra_accessions = []
+params.sra_accessions      = []
+params.fasterqdump_options = ""
 
 # test0 and test1
-params.sra_accessions = ["SRR11725329", "SRR13643280", "SRR14436834", "SRR14634837", "SRR7738178", "SRR7889058"]
+params.sra_accessions      = ["SRR11725329", "SRR13643280", "SRR14436834", "SRR14634837", "SRR7738178", "SRR7889058"]
 # test2-5
-params.sra_accessions = ["SRR22314961", "SRR22314960", "SRR22314959", "SRR22314958" ]
+params.sra_accessions      = ["SRR22314961", "SRR22314960", "SRR22314959", "SRR22314958" ]
 ```
