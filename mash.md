@@ -2,10 +2,17 @@
 
 The mash reference file `/db/RefSeqSketchesDefaults.msh` found in the [staphb/mash:2.3](https://hub.docker.com/r/staphb/mash) Docker image is from RefSeq version 77. There is nothing particularity wrong about this file, but RefSeq version 216 came was released January 13, 2023. Over time, the names of organisms may change as well as species boundaries. RefSeq, however, continues to grow with each release, and it is not feasible to contain a current mash reference file in this repository or in a container for use. 
 
+## Downloading from Zenodo
+
 A more-current mash reference file prepared for Grandeur has been uploaded to [Zenodo](https://zenodo.org/record/7348463#.Y9galnbMJPY) and can be downloaded via a browser or from the command line with 
 
 ```bash
 wget https://zenodo.org/record/7348463/files/rep-genomes.msh
+```
+
+Then set the params.mash_db parameter to your new file on the command line or in a config file.
+```
+params.mash_db = "/path/to/rep-genomes.msh"
 ```
 
 This file was created with [mash](https://mash.readthedocs.io/en/latest/) and [datasets](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/) with [Grandeur/bin/new_mash_ref.sh](https://github.com/UPHL-BioNGS/Grandeur/tree/main/bin/new_mash_ref.sh)
