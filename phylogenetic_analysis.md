@@ -1,6 +1,6 @@
 # Phylogenetic analysis
 
-This workflow is mainly intended to be a reproducible workflow to help epidemiologists with their outbreak investigations in a research setting. This subworkflow is skipped by default because it does not skip or sort samples. Thus, all samples put into the workflow much be "similar enough" for downstream analysis. The default for "similar enough" is by each sample sharing at least 1,500 genes in their core genome. This threshold can be adjusted with `params.roary_min_genes`. 
+This workflow is mainly intended to be a reproducible workflow to help epidemiologists with their outbreak investigations in a research setting. This subworkflow is skipped by default because it does not skip or sort samples. Thus, all samples put into the workflow much be "similar enough" for downstream analysis. The default for "similar enough" is by each sample sharing at least 1,500 genes in their core genome. This threshold can be adjusted with `params.roary_min_genes`. Additionally, this workflow will not continue unless there are at least four genomes to compare. This is a requirement by IQTree2 and cannot be adjusted.
 
 ## Adding in top hits from FastANI
 
