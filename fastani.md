@@ -12,7 +12,7 @@ tar -czvf fastani_refs.tar.gz genomes/
 
 The script of how this is done for this repository can be found at [Grandeur/bin/new_fastani_ref.sh]()
 
-Then set the `params.fastani_ref` parameter to your new compressed file on the command line or in a config file and set `params.current_datasets` to `false`.
+Then set the `params.fastani_ref` parameter to your new compressed file and set `params.current_datasets` to `false` on the command line or in a config file.
 
 ```
 params.current_datasets = false
