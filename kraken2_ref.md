@@ -9,7 +9,7 @@ wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08gb_20221209.tar.gz
 tar -zxvf k2_standard_08gb_20221209.tar.gz
 ```
 
-Then set the `params.kraken2_db` parameter according on the command line, or in a config file.
+Then set the `params.kraken2_db` parameter to your new directory on the command line, or in a config file.
 ```bash
 params.kraken2_db = 'kraken2_db'
 ```
