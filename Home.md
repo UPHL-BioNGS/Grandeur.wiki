@@ -29,4 +29,6 @@ Grandeur is species-agnostic at its core, although certain organisms undergo som
 
 Grandeur includes a _de novo_ assembly workflow, but can also run on contig/fasta files generated from other workflows. Our most common files are those generated from PHOENIX, CDC's ARLN workflow, and DONUT FALLS, a UPHL-generated nanopore sequencing workflow.
 
+More information about using Grandeur and what its subworkflows do can be found in this Wiki.
+
 If you are running into bugs or other issues, please post in the [issues tracker](https://github.com/UPHL-BioNGS/Grandeur/issues).
