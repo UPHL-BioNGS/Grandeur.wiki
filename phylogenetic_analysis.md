@@ -1,16 +1,85 @@
-msa
+# Phylogenetic analysis
+
+This workflow is mainly intended to be a reproducible workflow to help epidemiologists with their outbreak investigations in a research setting. This subworkflow is skipped by default because it does not skip or sort samples. Thus, all samples put into the workflow much be "similar enough" for downstream analysis. The default for "similar enough" is by each sample sharing at least 1,500 genes in their core genome. This threshold can be adjusted with `params.roary_min_genes`. 
+
+## Adding in top hits from FastANI
+
+The default method is to include the top FastANI hit for each sample in the comparison of isolates. 
 
 ```mermaid
 ---
-de novo alignment
+Phylogenetic analysis with FastANI (default)
 ---
 flowchart LR
-fastq --> bbduk
-bbduk --> fastp
-fastp --> spades
-fastp --> A[other subworkflows]
-spades --> contigs
-contigs --> A
+A["contigs"] --> prokka
+C["FastANI top hits"] --> prokka
+prokka --> roary
+roary --> iqtree2
+roary --> B["snp-dists"]
+```
+Relevant params ('params.msa' has be set to 'true'):
+```
+params.extras                     = true
+params.fastani_include            = true
+params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
+params.iqtree2_outgroup           = ""
+params.msa                        = true
+params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
+params.roary_options              = ""
+params.roary_min_genes            = 1500
+params.snp_dists_options          = "-c"
 ```
 
-Relevant params with their default values:
+## Not adding in the top hits from FastANI
+
+Adding in the top hit from FastANI may introduce genomes into the analysis that inhibit the workflow from moving forward. This behavior can be disabled by setting `params.fastani_include` to `false`.
+
+```mermaid
+---
+Phylogenetic analysis without FastANI
+---
+flowchart LR
+A["contigs"] --> prokka
+prokka --> roary
+roary --> iqtree2
+roary --> B["snp-dists"]
+```
+Relevant params ('params.msa' and 'params.fastani_include' are changed from their default value):
+```
+params.extras                     = true
+params.fastani_include            = false
+params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
+params.iqtree2_outgroup           = ""
+params.msa                        = true
+params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
+params.roary_options              = ""
+params.roary_min_genes            = 1500
+params.snp_dists_options          = "-c"
+```
+
+## Excluding other processes
+
+Since this portion of the workflow is likely to have run after running the other portions of the workflow already, the other subworkflows can be skipped by setting `params.extras` to `false`. This will simplify the workflow to save time and computational resources.
+
+```mermaid
+---
+Phylogenetic analysis
+---
+flowchart LR
+A["contigs"] --> prokka
+prokka --> roary
+roary --> iqtree2
+roary --> B["snp-dists"]
+```
+
+Relevant params ('params.extras' and 'params.msa' are changed from their default values):
+```
+params.extras                     = false
+params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
+params.iqtree2_outgroup           = ""
+params.msa                        = true
+params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
+params.roary_options              = ""
+params.roary_min_genes            = 1500
+params.snp_dists_options          = "-c"
+```
