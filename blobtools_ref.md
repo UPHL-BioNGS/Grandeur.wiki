@@ -1,6 +1,6 @@
 # Downloading a blast database for Blobtools
 
-Containers and github repositories are not great places to store blast databases. As such, additional command line or downloading expertise is required for the optional Blobtools subworkflow. 
+Containers and github repositories are not great places to store blast databases. As such, additional command line or downloading expertise is required for the optional [Blobtools subworkflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools). 
 
 Downloading a blast database is not particularly complicated, but it does require some patience and a good internet connection. Blast databases can be downloaded via a web browser (such as chrome) from NCBI's blast database website : [ftp.ncbi.nlm.nih.gov/blast/db/](https://ftp.ncbi.nlm.nih.gov/blast/db/). The most common databases are `nt` (nucleotide) and `ref_prok_rep_genomes` (refseq prokaryotic genomes), with the latter being MUCH smaller in size, albeit not as complete (and what is in use at UPHL).
 
