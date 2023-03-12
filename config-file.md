@@ -7,7 +7,7 @@ To get a copy of a template config file with **every** editable parameter, run t
 nextflow run UPHL-BioNGS/Grandeur --config_file true
 ```
 
-This will create a config file named `edit_me.config` into the **End User**'s current directory. This file can be renamed and edited without altering the original workflow. The params in this file are all commented out, so that they **End User** can uncomment and edit the params as they will.
+This will create a config file named `edit_me.config` into the **End User**'s current directory. This file can be renamed and edited without altering the original workflow. The parameters (also known as params) in this file are all preceded by `//`, which indicates that they are not in use. The `//` must be removed for that line to be taken into consideration from the workflow.
 
 To use this config file during runtime, simply specify the config file with `-c` on the command line.
 
