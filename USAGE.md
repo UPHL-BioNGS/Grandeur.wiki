@@ -77,7 +77,7 @@ nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.cs
 
 [PHOENIX](https://github.com/CDCgov/phoenix/wiki/) is a nextflow workflow developed for the identification of known antimicrobial resistance (AMR) genes, and has the core features of _de novo_ alignment for contig file generation. The authors of Grandeur do not see any real benefit of running a new _de novo_ alignment on reads again, so the resultant contig/fasta files from PHOENIX can be used as input instead of fastq files.
 
-PHOENIX outputs contig files at X. These files can then be moved into the same directory.
+Copy the PHOENIX-generated contig files to a directory, and then specify that directory with '--fastas <directory to contig files>' or set 'params.fastas = <directory to contigs files>' in a config file.
 
 ## Fasta files (ending with 'fa', 'fasta', or 'fna')
 (can be set in a config file with 'params.fastas')
