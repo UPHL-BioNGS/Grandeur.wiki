@@ -4,6 +4,11 @@ Nextflow workflows are fairly portable in general due to using containers for ea
 
 Installation is covered on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation).
 
+Grandeur can run as a standalone workflow and start from paired-end Illumina fastq files or on the contig/fasta files from other sources including
+- fasta/contig files from [PHOENIX](https://github.com/CDCgov/phoenix)
+- fasta files from [Donut Falls](https://github.com/UPHL-BioNGS/Donut_Falls)
+- fasta files downloaded from NCBI
+
 We have created some examples for typical use-cases on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples). We welcome additional suggestions to this page, and communications with us may be anonymized and used to augment this wiki.
 
 ## Choosing the right profile
@@ -31,10 +36,7 @@ WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e.
 WARNING : "Grandeur" will automatically grab any fastq files in `workflow.launchDir + '/reads'`, fasta files in `workflow.launchDir + '/fastas'`, and gff files in `workflow.launchDir + '/gff'`. This is a **feature** of the workflow.
 
 
-Grandeur can run as a standalone workflow and start from paired-end Illumina fastq files or on the contig/fasta files from other sources including
-- fasta/contig files from [PHOENIX](https://github.com/CDCgov/phoenix)
-- fasta files from [Donut Falls](https://github.com/UPHL-BioNGS/Donut_Falls)
-- fasta files downloaded from NCBI
+
 
 # Standalone
 
