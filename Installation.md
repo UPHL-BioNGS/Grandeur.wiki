@@ -1,8 +1,8 @@
 # Installation
 
-Grandeur uses containers to manage the tools used in its processes. This simplifies things for the end user. 
+Grandeur uses containers to manage the tools used in its processes. This simplifies things for the end user (we promise). 
 
-To run Grandeur needs
+Grandeur needs
 - nextflow (and nextflow's dependencies such as java and git)
 - singularity or docker
 
@@ -10,7 +10,7 @@ Other container managers may also work, but we are not as familiar with those an
 
 ## Nextflow
 
-Nextflow has the most up-to-date installation instructions at https://www.nextflow.io/docs/latest/getstarted.html , but its something like
+Nextflow has the most up-to-date installation instructions at https://www.nextflow.io/docs/latest/getstarted.html, but it is something like
 
 ```bash
 wget -qO- https://get.nextflow.io | bash 
@@ -60,4 +60,20 @@ sudo yum update -y && \
 ```bash
 nextflow pull UPHL-BioNGS/Grandeur
 ```
+
+## Cloning this repo
 The end user can also just clone this github repository, and use your local path.
+
+```bash
+# cloning this repo
+git clone https://github.com/UPHL-BioNGS/Grandeur.git
+# enabling easy updating
+cd Grandeur && git init
+# updating Grandeur (while in Grandeur's root directory)
+git pull
+```
+
+Nextflow can then run this workflow from the cloned repository.
+```bash
+nextflow run <path to cloned repo>/Grandeur -profile singularity --reads <directory of reads>
+```
