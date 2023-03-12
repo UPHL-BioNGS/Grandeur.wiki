@@ -1,6 +1,6 @@
 # blobtools subworkflow
 
-The blobtools subworkflow is an optional workflow that requires a blast databases. Instructions on how to download a blast database can be found [here](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools_ref).
+[Blobtools](https://blobtools.readme.io/docs) is a useful tool for identification of possible inter-species contamination. The blobtools subworkflow is an optional workflow that requires a blast databases. Instructions on how to download a blast database can be found on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools_ref).
 
 ```mermaid
 ---
