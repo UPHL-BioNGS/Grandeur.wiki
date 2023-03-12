@@ -13,10 +13,18 @@ For simplificity, Grandeur has some profiles which _should_ fit the majority of 
 - singularity : use singularity to manage containers
 - docker : use docker to manage containers
 
+### Test profiles
+All test profiles download reads from SRA accessions with [fasterq-dump](https://github.com/ncbi/sra-tools/wiki/HowTo:-fasterq-dump). As such, if fasterq-dump fails due to authentication issues, the entire workflow will fail. Most information about the test subworkflow can be found on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/test).
+
+Selected test profiles:
+- test0 : default values for fastq files
+- test2 : default phylogenetic analysis
+
 ### Phylogenetic analysis and other profiles
 - msa                    : for multiple sequence alignment with roary (all inputs should be related) of input files
 - just_msa               : for multiple sequence alignment with roary (all inputs should be related) of input files, and turns off processes not directly used
 - uphl                   : the profile used at UPHL (is not intended to work on other systems)
+
 
 WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
 
