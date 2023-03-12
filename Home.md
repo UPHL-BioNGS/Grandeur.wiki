@@ -1,4 +1,4 @@
-# How To : Running Grandeur
+# Running Grandeur
 
 Grandeur is a nextflow workflow for working with bacterial isolates in a public health setting.
 
@@ -27,19 +27,14 @@ We also needed something to assist our local epidemiologists in outbreak investi
 
 Grandeur is species-agnostic at its core, although certain organisms undergo some species-specific processes. Future directions include speciation of unknown isolates. Our initial testing seemed promising, but we have not tested this use enough to make it widely available.
 
-Grandeur includes a _de novo_ assembly workflow, but can also run on contig/fasta files generated from other workflows. Our most common files are those generated from PHOENIX, CDC's ARLN workflow, and DONUT FALLS, a UPHL-generated nanopore sequencing workflow.
+Grandeur includes a _de novo_ assembly workflow, but can also run on contig/fasta files generated from other workflows. Our most common files are those generated from [PHOENIX](https://github.com/CDCgov/phoenix), CDC's ARLN workflow, and [DONUT FALLS](https://github.com/UPHL-BioNGS/Donut_Falls), a UPHL-generated nanopore sequencing workflow.
 
 More information about using Grandeur and what its subworkflows do can be found in this Wiki.
 
 If you are running into bugs or other issues, please post in the [issues tracker](https://github.com/UPHL-BioNGS/Grandeur/issues).
 
 ## Final file structure
-## The directory where the results will be located
 A directory will produce files at `'grandeur'` in where the command was inputted, but this can also be adjusted with 'params.outdir' or '--outdir'.
-
-<details>
-   <summary>Final file tree after running grandeur.nf</summary>
-
 ```
 grandeur/
 ├── aligned
@@ -407,4 +402,3 @@ grandeur/
     ├── sample.summary.txt
     └── grandeur_summary.txt                # a table with a summary from all the serotyping and QC tools
 ```
-</details>
