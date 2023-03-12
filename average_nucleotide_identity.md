@@ -3,9 +3,9 @@
 One of the limiting factors of using FastANI is a requirement to use some sort of reference sequence. There are millions of bacterial genomes, however, and the definitions of a species is constantly being adjusted. To maintain a balance between stability and being up-to-date, Grandeur has three options in supplying references for FastANI.
 
 ## Option 1: 'params.current_datasets = true' (default)
-Multiple processes in Grandeur have some sort of speciation aspect, including Mash, Blobtools (optional), and Kraken2 (optional). The results from these processes are used to create a list of genomes to download from NCBI, which is then combined with a list of genomes to always include into a master list of genomes to download. The genomes in this master list are then downloaded during the workflow and used as the reference in FastANI.
+Multiple processes in Grandeur have some sort of speciation aspect, including [mash](https://github.com/marbl/Mash), [blobtools](https://blobtools.readme.io/docs) (optional), and [kraken2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI, which is then combined with a list of genomes to always include into a master list of genomes to download. The genomes in this master list are then downloaded during the workflow and used as the reference in [fastani](https://github.com/ParBLiSS/FastANI).
 
-The default list of genomes to always include 170 genomes that have been relevant to sequencing at UPHL, and may include more than or not enough genomes for the purposes of the **End User**. The **End User** can supply an alternative list with 'params.genome_references' with the format being a tab delimited file like the following:
+The default list of genomes to always include the genomes listed in [assets/genomes.txt](https://github.com/UPHL-BioNGS/Grandeur/blob/main/assets/genomes.txt) that have been relevant to sequencing at UPHL, and may include more than or not enough genomes for the purposes of the **End User**. The **End User** can supply an alternative list with 'params.genome_references' with the format being a tab delimited file like the following:
 ```
 Accession	Species_genus
 GCF_008632635.1	Acinetobacter_baumannii
