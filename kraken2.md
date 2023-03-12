@@ -12,3 +12,9 @@ fastq --> kraken2
 A[fastas or contigs] --> kraken2
 database --> kraken2
 ```
+
+## Relevant params with their default values:
+```
+params.kraken2_db                 = ""
+params.kraken2_options            = ""
+```
