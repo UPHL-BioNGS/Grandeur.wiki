@@ -1,10 +1,10 @@
 ## Frequently Asked Questions (aka FAQ)
 ### What do I do if I encounter an error?
 
-**TELL ME ABOUT IT!!!**
+**TELL US ABOUT IT!!!**
 * [Github issue](https://github.com/UPHL-BioNGS/Grandeur/issues)
-* [Email me](eriny@utah.gov)
-* Send me a message on slack
+* [Email Erin](eriny@utah.gov)
+* Send Erin a message on slack
 
 Be sure to include the command used, what config file was used, and what the **nextflow** error was.
 
@@ -27,32 +27,12 @@ nextflow run UPHL-BioNGS/Grandeur -profile singularity -c <path to user edited c
 
 There are three test profiles for "Grandeur", they download reads from the SRA using the [sra-toolkit](https://hpc.nih.gov/apps/sratoolkit.html). 
 
-- `test` downloads six samples from the SRA to run through the workflow with default settings
+- `test0` downloads six samples from the SRA to run through the workflow with default settings
 - `test1` uses those same samples, but does not download genomes from NCBI
 - `test2` downloads some CRPA and creates a multiple sequence alignment
 
 ```
 nextflow run UPHL-BioNGS/Grandeur -profile test,singularity
-```
-
-There are also 6 genomes from NCBI genome that are in this repository under data/fasta:
-- [GCF_000005845.2_ASM584v2](https://www.ncbi.nlm.nih.gov/assembly/GCF_000005845.2/) : _Escherichia coli_
-- [GCF_000006925.2_ASM692v2](https://www.ncbi.nlm.nih.gov/assembly/GCF_000006925.2/) : _Shigella flexneri_
-- [GCF_000006945.2_ASM694v2](https://www.ncbi.nlm.nih.gov/assembly/GCF_000006945.2/) : _Salmonella enterica_
-- [GCF_000240185.1_ASM24018v2](https://www.ncbi.nlm.nih.gov/assembly/GCF_000240185.1/) : _Klebsiella pneumoniae_
-- [GCF_008632635.1_ASM863263v1](https://www.ncbi.nlm.nih.gov/assembly/GCF_008632635.1/) : _Acinetobacter baumannii_
-- [GCF_900475405.1_44087_C01](https://www.ncbi.nlm.nih.gov/assembly/GCF_900475405.1/) : _Stenotrophomonas maltophilia_
-
-And then run with
-```
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas data/fasta
-```
-
-The directory `data/msa` contains one gff file and 6 fasta files of _Stenotrophomonas maltophilia_ that can be used to test multiple sequence alignment. A resulting treefile ([iqtree.treefile](./data/msa/iqtree.treefile)), snp_matrix ([snp_matrix.txt](./data/msa/snp_matrix.txt)), and roary summary file ([summary_statistics.txt](./data/msa/summary_statistics.txt)) are included for comparison.
-
-Testing creating a phylogenetic tree from a core gene comparison:
-```
-nextflow run UPHL-BioNGS/Grandeur -profile singularity,just_msa --fastas data/msa --gff data/msa --iqtree2_outgroup GCF_900475405.1_44087_C01_genomic
 ```
 
 ### How do I turn processes off?
@@ -65,7 +45,7 @@ Prior versions allowed more flexibility about which analyses were run. This was 
 
 ### What about CLIA validation?
 
-At UPHL, we use this workflow to determine the serotype of Salmonella and E. coli under CLIA. Therefore, all containers with their versions are explicitly selected if available, and any updates to this repo will come with a version change. In future endevours, we hope to use this workflow for organism identification and AMR gene identification.
+At UPHL, we use this workflow to determine the serotype of Salmonella and E. coli under CLIA. Therefore, all containers with their versions are explicitly selected if available, and any updates to this repo will come with a version change. In future endeavors, we hope to use this workflow for organism identification and AMR gene identification.
 
 The CLIA officer of the **End User** may request additional locks be put in place, like having all of the containers specified. If additional help is needed, please [submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues) or [Email me](eriny@utah.gov).
 
@@ -91,22 +71,6 @@ As of the time of writing this README, reference-based alignment of SARS-CoV-2 i
 ### What is genome_sizes.json used for?
 [genome_sizes.json](./configs/genome_sizes.json) has a list of commonly sequenced organisms and the approximate expected genome size for each organism. This is only used for the "cg-pipeline" process to estimate coverage. A file from the **End User** can be used instead and specified with `params.genome_sizes`.
 
-### Can I create my custom FastANI database?
-
-The default of "Grandeur" is to use the most current genomes from NCBI. This is mainly due to email chains relating to old organism names. There is a defined list of genomes included in "Grandeur", but the **End User** can create their own custom FastANI reference.
-
-Things to consider:
-- fastas need to be names $genus_$species_$id.fna
-- fasta headers should have spaces replaced with '_'
-- fastas should be a directory called genomes (depth = 1)
-- the genomes directory should be compressed using tar (`tar -czvf fastani_refs.tar.gz genomes/`)
-
-The config file lines for the above example (can be copied and pasted into a config file):
-```
-params.fastani_ref = "fastani_refs.tar.gz"
-params.current_datasets = false
-```
-
 ### How do I cite this workflow?
 
 This workflow stands on the shoulders of giants. As such, please cite the individual tools that were useful for your manuscript so that those developers can continue to get funding. They are listed above. Mentioning this workflow in the text as "The Grandeur workflow v.VERSION (www.github.com/UPHL-BioNGS/Grandeur)" is good enough for [@erinyoung](https://github.com/erinyoung)'s ego.
@@ -117,7 +81,7 @@ No. If there is interest in this feature, please contribute to the conversation 
 
 ### Can I re-use files?
 
-Yes. The main use-case at UPHL is to run "Grandeur" per seqeuncing run, which is variety of different organisms. Samples involved in outbreaks are generally spread over multiple runs.
+Yes. The main use-case at UPHL is to run "Grandeur" per sequencing run, which is variety of different organisms. Samples involved in outbreaks are generally spread over multiple runs.
 
 The process at UPHL goes as follows:
 1) Run "Grandeur" on all the paired-end sequencing reads from a MiSeq run to get fasta files (located at `/grandeur/contigs`) with the `uphl` profile
