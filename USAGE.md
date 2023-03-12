@@ -1,11 +1,27 @@
-Nextflow workflows are fairly portable in general. 
+# Usage
 
-Grandeur is a nextflow workflow should work on 
-1. local linux instances (as long as the cpu and memory is sufficient for the tools used)
-2. HPC environments
-3. cloud-based systems that support nextflow workflows (such as AWS)
+Nextflow workflows are fairly portable in general due to using containers for each process and requires either Docker or Singularity. 
 
-Grandeur is portable due to using containers for each process and requires either Docker or Singularity. 
+Installation is covered on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation).
+
+We have created some examples for typical use-cases on a different [wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples). We welcome additional suggestions to this page, and communications with us may be anonymized and used to augment this wiki.
+
+## Choosing the right profile
+For simplificity, Grandeur has some profiles which _should_ fit the majority of uses. The workflow is meant to work with containers and has basic profiles for both docker and singularity.
+
+### Choose a container manager
+- singularity : use singularity to manage containers
+- docker : use docker to manage containers
+
+### Phylogenetic analysis and other profiles
+- msa                    : for multiple sequence alignment with roary (all inputs should be related) of input files
+- just_msa               : for multiple sequence alignment with roary (all inputs should be related) of input files, and turns off processes not directly used
+- uphl                   : the profile used at UPHL (is not intended to work on other systems)
+
+WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
+
+WARNING : "Grandeur" will automatically grab any fastq files in `workflow.launchDir + '/reads'`, fasta files in `workflow.launchDir + '/fastas'`, and gff files in `workflow.launchDir + '/gff'`. This is a **feature** of the workflow.
+
 
 Grandeur can run as a standalone workflow and start from paired-end Illumina fastq files or on the contig/fasta files from other sources including
 - fasta/contig files from [PHOENIX](https://github.com/CDCgov/phoenix)
@@ -70,18 +86,24 @@ nextflow run UPHL-BioNGS/Grandeur -profile docker --fastas directory/fastas
 
 This does essentially mean that any fasta file fed into Grandeur will attempt to go through the subworkflows and processes, so we request that users only post issues about using microbial sequence files. (Do not give Grandeur [Candida] auris files!)
 
-## Choosing the right profile
-For simplificity, Grandeur has some profiles which _should_ fit the majority of uses. The workflow is meant to work with containers and has basic profiles for both docker and singularity.
+## Computational environments
 
-### Choose a container manager
-- singularity : use singularity to manage containers
-- docker : use docker to manage containers
+Grandeur is a nextflow workflow should work on 
+1. local linux instances (as long as the cpu and memory is sufficient for the tools used)
+2. HPC environments
+3. cloud-based systems that support nextflow workflows (such as AWS)
 
-## Choose the start and end point
-- msa                    : for multiple sequence alignment with roary (all inputs should be related) of input files
-- just_msa               : for multiple sequence alignment with roary (all inputs should be related) of input files, and turns off processes not directly used
-- uphl                   : the profile used at UPHL (is not intended to work on other systems)
+Each of these environments may need inputs from the user. 
 
-WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
+More information can be found in [Nextflow](https://www.nextflow.io/docs/latest/index.html)'s documentation. A highlighted list of pages that may be useful includes:
+- information about setting an executor : [https://www.nextflow.io/docs/latest/executor.html](https://www.nextflow.io/docs/latest/executor.html)
+- tips for hpc users : [https://www.nextflow.io/blog/2021/5_tips_for_hpc_users.html](https://www.nextflow.io/blog/2021/5_tips_for_hpc_users.html)
+- using nextflow in AWS cloud : [https://www.nextflow.io/docs/latest/awscloud.html](https://www.nextflow.io/docs/latest/awscloud.html#)
 
-WARNING : "Grandeur" will automatically grab any fastq files in `workflow.launchDir + '/reads'`, fasta files in `workflow.launchDir + '/fastas'`, and gff files in `workflow.launchDir + '/gff'`. This is a **feature** of the workflow.
+To get a copy of an editable config file with many of the params needed for some of these options can be obtained with the following command:
+```bash
+nextflow run UPHL-BioNGS/Grandeur --config_file true
+```
+
+More information about config files can be found on a different page of [this wiki](https://github.com/UPHL-BioNGS/Grandeur/wiki/config-file).
+
