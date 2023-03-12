@@ -1,53 +1,160 @@
 # Example Usage
 
-## On the command line
-Here are some common use-cases and what command line usage would look like
+There are a lot of ways to use Grandeur, and sometimes the documentation is too much to read through. As such, we have collected some use-cases and how to run Grandeur with those options on both the command line and with a config file.
 
+## Default workflow from fastq files in a directory using singularity
+### Command line:
 ```bash
-# fresh reads after a MiSeq run completes
-
-# reads went through PHOENIX, and now the contig files are going to go through Grandeur
-
-# just de novo alignment on fastq files
-
-# msa
-
-
-```
-
-## In the config file
-
-```bash
-nextflow run UPHL-BioNGS/Grandeur -c config_file
-```
-
-Config file 1: fresh reads after a MiSeq run using Singularity
-```
-```
-
-Config file 2: fasta files using Docker
-```
-```
-
-## Examples of command line usage
-Phew! With all of that out of the way, what does it look like on the command line?
-
-```
-# vanilla (uses refseq 77 with mash, downloads genomes from NCBI)
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
 
-# without downloading genomes from NCBI (uses refseq 77 with mash)
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --read reads --current_datasets false
-
-# running on a collection of fastq files and fasta files that will be placed in a phylogenetic tree
-# (will download genomes from NCBI and add the FastANI top hit to tree building)
-nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --reads reads --fastas fastas
-
-# only wanting to create a tree for some fastas
-nextflow run UPHL-BioNGS/Grandeur -profile singularity,just_msa --fasta fastas --iqtree2_outgroup outgroup
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-
-Config file 3: relatedness without any of the fastani matches
+## Default workflow from fastq files using a sample sheet and singularity
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
 ```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+
+## Default workflow from fasta files using docker
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## Default workflow from fastq and fasta files using singularity
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## running on a collection of fastq files and fasta files that will be placed in a phylogenetic tree
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## running on a collection of fasta files with a known outgroup that will be placed in a phylogenetic tree
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## Using a Kraken2 database using docker
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## Using a custom mash reference and Kraken2 database using singularity
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## Using a custom fastani reference in phylogenetic analysis using docker
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## only wanting to create a tree for some fastas
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+## without downloading genomes from NCBI (uses refseq 77 with mash)
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --read <path to reads>
+```
+### Config file:
+
+sample.config
+```
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
