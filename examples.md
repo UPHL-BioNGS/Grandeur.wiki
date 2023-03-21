@@ -270,3 +270,25 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
+
+## Changing where the final files are using a sample sheet and singularity
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --outdir new_directory
+```
+### Config file:
+
+sample.config
+```
+params.sample_sheet             = 'sampleSheet.csv'
+params.outdir                   = 'new_directory'
+singularity.enabled             = true
+singularity.autoMounts          = true
+singularity.runOptions          = ''
+singularity.engineOptions       = ''
+singularity.cacheDir            = ''
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
