@@ -7,7 +7,7 @@ Grandeur is a nextflow workflow for working with bacterial isolates in a public 
 See [USAGE](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE) for more information and [Examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples) for examples.
 
 ```
-nextflow run UPHL-BioNGS/Grandeur -profile docker --reads /path/to/reads/directory --fastas /path/to/fastas/directory 
+nextflow run UPHL-BioNGS/Grandeur -profile docker --reads /path/to/reads/directory --fastas /path/to/fastas/directory --outdir /path/to/where/results/will/be/copied
 ```
 
 ## The Problem
@@ -32,6 +32,72 @@ Grandeur includes a _de novo_ assembly workflow, but can also run on contig/fast
 More information about using Grandeur and what its subworkflows do can be found in this Wiki.
 
 If you are running into bugs or other issues, please post in the [issues tracker](https://github.com/UPHL-BioNGS/Grandeur/issues).
+
+## All parameters and their default values
+```
+#// results and resource params
+params.outdir                     = "grandeur"
+params.maxcpus                    = 12
+params.medcpus                    = 4
+params.minimum_reads              = 10000
+
+#// input channels
+params.reads                      = workflow.launchDir + "/reads"
+params.fastas                     = workflow.launchDir + "/fastas"
+params.gff                        = workflow.launchDir + "/gff"
+params.sample_sheet               = ""
+
+#// external files (optional)
+params.kraken2_db                 = ""
+params.blast_db                   = ""
+params.mash_db                    = ""
+params.fastani_ref                = workflow.projectDir + "/db/fastani_refs.tar.gz"
+params.genome_sizes               = workflow.projectDir + "/assets/genome_sizes.json"
+params.genome_references          = workflow.projectDir + "/assets/genomes.txt"
+
+#// for testing
+params.sra_accessions             = []
+
+#// tool-specific command line options
+params.amrfinderplus_options      = ""
+params.bbduk_options              = "k=31 hdist=1"
+params.bbmap_options              = ""
+params.blast_db_type              = "nt"
+params.blastn_options             = "-max_target_seqs 10 -max_hsps 1 -evalue 1e-25"
+params.blobtools_create_options   = ""
+params.blobtools_view_options     = ""
+params.blobtools_plot_options     = "--format png -r species"
+params.blobtools_bbmap_options    = ""
+params.current_datasets           = true
+params.datasets_max_genomes       = 5
+params.extras                     = true
+params.fastani_include            = true
+params.fastani_options            = "--matrix"
+params.fasterqdump_options        = ""
+params.fastp_options              = "--detect_adapter_for_pe"
+params.fastqc_options             = ""
+params.fastqscan_options          = ""
+params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
+params.iqtree2_outgroup           = ""
+params.kleborate_options          = "-all"
+params.kraken2_options            = ""
+params.mash_sketch_options        = "-m 2"
+params.mash_dist_options          = "-v 0 -d 0.5"
+params.mash_max_hits              = 25
+params.msa                        = false
+params.mlst_options               = ""
+params.multiqc_options            = ""
+params.plasmidfinder_options      = ""
+params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
+params.quast_options              = ""
+params.roary_options              = ""
+params.roary_min_genes            = 1500
+params.seqsero2_options           = "-m a -b mem"
+params.serotypefinder_options     = ""
+params.shigatyper_options         = ""
+params.snp_dists_options          = "-c"
+params.spades_options             = "--isolate"
+```
 
 ## Final file structure
 A directory will produce files at `'grandeur'` in where the command was inputted, but this can also be adjusted with 'params.outdir' or '--outdir'.
