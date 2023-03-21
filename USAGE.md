@@ -35,12 +35,13 @@ WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e.
 
 WARNING : "Grandeur" will automatically grab any fastq files in `workflow.launchDir + '/reads'`, fasta files in `workflow.launchDir + '/fastas'`, and gff files in `workflow.launchDir + '/gff'`. This is a **feature** of the workflow.
 
+## Setting where the files are copied.
+For all settings and inputs, the results are copied to the directory specified with the 'outdir' param. The default is 'grandeur'. 
 
 
+## Standalone
 
-# Standalone
-
-## Paired-end fastq.gz (ending with 'fastq', 'fastq.gz', 'fq', or 'fq.gz') reads in a directory named 'directory/reads'
+### Paired-end fastq.gz (ending with 'fastq', 'fastq.gz', 'fq', or 'fq.gz') reads in a directory named 'directory/reads'
 (can be set in a config file with 'params.reads')
 ```
 directory
@@ -52,7 +53,7 @@ Usage:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile docker --reads directory/reads
 ```
-## From a sample sheet
+### From a sample sheet
 When using a sample sheet, Grandeur is expecting a csv file with columns 'sample', 'fastq_1', and 'fastq_2'. 
 
 - sample : value used in Grandeur for filenames
@@ -75,13 +76,13 @@ Usage:
 nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.csv
 ```
 
-# After PHOENIX
+### After PHOENIX
 
 [PHOENIX](https://github.com/CDCgov/phoenix/wiki/) is a nextflow workflow developed for the identification of known antimicrobial resistance (AMR) genes, and has the core features of _de novo_ alignment for contig file generation. The authors of Grandeur do not see any real benefit of running a new _de novo_ alignment on reads again, so the resultant contig/fasta files from PHOENIX can be used as input instead of fastq files.
 
 Copy the PHOENIX-generated contig files to a directory, and then specify that directory with '--fastas <directory to contig files>' or set 'params.fastas = <directory to contigs files>' in a config file.
 
-## Fasta files (ending with 'fa', 'fasta', or 'fna')
+### Fasta files (ending with 'fa', 'fasta', or 'fna')
 (can be set in a config file with 'params.fastas')
 ```
 directory
