@@ -5,7 +5,7 @@
   * [Singularity/Apptainer](https://github.com/UPHL-BioNGS/Grandeur/wiki/Installation#singularity)
 
 * [Usage](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE)
-  * [Stadalone](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#standalone)
+  * [Standalone](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#standalone)
   * [After PHOENIX or another workflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#after-phoenix)
   * [Phylogenetic or Relatedness Analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/Phylogenetic-Analysis)
   * [Using Config Files](https://github.com/UPHL-BioNGS/Grandeur/wiki/config-file)
