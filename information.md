@@ -21,6 +21,9 @@ A -- for plus --> AMRfinderPlus
 F --> quast
 F --> MSLT
 F --> plasmidfinder
+A -- if S. pyogenes --> emmtyper
+A -- if S. pneumoniae --> pbptyper
+A -- if Legionella --> legsta
 A -- if Klebsiella --> kleborate
 A -- if E. coli --> serotypefinder
 A -- if E. coli --> shigatyper
@@ -32,10 +35,13 @@ Relevant params with their default values:
 ```
 params.genome_sizes           = "/path/to/genome_sizes.json"
 params.amrfinderplus_options  = ""
+params.emmtyper_options       = ""
 params.fastqc_options         = ""
 params.fastqscan_options      = ""
 params.kleborate_options      = "-all"
+params.legsta_options         = ""
 params.mlst_options           = ""
+params.pbptyper_options       = ""
 params.plasmidfinder_options  = ""
 params.quast_options          = ""
 params.seqsero2_options       = "-m a -b mem"
