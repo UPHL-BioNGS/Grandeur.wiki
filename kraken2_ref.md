@@ -4,7 +4,7 @@ A list of pre-made Kraken2 databases can be found and downloaded at [https://ben
 
 ```bash
 # downloading the Kraken2 database
-wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08gb_20221209.tar.gz
+wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08gb_20230314.tar.gz
 # extracting the files
 tar -zxvf k2_standard_08gb_20221209.tar.gz
 ```
