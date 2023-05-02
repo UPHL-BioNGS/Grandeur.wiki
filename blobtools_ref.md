@@ -17,8 +17,13 @@ do
 done
 ```
 
-Then set the params.blast_db parameter to your new directory on the command line, or in a config file.
+Then set the params.blast_db parameter to your new directory on the command line or in a config file.
 
 ```
 params.blast_db = '/path/to/blast_db'
+```
+
+And be sure to set the corresponding database type on the command line or in a config file.
+```
+params.blast_db_type = "ref_prok_rep_genomes"
 ```
