@@ -7,7 +7,7 @@ The mash reference file `/db/RefSeqSketchesDefaults.msh` found in the [staphb/ma
 A more-current mash reference file prepared for Grandeur has been uploaded to [Zenodo](https://zenodo.org/record/7348463#.Y9galnbMJPY) and can be downloaded via a browser or from the command line with 
 
 ```bash
-wget https://zenodo.org/record/7348463/files/rep-genomes.msh
+wget https://zenodo.org/record/7887021/files/rep-genomes.msh
 ```
 
 Then set the params.mash_db parameter to your new file on the command line or in a config file.
