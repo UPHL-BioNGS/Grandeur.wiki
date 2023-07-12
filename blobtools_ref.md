@@ -4,6 +4,8 @@ Containers and github repositories are not great places to store blast databases
 
 Downloading a blast database is not particularly complicated, but it does require some patience and a good internet connection. Blast databases can be downloaded via a web browser (such as chrome) from NCBI's blast database website : [ftp.ncbi.nlm.nih.gov/blast/db/](https://ftp.ncbi.nlm.nih.gov/blast/db/). The most common databases are `nt` (nucleotide) and `ref_prok_rep_genomes` (refseq prokaryotic genomes), with the latter being MUCH smaller in size, albeit not as complete (and what is in use at UPHL).
 
+## ref_prok_rep_genomes
+
 UPHL downloads the `ref_prok_rep_genomes` with the commands found in [Grandeur/bin/download_blast.sh]()
 
 ```bash
@@ -27,3 +29,27 @@ And be sure to set the corresponding database type on the command line or in a c
 ```
 params.blast_db_type = "ref_prok_rep_genomes"
 ```
+
+## nt_prok
+
+Another "popular" database is the "nt" database. This database used to include everything, but in 2023, [NCBI separated out a prokaryotic version](https://ncbiinsights.ncbi.nlm.nih.gov/2023/05/16/split-nucleotide-databases/?utm_medium=email&utm_source=govdelivery). To download this resource is very similar.
+
+```bash
+mkdir blast_db 
+cd blast_db
+for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17
+do
+    wget --continue --show-progress "https://ftp.ncbi.nlm.nih.gov/blast/db/v5/nt_prok.$i.tar.gz"
+    tar -xvf nt_prok.$i.tar.gz
+    rm nt_prok.$i.tar.gz
+done
+```
+
+And be sure to set the corresponding database type on the command line or in a config file.
+```
+params.blast_db_type = "nt_prok"
+```
+
+You can also create your own custom blast database following these instructions : https://www.ncbi.nlm.nih.gov/books/NBK569841/
+
+A full list of pre-built blast databases can be found at https://ftp.ncbi.nlm.nih.gov/blast/db/v5/.
