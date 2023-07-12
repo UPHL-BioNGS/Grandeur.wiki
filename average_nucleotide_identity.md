@@ -2,6 +2,9 @@
 
 One of the limiting factors of using FastANI is a requirement to use some sort of reference sequence. There are millions of bacterial genomes, however, and the definitions of a species is constantly being adjusted. To maintain a balance between stability and being up-to-date, Grandeur has three options in supplying references for FastANI.
 
+Also, please note that mash and fastani have limitations on species identification. Many closely-related species, such as different 
+_Salmonella enterica_ subspecies or E. coli and Shigella, may have top mash or fastani hits in a closely related subtype as opposed to its own subtype.
+
 ## Option 1: 'params.current_datasets = true' (default)
 Multiple processes in Grandeur have some sort of speciation aspect, including [mash](https://github.com/marbl/Mash), [blobtools](https://blobtools.readme.io/docs) (optional), and [kraken2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI, which is then combined with a list of genomes to always include into a master list of genomes to download. The genomes in this master list are then downloaded during the workflow and used as the reference in [fastani](https://github.com/ParBLiSS/FastANI).
 
