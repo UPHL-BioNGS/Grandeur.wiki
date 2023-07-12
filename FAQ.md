@@ -108,3 +108,7 @@ directory
 └── gff
      └── *gff
 ```
+
+## Why do my E. coli samples have Shigella top hits and _visa versa_?
+
+E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and fastani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigatyper, which is a tool that specifically is used to identify Shigella species. 
