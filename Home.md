@@ -461,8 +461,13 @@ grandeur/
 │       ├── scaffolds.paths
 │       ├── spades.log
 │       └── tmp
-├── snp_dists
-│   └── snp_matrix.txt                      # SNP matrix counting the number of SNPs that each sample differs by
+├── snp-dists
+│   ├── roary_metrics_mqc.csv
+│   ├── SNP_matrix_mqc.png
+│   ├── SNP_matrix.pdf
+│   ├── SNP_matrix.png                      # image of SNP matrix
+│   ├── snp_matrix.txt                      # SNP matrix counting the number of SNPs that each sample differs by
+│   └── snp_matrix_with_qc.txt              # SNP matrix with QC information
 └── summary
     ├── sample.summary.tsv
     ├── sample.summary.txt
