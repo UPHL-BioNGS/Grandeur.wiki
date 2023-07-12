@@ -30,6 +30,8 @@ A -- if E. coli --> shigatyper
 A -- if Salmonella --> seqsero2
 ```
 
+Please note that shigatyper is likely more useful in distinguishing E. coli from Shigella isolates than tools like mash or fastani.
+
 Relevant params with their default values:
 
 ```
