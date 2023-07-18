@@ -2,7 +2,7 @@
 
 Containers and github repositories are not great places to store blast databases. As such, additional command line or downloading expertise is required for the optional [Blobtools subworkflow](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools). 
 
-Downloading a blast database is not particularly complicated, but it does require some patience and a good internet connection. Blast databases can be downloaded via a web browser (such as chrome) from NCBI's blast database website : [ftp.ncbi.nlm.nih.gov/blast/db/](https://ftp.ncbi.nlm.nih.gov/blast/db/). The most common databases are `nt` (nucleotide) and `ref_prok_rep_genomes` (refseq prokaryotic genomes), with the latter being MUCH smaller in size, albeit not as complete (and what is in use at UPHL).
+Downloading a blast database is not particularly complicated, but it does require some patience and a good internet connection. Blast databases can be downloaded via a web browser (such as chrome) from NCBI's blast database website : [ftp.ncbi.nlm.nih.gov/blast/db/](https://ftp.ncbi.nlm.nih.gov/blast/db/). The most common databases are `nt` (nucleotide) and those curated by refseq (they generally start with `ref`). 
 
 ## ref_prok_rep_genomes
 
@@ -29,6 +29,8 @@ And be sure to set the corresponding database type on the command line or in a c
 ```
 params.blast_db_type = "ref_prok_rep_genomes"
 ```
+
+RefSeq releases occur in the first two weeks of odd  numbered months, namely: January, March, May, July, September, November. 
 
 ## nt_prok
 
