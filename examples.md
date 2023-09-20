@@ -201,10 +201,10 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Using a custom fastani reference named 'refseqv215_ref.tar.gz' with fasta files in a directory named 'contigs' including phylogenetic analysis and using singularity for container management
+## Adding a genome 'cool_genome.fasta' to the fastani references to be run with fasta files in a directory named 'contigs' including phylogenetic analysis and using singularity for container management
 ### Command line:
 ```bash
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --msa true --fastani_ref  refseqv215_ref.tar.gz --current_datasets false
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --msa true --fastani_ref  cool_genome.fasta --current_datasets false
 ```
 ### Config file:
 
@@ -212,7 +212,7 @@ sample.config
 ```
 params.msa                      = true
 params.fastas                   = 'contigs'
-params.fastani_ref              = 'refseqv215_ref.tar.gz'
+params.fastani_ref              = 'cool_genome.fasta'
 params.current_datasets         = false
 singularity.enabled             = true
 singularity.autoMounts          = true
@@ -254,6 +254,7 @@ This includes skipping downloading genomes from NCBI.
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --current_datasets false
 ```
+
 ### Config file:
 
 sample.config
@@ -270,6 +271,31 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
+
+## Using the latest genomes in NCBI genomes and a sample sheet named 'sampleSheet.csv' with singularity. 
+This includes skipping downloading genomes from NCBI.
+### Command line:
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --current_datasets true
+```
+
+### Config file:
+
+sample.config
+```
+params.current_datasets         = true
+params.sample_sheet             = 'sampleSheet.csv'
+singularity.enabled             = true
+singularity.autoMounts          = true
+singularity.runOptions          = ''
+singularity.engineOptions       = ''
+singularity.cacheDir            = ''
+```
+Using the config file
+```bash
+nextflow run UPHL-BioNGS/Grandeur -c sample.config
+```
+
 
 ## Changing where the final files are using a sample sheet and singularity
 ### Command line:
