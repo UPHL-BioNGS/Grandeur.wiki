@@ -24,7 +24,7 @@ genomes/really_cool_one.fasta.gz
 Using on the command line.
 
 ```
-nextflow run UPHL-BioNGS/Grandeur -profile docker <other params> --fastani_ref_list file_list.txt)
+nextflow run UPHL-BioNGS/Grandeur -profile docker <other params> --fastani_ref_list file_list.txt
 ```
 
 WARNING : The user-supplied reference genomes cannot match the filenames of any of the included genomes and must be unique from each other. Otherwise, there will be a duplicate filename input error.
