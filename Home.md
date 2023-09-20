@@ -51,7 +51,8 @@ params.sample_sheet               = ""
 params.kraken2_db                 = ""
 params.blast_db                   = ""
 params.mash_db                    = ""
-params.fastani_ref                = workflow.projectDir + "/db/fastani_refs.tar.gz"
+params.fastani_ref                = ""
+params.fastani_ref_list           = ""
 params.genome_sizes               = workflow.projectDir + "/assets/genome_sizes.json"
 params.genome_references          = workflow.projectDir + "/assets/genomes.txt"
 
@@ -68,7 +69,7 @@ params.blobtools_create_options   = ""
 params.blobtools_view_options     = ""
 params.blobtools_plot_options     = "--format png -r species"
 params.blobtools_bbmap_options    = ""
-params.current_datasets           = true
+params.current_datasets           = false
 params.datasets_max_genomes       = 5
 params.extras                     = true
 params.fastani_include            = true
@@ -76,17 +77,18 @@ params.fastani_options            = "--matrix"
 params.fasterqdump_options        = ""
 params.fastp_options              = "--detect_adapter_for_pe"
 params.fastqc_options             = ""
-params.fastqscan_options          = ""
 params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
 params.iqtree2_outgroup           = ""
 params.kleborate_options          = "-all"
 params.kraken2_options            = ""
+params.legsta_options             = ""
 params.mash_sketch_options        = "-m 2"
 params.mash_dist_options          = "-v 0 -d 0.5"
 params.mash_max_hits              = 25
 params.msa                        = false
 params.mlst_options               = ""
 params.multiqc_options            = ""
+params.pbptyper_options           = ""
 params.plasmidfinder_options      = ""
 params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
 params.quast_options              = ""
@@ -103,6 +105,8 @@ params.spades_options             = "--isolate"
 A directory will produce files at `'grandeur'` in where the command was inputted, but this can also be adjusted with 'params.outdir' or '--outdir'.
 ```
 grandeur/
+├── grandeur_summary.tsv
+├── grandeur_summary.txt                                                           # a table with a summary from all the serotyping and QC tools
 ├── aligned
 │   ├── sample.sorted.bam
 │   └── sample.sorted.bam.csi
@@ -122,9 +126,17 @@ grandeur/
 │   └── sample.blobDB.table.txt
 ├── contigs
 │   └── sample_contigs.fa                                                          # fasta file of contigs
-├── sample
+├── datasets
+│   ├── Organism_specific_genomes.csv
+│   └── datasets_summary.csv
+├── emmtyper
+├── fastani
 │   ├── fastani.out
 │   └── sample.txt
+├── fastani
+│   ├── fastani_summary.csv
+│   ├── sample.txt
+│   └── sample.txt.matrix
 ├── fastp
 │   ├── sample_fastp.html
 │   ├── sample_fastp.json
@@ -135,6 +147,9 @@ grandeur/
 │   ├── sample_fastqc.zip
 │   ├── sample_fastqc.html
 │   └── sample_fastqc.zip
+├── flag
+│   ├── flag_summary.csv
+│   └── sample_flag.csv
 ├── gff
 │   └── sample.gff                                                                 # gff file created by prokka
 ├── grandeur_results.tsv                                                           # summary file
@@ -150,6 +165,7 @@ grandeur/
 │   └── kleborate_results.txt                                                      # klebsiella hypervirulence scoring
 ├── kraken2
 │   └── sample_kraken2_report.txt
+├── legsta
 ├── logs
 ├── mash
 │   ├── sample_mashdist.txt                                                        # mash distances
@@ -162,6 +178,9 @@ grandeur/
 │   │   └── *
 │   └── multiqc_report.html
 ├── ncbi-AMRFinderplus
+│   ├── amrfinderplus.txt
+│   └── sample_amrfinder_plus.txt
+├── pbptyper
 ├── plasmidfinder
 │   └── sample
 │       ├── data.json
@@ -252,10 +271,12 @@ grandeur/
 │       └── tmp
 │           ├── out_H_type.xml
 │           └── out_O_type.xml
-├── shigatyper
-│   └── sample.csv                                                               # Shigatyper serotypes
-├── shuffled
-│   └── sample_shuffled.fastq.gz
+├── shigatyper                                                                                 # Shigatyper serotypes
+│   ├── shigatyper_results.txt
+│   └── sample_shigatyper.tsv                  
+├── size
+│   ├── size_results.csv
+│   └── sample_size.csv
 ├── spades
 │   └── sample
 │       ├── assembly_graph_after_simplification.gfa
@@ -469,7 +490,8 @@ grandeur/
 │   ├── snp_matrix.txt                      # SNP matrix counting the number of SNPs that each sample differs by
 │   └── snp_matrix_with_qc.txt              # SNP matrix with QC information
 └── summary
-    ├── sample.summary.tsv
-    ├── sample.summary.txt
-    └── grandeur_summary.txt                # a table with a summary from all the serotyping and QC tools
+    ├── grandeur_extended_summary.tsv
+    ├── grandeur_extended_summary.txt
+    ├── input_files.csv
+    └── sample_names.csv                
 ```
