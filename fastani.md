@@ -4,17 +4,34 @@ It is possible to customize a FastANI database for using in Grandeur.
 
 ## Directions
 
-1. All fasta files much in the directory `genomes` and be named `${genus}_${species}_${accession}.fna`.
-2. Compress `genomes` with tar using something like 
-```bash
-tar -czvf fastani_refs.tar.gz genomes/
+The End User can add their own fasta files with 'params.fastani_ref = <path_to_new_reference.fasta>'. These fasta files can also be compressed with '.gz'.
+
+If there are multiple fasta files to upload, list the full or relative path of each separated by a comma. 
+```
+nextflow run UPHL-BioNGS/Grandeur -profile docker <other params> --fastani_ref genome1.fasta,genome2.fasta,genome3.fasta
 ```
 
-The script of how this is done for this repository can be found at [Grandeur/bin/new_fastani_ref.sh]()
+Another option is to provide a file with the paths to each fasta file and read that in with params.fastani_ref_list.
 
-Then set the `params.fastani_ref` parameter to your new compressed file and set `params.current_datasets` to `false` on the command line or in a config file.
+
+Example file (file_list.txt):
+```
+genomes/cool_organism.fa
+genomes/another_one.fasta
+genomes/really_cool_one.fasta.gz
+```
+
+Using on the command line.
 
 ```
-params.current_datasets = false
-params.fastani_ref = "/path/to/fastani_refs.tar.gz"
+nextflow run UPHL-BioNGS/Grandeur -profile docker <other params> --fastani_ref_list file_list.txt)
+```
+
+WARNING : The user-supplied reference genomes cannot match the filenames of any of the included genomes and must be unique from each other. Otherwise, there will be a duplicate filename input error.
+
+
+
+```
+params.fastani_ref      = "/path/to/references.fasta"
+params.fastani_ref_list = "/path/to/file/with/names/of/reference/fastas"
 ```
