@@ -87,3 +87,5 @@ params.fastani_ref_line = "file_list.txt"
 params.current_datasets = false
 params.fastani_options  = "--matrix"
 ```
+
+More documentation about adding custom fastani references can be found on the [fastani wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastani).
