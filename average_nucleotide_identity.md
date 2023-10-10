@@ -73,16 +73,16 @@ Another option is to provide a file with the paths to each fasta file and read t
 
 Example file (file_list.txt):
 ```
-genomes/cool_organism.fa
-genomes/another_one.fasta
-genomes/really_cool_one.fasta.gz
+genomes/genus_species_cool.fa
+genomes/genus_species_another.fasta
+genomes/genus_species_outgroup.fasta.gz
 ```
 
 The user-supplied reference genomes cannot match the filenames of any of the included genomes and must be unique from each other. Otherwise, there will be a duplicate filename input error.
 
 Relevant params (fastani_ref AND current_datasets must be changed from their default values):
 ```
-params.fastani_ref      = "interesting_genome.fasta,cool_genome.fna.gz"
+params.fastani_ref      = "genus_species_interesting.fasta,genus_species_cool.fna.gz"
 params.fastani_ref_line = "file_list.txt"
 params.current_datasets = false
 params.fastani_options  = "--matrix"
