@@ -26,10 +26,11 @@ Selected test profiles:
 - test2 : default phylogenetic analysis
 
 ### Phylogenetic analysis and other profiles
+```
 - msa                    : for multiple sequence alignment with roary (all inputs should be related) of input files
 - just_msa               : for multiple sequence alignment with roary (all inputs should be related) of input files, and turns off processes not directly used
 - uphl                   : the profile used at UPHL (is not intended to work on other systems)
-
+```
 
 WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
 
@@ -75,6 +76,39 @@ Usage:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.csv
 ```
+
+### Fasta files
+Fasta files could be from prior versions of Grandeur, created by another workflow, or downloaded from NCBI. There are two options of reading fasta files into Grandeur.
+
+Option 1 : Putting all the fasta files into a single directory (must end in '.fasta', '.fa', or '.fna')
+
+```
+directory
+└── fastas
+     └── *fasta
+```
+
+Then following with the nextflow command
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile docker --fastas directory/fastas
+```
+
+Option 2 : Listing the fasta files in a file and specifying via --fasta_list (which is similar to a sample sheet)
+
+Example fasta list:
+```
+sample1.fasta
+sample2.fasta
+sample3.fasta
+```
+
+Then following with the nextflow command
+
+```bash
+nextflow run UPHL-BioNGS/Grandeur -profile docker --fasta_list fastas.txt
+```
+
+
 
 ### After PHOENIX
 
