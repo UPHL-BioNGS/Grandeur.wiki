@@ -29,7 +29,7 @@
   * [blobtools_*]()
   * [core_genome_evaluation]()
   * [datasets_*]()
-  * [drprg]()
+  * [drprg](https://github.com/UPHL-BioNGS/Grandeur/wiki/drprg)
   * [elgato]()
   * [emmtyper]()
   * [fastani]()
