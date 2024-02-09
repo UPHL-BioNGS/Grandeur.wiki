@@ -1,0 +1,74 @@
+species_genomes.csv
+```
+accession,assminfo-refseq-category,assminfo-level,organism-name,assmstats-total-ungapped-len
+GCF_002906475.1,representative genome,Complete Genome,Vibrio campbellii,5425575
+GCF_002906475.1,representative genome,Complete Genome,Vibrio campbellii,5425575
+GCF_000772655.1,,Contig,Vibrio campbellii,5652224
+GCF_000818235.1,,Contig,Vibrio campbellii,5777711
+GCF_000818295.1,,Scaffold,Vibrio campbellii,5736147
+GCF_000818315.1,,Scaffold,Vibrio campbellii,5858047
+```
+
+species_list.txt
+```
+Acinetobacter_nosocomialis
+Acinetobacter_seifertii
+Burkholderia_ambifaria
+Burkholderia_cenocepacia
+Burkholderia_cepacia
+Burkholderia_contaminans
+Burkholderia_lata
+Burkholderia_metallica
+Burkholderia_orbicola
+Burkholderia_pyrrocinia
+Burkholderia_seminalis
+Burkholderia_stabilis
+Burkholderia_territorii
+Cronobacter_dublinensis
+Cronobacter_muytjensii
+Cronobacter_sakazakii
+Cronobacter_universalis
+Escherichia_albertii
+Escherichia_fergusonii
+Escherichia_marmotae
+Escherichia_ruysiae
+Klebsiella_grimontii
+Klebsiella_michiganensis
+Klebsiella_oxytoca
+Klebsiella_pasteurii
+Klebsiella_quasipneumoniae
+Klebsiella_quasivariicola
+Klebsiella_variicola
+Ralstonia_wenshanensis
+Shigella_dysenteriae
+Shigella_sonnei
+Shinella_zoogloeoides
+Streptococcus_bouchesdurhonensis
+Streptococcus_chosunense
+Streptococcus_constellatus
+Streptococcus_dysgalactiae
+Streptococcus_gwangjuense
+Streptococcus_hominis
+Streptococcus_humanilactis
+Streptococcus_intermedius
+Streptococcus_mitis
+Streptococcus_periodonticum
+Streptococcus_pneumoniae
+Streptococcus_pseudopneumoniae
+Streptococcus_symci
+Streptococcus_thalassemiae
+Streptococcus_toyakuensis
+Streptococcus_vaginalis
+Vibrio_campbellii
+Vibrio_cholerae
+Vibrio_floridensis
+Vibrio_fluvialis
+Vibrio_harveyi
+Vibrio_mimicus
+Vibrio_owensii
+Vibrio_paracholerae
+Vibrio_parahaemolyticus
+Vibrio_rotiferianus
+Vibrio_vulnificus
+
+```
