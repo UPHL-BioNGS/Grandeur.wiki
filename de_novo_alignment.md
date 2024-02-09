@@ -18,10 +18,8 @@ spades --> contigs
 contigs --> A
 ```
 
-Relevant params with their default values:
+## Relevant params with their default values:
 ```
+# samples with less than this value will not proceed to assembly
 params.minimum_reads  = 10000
-params.fastp_options  = "--detect_adapter_for_pe"
-params.bbduk_options  = "k=31 hdist=1"
-params.spades_options = "--isolate"
 ```
