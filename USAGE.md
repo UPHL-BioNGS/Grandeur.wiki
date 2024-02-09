@@ -34,8 +34,6 @@ Selected test profiles:
 
 WARNING: All input files for `*msa*` profiles must all be somewhat related (i.e. same species) because they need to share enough genes in their core genome.
 
-WARNING : "Grandeur" will automatically grab any fastq files in `workflow.launchDir + '/reads'`, fasta files in `workflow.launchDir + '/fastas'`, and gff files in `workflow.launchDir + '/gff'`. This is a **feature** of the workflow.
-
 ## Setting where the files are copied.
 For all settings and inputs, the results are copied to the directory specified with the 'outdir' param. The default is 'grandeur'. 
 
