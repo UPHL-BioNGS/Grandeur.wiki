@@ -36,7 +36,7 @@ Please note that shigatyper is likely more useful in distinguishing E. coli from
 
 ```
 # to skip all these processes, set this to true
-skip_extras = false
+params.skip_extras   = false
 # number of mash dist hits to use for speciation estimates
 params.mash_max_hits = 25
 ```
