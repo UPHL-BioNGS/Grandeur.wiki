@@ -11,7 +11,7 @@ UPHL downloads the `ref_prok_rep_genomes` with the commands found in [Grandeur/b
 ```bash
 mkdir blast_db 
 cd blast_db
-for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19
+for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
 do
     wget --continue --show-progress "https://ftp.ncbi.nlm.nih.gov/blast/db/v5/ref_prok_rep_genomes.$i.tar.gz"
     tar -xvf ref_prok_rep_genomes.$i.tar.gz
@@ -30,7 +30,7 @@ And be sure to set the corresponding database type on the command line or in a c
 params.blast_db_type = "ref_prok_rep_genomes"
 ```
 
-RefSeq releases occur in the first two weeks of odd  numbered months, namely: January, March, May, July, September, November. 
+RefSeq releases occur in the first two weeks of odd numbered months, namely: January, March, May, July, September, November. 
 
 ## nt_prok
 
@@ -39,7 +39,7 @@ Another "popular" database is the "nt" database. This database used to include e
 ```bash
 mkdir blast_db 
 cd blast_db
-for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17
+for i in 00 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 20 21 23 24 25
 do
     wget --continue --show-progress "https://ftp.ncbi.nlm.nih.gov/blast/db/v5/nt_prok.$i.tar.gz"
     tar -xvf nt_prok.$i.tar.gz
@@ -51,6 +51,23 @@ And be sure to set the corresponding database type on the command line or in a c
 ```
 params.blast_db_type = "nt_prok"
 ```
+## These can also be downloaded with blast
+
+List of prebuilt blast databases
+
+```
+update_blastdb.pl --showall
+```
+
+Downloading one of those (nt_prok in this example)
+
+```
+update_blastdb.pl nt_prok
+```
+
+More information can be found here: https://www.ncbi.nlm.nih.gov/books/NBK569850/
+
+
 
 You can also create your own custom blast database following these instructions : https://www.ncbi.nlm.nih.gov/books/NBK569841/
 
