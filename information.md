@@ -6,7 +6,7 @@ This subworkflow takes the species information from the [blobtools](https://gith
 ---
 Information Subworkflow
 ---
-flowchart TD
+flowchart LR
 Q --> fastqc
 Q["fastq"] --> A
 F["fasta"] --> A
@@ -32,7 +32,7 @@ A -- if Mycobacterium --> mykrobe
 
 Please note that shigatyper is likely more useful in distinguishing E. coli from Shigella isolates than tools like mash or fastani.
 
-Relevant params with their default values:
+## Relevant params with their default values:
 
 ```
 # to skip all these processes, set this to true
