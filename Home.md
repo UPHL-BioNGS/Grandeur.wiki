@@ -35,71 +35,62 @@ If you are running into bugs or other issues, please post in the [issues tracker
 
 ## All parameters and their default values
 ```
-#// results and resource params
-params.outdir                     = "grandeur"
-params.maxcpus                    = 12
-params.medcpus                    = 4
-params.minimum_reads              = 10000
+// directory for results
+params.outdir               = "grandeur"
 
-#// input channels
-params.reads                      = workflow.launchDir + "/reads"
-params.fastas                     = workflow.launchDir + "/fastas"
-params.gff                        = workflow.launchDir + "/gff"
-params.sample_sheet               = ""
+// input files
+params.reads                = ""
+params.fastas               = ""
+params.sample_sheet         = ""
+params.fasta_list           = ""
 
-#// external files (optional)
-params.kraken2_db                 = ""
-params.blast_db                   = ""
-params.mash_db                    = ""
-params.fastani_ref                = ""
-params.fastani_ref_list           = ""
-params.genome_sizes               = workflow.projectDir + "/assets/genome_sizes.json"
-params.genome_references          = workflow.projectDir + "/assets/genomes.txt"
+// external files
+params.kraken2_db           = ""
+params.blast_db             = ""
+params.mash_db              = ""
+params.fastani_ref          = ""
+params.fastani_ref_list     = ""
+params.genome_sizes         = workflow.projectDir + "/assets/genome_sizes.json"
 
-#// for testing
-params.sra_accessions             = []
+// for downloading from databases
+params.sra_accessions       = []
 
-#// tool-specific command line options
-params.amrfinderplus_options      = ""
-params.bbduk_options              = "k=31 hdist=1"
-params.bbmap_options              = ""
-params.blast_db_type              = "nt"
-params.blastn_options             = "-max_target_seqs 10 -max_hsps 1 -evalue 1e-25"
-params.blobtools_create_options   = ""
-params.blobtools_view_options     = ""
-params.blobtools_plot_options     = "--format png -r species"
-params.blobtools_bbmap_options    = ""
-params.current_datasets           = false
-params.datasets_max_genomes       = 5
-params.extras                     = true
-params.fastani_include            = true
-params.fastani_options            = "--matrix"
-params.fasterqdump_options        = ""
-params.fastp_options              = "--detect_adapter_for_pe"
-params.fastqc_options             = ""
-params.iqtree2_options            = "-t RANDOM -m GTR+F+I -bb 1000 -alrt 1000"
-params.iqtree2_outgroup           = ""
-params.kleborate_options          = "-all"
-params.kraken2_options            = ""
-params.legsta_options             = ""
-params.mash_sketch_options        = "-m 2"
-params.mash_dist_options          = "-v 0 -d 0.5"
-params.mash_max_hits              = 25
-params.msa                        = false
-params.mlst_options               = ""
-params.multiqc_options            = ""
-params.pbptyper_options           = ""
-params.plasmidfinder_options      = ""
-params.prokka_options             = "--mincontiglen 500 --compliant --locustag locus_tag --centre STAPHB"
-params.quast_options              = ""
-params.roary_options              = ""
-params.roary_min_genes            = 1500
-params.seqsero2_options           = "-m a -b mem"
-params.serotypefinder_options     = ""
-params.shigatyper_options         = ""
-params.snp_dists_options          = "-c"
-params.spades_options             = "--isolate"
+// thresholds and other params
+params.minimum_reads        = 10000
+params.datasets_max_genomes = 5
+params.mash_max_hits        = 25
+params.min_core_genes       = 1500
+params.iqtree2_outgroup     = ""
+
+// subworkflow flags
+params.current_datasets     = false
+params.skip_extras          = false
+params.exclude_top_hit      = false
+params.msa                  = false
 ```
+
+Further information on each of these params and how they affect the workflow are on different pages of the wiki.
+- [params.outdir]()
+- [params.reads]()
+- [params.fastas]()
+- [params.sample_sheet]()
+- [params.fasta_list]()
+- [params.kraken2_db]()
+- [params.blast_db]()
+- [params.mash_db]()
+- [params.fastani_ref]()
+- [params.fastani_ref_list]()
+- [params.genome_sizes]()
+- [params.sra_accessions]()
+- [params.minimum_reads]()
+- [params.datasets_max_genomes]()
+- [params.mash_max_hits]()
+- [params.min_core_genes]()
+- [params.iqtree2_outgroup]()
+- [params.current_datasets]()
+- [params.skip_extras]()
+- [params.exclude_top_hit]()
+- [params.msa]()
 
 ## Final file structure
 A directory will produce files at `'grandeur'` in where the command was inputted, but this can also be adjusted with 'params.outdir' or '--outdir'.
@@ -495,3 +486,5 @@ grandeur/
     ├── input_files.csv
     └── sample_names.csv                
 ```
+
+Example results files for each analysis and why they matter are in a different subsection of the wiki labelled [processes]().
