@@ -7,6 +7,8 @@ It is helpful to have a small simple file with a summary of information. This fi
 
 If you are using nextflow tower to run this workflow (not using -with-tower on the command line), these files _should_ appear in the reports section.
 
+Coverage is likely the most important output from this subworkflow, and is dependent on the size of the genome in question. There is a json file with the expected sizes of each organism at [Grandeur/assets/genome_sizes.json](), which is determined by the top fastani hit. The end user can supply their own json file with `params.genome_sizes` or [submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues) if a genome size should be adjusted. 
+
 ## Summary
 Each process is designed to give some sort of output. These output files are collected and merged into the 'grandeur_extended_summary.tsv' (tab delimited) and 'grandeur_extended_summary.txt' (semi-colon delimited) files in the Grandeur/summary directory. These two files have a lot of columns, so a subset of these columns were chose for 'params.outdir/grandeur_summary.tsv' (tab delimited) and 'params.outdir/grandeur_summary.txt' (semi-colon delimited) in the main output directory. 
 
