@@ -32,15 +32,20 @@ Table of contents:
 - [Example 10](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-10)
 - [Example 11](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-11)
 - [Example 12](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-12)
-- [Example 13](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-13)
 
 ## Example 1
-Default workflow from fastq files in a directory named 'reads' using singularity
+
+Running the default workflow. 
+
+Fastq files are in a directory named 'reads'.
+Using local resources with singularity.
 
 ### Command line:
+
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --reads reads
 ```
+
 ### Config file:
 
 sample.config
@@ -52,6 +57,7 @@ singularity.runOptions          = ''
 singularity.engineOptions       = ''
 singularity.cacheDir            = ''
 ```
+
 Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
@@ -59,7 +65,8 @@ nextflow run UPHL-BioNGS/Grandeur -c sample.config
 
 ## Example 2
 
-Default workflow from fastq files using a sample sheet and docker
+Default workflow, but this uses a sample sheet and Docker (so different!)
+
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.csv
@@ -86,8 +93,8 @@ nextflow run UPHL-BioNGS/Grandeur -c sample.config
 
 ## Example 3
 
+Default workflow, except instead of starting from reads, we're going to stard from fasta files! These could be fasta files from a prior run of Grandeur, a different workflow, downloaded from NCBI, etc. In this example, all fasta files are in a directory named 'fastas', and the **End User** will be using singularity.
 
-Default workflow from fasta files in a directory named 'fastas' using singularity
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas fastas
@@ -107,7 +114,13 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Default workflow from fastq in a directory named 'fastq' and fasta files in a different directory named 'contigs' using singularity
+
+## Example 4
+
+What if there were fastq AND fasta files?!?!?!
+
+This is how to run the default workflow from fastq in a directory named 'fastq' and fasta files in a different directory named 'contigs' using singularity.
+
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --reads reads --fastas contigs
@@ -128,15 +141,17 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 4
+## Example 5
 
-running on a collection of fastq files from a sample sheet named 'sampleSheet.csv' and a fasta file downloaded from NCBI in a directory named 'reference' that will be placed in a phylogenetic tree using singularity
+Using a sample sheet is mandatory for cloud-based runs. This example is going to use a sample sheet and will demonstrate how to turn on the phylogenetic analysis subworkflow. There was also a desire to include a reference file from NCBI, which was placed in the 'reference' directory.
+
 ### Command line:
 ```bash
+# listing the relevant parameter
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --fastas reference --msa
+
 # with a profile
 nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --sample_sheet sampleSheet.csv --fastas reference
-# listing the relevant parameter
-nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --sample_sheet sampleSheet.csv --fastas reference --msa true
 ```
 ### Config file:
 
@@ -155,10 +170,10 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 5
+## Example 6
 
+What if there was the idea of using the fasta file from NCBI as the outgroup for iqtree2? This throws errors frequently as iqtree2 determines sample names independently of this workflow. In general, if the fasta file had a base filename of 'GCA_008632635.1.fna', the iqtree2_outgroup would be GCA_008632635.1.
 
-running on a collection of fasta files in directory 'fastas' with a known outgroup with a base filename of 'GCA_008632635.1.fna' that will be placed in a phylogenetic tree using singularity
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --fastas fastas --iqtree2_outgroup GCA_008632635.1
@@ -180,10 +195,12 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 6
+
+## Example 7
+
+What if you have samples in a sample sheet and you'd like to use a Kraken2 database? Specifying a Kraken2 database in a directory named 'database' to use on reads specified by a sample sheet named 'sampleSheet.csv' using docker.
 
 
-Specifying a Kraken2 database in a directory named 'database' to use on reads specified by a sample sheet named 'sampleSheet.csv' using docker
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sampleSheet.csv --kraken2_db database
@@ -208,10 +225,11 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 7
 
+## Example 8
 
-Using a custom mash reference file named 'refseqv215_mash_reference.msh' and Kraken2 database in a directory named 'database' for fasta files in a directory named 'fastas' using singularity
+What about using a custom mash reference? Using a custom mash reference file named 'refseqv215_mash_reference.msh' and Kraken2 database in a directory named 'database' for fasta files in a directory named 'fastas' using singularity
+
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas fastas --kraken2_db database --mash_db refseqv215_mash_reference.msh
@@ -233,12 +251,12 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 8
+## Example 9
 
 Adding a genome 'cool_genome.fasta' to the fastani references to be run with fasta files in a directory named 'contigs' including phylogenetic analysis and using singularity for container management
 ### Command line:
 ```bash
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --msa true --fastani_ref  cool_genome.fasta --current_datasets false
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --msa --fastani_ref  cool_genome.fasta --current_datasets false
 ```
 ### Config file:
 
@@ -257,7 +275,7 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 9
+## Example 10
 
 Skipping all "non-essential" processes while creating a phylogenetic tree for some fastas in a directory named 'contigs' using singularity
 ### Command line:
@@ -265,7 +283,7 @@ Skipping all "non-essential" processes while creating a phylogenetic tree for so
 # using a profile
 nextflow run UPHL-BioNGS/Grandeur -profile singularity,just_msa --fastas contigs
 # specifying the params on the command line
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --extras false --msa true
+nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --skip_extras --msa
 
 ```
 ### Config file:
@@ -273,33 +291,7 @@ nextflow run UPHL-BioNGS/Grandeur -profile singularity --fastas contigs --extras
 sample.config
 ```
 params.msa                      = true
-params.extras                   = false
-singularity.enabled             = true
-singularity.autoMounts          = true
-singularity.runOptions          = ''
-singularity.engineOptions       = ''
-singularity.cacheDir            = ''
-```
-Using the config file
-```bash
-nextflow run UPHL-BioNGS/Grandeur -c sample.config
-```
-## Example 10
-
-
-Using included FastANI reference (required when running this workflow without connection) and a sample sheet named 'sampleSheet.csv' with singularity. 
-This includes skipping downloading genomes from NCBI.
-### Command line:
-```bash
-nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --current_datasets false
-```
-
-### Config file:
-
-sample.config
-```
-params.current_datasets         = false
-params.sample_sheet             = 'sampleSheet.csv'
+params.skip_extras              = true
 singularity.enabled             = true
 singularity.autoMounts          = true
 singularity.runOptions          = ''
@@ -311,8 +303,10 @@ Using the config file
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-## Using the latest genomes in NCBI genomes and a sample sheet named 'sampleSheet.csv' with singularity. 
-This includes skipping downloading genomes from NCBI.
+## Example 11
+
+What if there's an organism that need additional references for fastani? There is a param called 'current_datasets' that, when set to 'true', will look up each species from mash, kraken2 (optional), and blobtools (optional) and download the representative genome for each relevant species and use that with fastani. This requires an internet connection.
+
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --current_datasets true
@@ -335,11 +329,10 @@ Using the config file
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-
-## Example 11
-
+## Example 12
 
 Changing where the final files are using a sample sheet and singularity
+
 ### Command line:
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -profile singularity --sample_sheet sampleSheet.csv --outdir new_directory
