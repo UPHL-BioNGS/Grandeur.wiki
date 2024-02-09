@@ -71,10 +71,10 @@ params.msa                  = false
 
 Further information on each of these params and how they affect the workflow are on different pages of the wiki.
 - [params.outdir]()
-- [params.reads]()
-- [params.fastas]()
-- [params.sample_sheet]()
-- [params.fasta_list]()
+- [params.reads](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#paired-end-fastqgz-ending-with-fastq-fastqgz-fq-or-fqgz-reads-in-a-directory-named-directoryreads)
+- [params.fastas](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#fasta-files)
+- [params.sample_sheet](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#from-a-sample-sheet)
+- [params.fasta_list](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE#fasta-files)
 - [params.kraken2_db]()
 - [params.blast_db]()
 - [params.mash_db]()
