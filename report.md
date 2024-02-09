@@ -37,7 +37,8 @@ prokka --> multiqc
 ```
 
 
-Relevant params with their default values:
+## Relevant params with their default values:
 ```
-params.multiqc_options = ""
+# used to designate some default values for genomes sizes
+params.genome_sizes = "/path/to/genome_sizes.json"
 ```
