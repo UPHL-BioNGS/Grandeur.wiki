@@ -10,9 +10,9 @@ The downloading fasta files of reference genomes from NCBI has some issues.
 1. Some sort of internet connection is required
 2. It can take some time to download
 
-Thus, there are references included in Grandeur at [Grandeur/db/](https://github.com/UPHL-BioNGS/Grandeur/tree/main/db/) of many commonly sequenced organisms. Downloading genomes from NCBI can be skipped by setting 'params.current_datasets = false'. 
+Thus, there are references included in a container that Grandeur pulls [from quay.io](https://quay.io/repository/uphl/grandeur_ref) of many commonly sequenced organisms.
 
-If you would a like a reference genome to be included in this workflow, [please submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues).
+If you would a like a reference genome to be included in this image for this workflow, [please submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues).
 
 ```mermaid
 ---
@@ -24,12 +24,13 @@ id5["Extract included references"] --> id6["FastANI"]
 ```
 Relevant params with their default values.
 ```
+# does not download files from NCBI
 params.current_datasets = false
-params.fastani_options  = "--matrix"
 ```
 
 ## Option 2: 'params.current_datasets = true'
-Multiple processes in Grandeur have some sort of speciation aspect, including [mash](https://github.com/marbl/Mash), [blobtools](https://blobtools.readme.io/docs) (optional), and [kraken2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI, which is then combined with a list of genomes to always include into a master list of genomes to download. The genomes in this master list are then downloaded during the workflow and used as the reference in [fastani](https://github.com/ParBLiSS/FastANI).
+
+Multiple processes in Grandeur have some sort of speciation aspect, including [mash](https://github.com/marbl/Mash), [blobtools](https://blobtools.readme.io/docs) (optional), and [kraken2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI. The genomes in this list are then downloaded during the workflow and used as the reference in [fastani](https://github.com/ParBLiSS/FastANI).
 
 ```mermaid
 ---
@@ -47,9 +48,11 @@ id7["genome_references"] --> id2
 ```
 Relevant params with their default values and params.current_datasets set to 'true':
 ```
+# allows downloading of genomes from NCBI
 params.current_datasets     = true
+# sets the maximum number of genomes downloaded per species
 params.datasets_max_genomes = 5
-params.fastani_options      = "--matrix"
+# limits the number of mash hits used to determine which species to download
 params.mash_max_hits        = 25
 ```
 
@@ -62,7 +65,8 @@ We don't want to limit the End User to using our limited supply of genomes or th
 Using static references supplied with Grandeur
 ---
 flowchart LR
-id5["Extract supplied references"] --> id6["FastANI"]
+id5["Extract included references"] --> id6["FastANI"]
+id7["Extract supplied references"] --> id6["FastANI"]
 
 ```
 
@@ -82,10 +86,10 @@ The user-supplied reference genomes cannot match the filenames of any of the inc
 
 Relevant params (fastani_ref AND current_datasets must be changed from their default values):
 ```
+# specifying a fasta file to include as a fastani reference
 params.fastani_ref      = "genus_species_interesting.fasta,genus_species_cool.fna.gz"
+# specifying a file that lists fasta files to include as fastani references
 params.fastani_ref_line = "file_list.txt"
-params.current_datasets = false
-params.fastani_options  = "--matrix"
 ```
 
 More documentation about adding custom fastani references can be found on the [fastani wiki page](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastani).
