@@ -82,7 +82,7 @@ Further information on each of these params and how they affect the workflow are
 - [params.fastani_ref_list](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastani#custom-fastani-references)
 - [params.genome_sizes](https://github.com/UPHL-BioNGS/Grandeur/wiki/report#summary-or-final-report)
 - [params.sra_accessions](https://github.com/UPHL-BioNGS/Grandeur/wiki/test#test-subworkflow)
-- [params.minimum_reads](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment)
+- [params.minimum_reads](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment#relevant-params-with-their-default-values)
 - [params.datasets_max_genomes](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#option-2-paramscurrent_datasets--true)
 - [params.mash_max_hits](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance)
 - [params.min_core_genes](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis#phylogenetic-analysis)
