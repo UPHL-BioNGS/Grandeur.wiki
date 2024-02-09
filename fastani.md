@@ -1,6 +1,6 @@
-# Custom FastANI References
+# Additional FastANI References
 
-It is possible to customize a FastANI database for using in Grandeur.
+It is possible to add additional references for FastANI in Grandeur.
 
 ## Directions
 
