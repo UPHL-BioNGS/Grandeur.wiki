@@ -27,7 +27,7 @@ mashtree --> phytreeviz
 ```
 Relevant params ('params.msa' has be set to 'true'):
 ```
-# skips fastani, phytreeviz, and heatcluster in addition to the information subworkflow to speed up the workflow
+# skips fastani in addition to the information subworkflow to speed up the workflow
 params.skip_extras       = false
 # allows top fastani hits to be included in phylogenetic analysis
 params.fastani_include   = true
@@ -60,7 +60,7 @@ mashtree --> phytreeviz
 
 Relevant params ('params.msa' and 'params.fastani_include' are changed from their default value):
 ```
-# skips fastani, phytreeviz, and heatcluster in addition to the information subworkflow to speed up the workflow
+# skips fastani in addition to the information subworkflow to speed up the workflow
 params.skip_extras       = false
 # does not allow top fastani hits to be included in phylogenetic analysis
 params.fastani_include   = false
@@ -104,7 +104,7 @@ mashtree --> phytreeviz
 
 Relevant params ('params.extras' and 'params.msa' are changed from their default values):
 ```
-# skips fastani, phytreeviz, and heatcluster in addition to the information subworkflow to speed up the workflow
+# skips fastani in addition to the information subworkflow to speed up the workflow
 params.skip_extras       = true
 # specify outgroup for iqtree2
 params.iqtree2_outgroup  = ""
