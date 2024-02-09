@@ -20,19 +20,19 @@ And then the config file is specified with `-c` on the command line.
 nextflow run <workflow> -c sample.config
 ```
 Table of contents:
-- [Example 1]()
-- [Example 2]()
-- [Example 3]()
-- [Example 4]()
-- [Example 5]()
-- [Example 6]()
-- [Example 7]()
-- [Example 8]()
-- [Example 9]()
-- [Example 10]()
-- [Example 11]()
-- [Example 12]()
-- [Example 13]()
+- [Example 1](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-1)
+- [Example 2](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-2)
+- [Example 3](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-3)
+- [Example 4](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-4)
+- [Example 5](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-5)
+- [Example 6](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-6)
+- [Example 7](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-7)
+- [Example 8](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-8)
+- [Example 9](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-9)
+- [Example 10](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-10)
+- [Example 11](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-11)
+- [Example 12](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-12)
+- [Example 13](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-13)
 
 ## Example 1
 Default workflow from fastq files in a directory named 'reads' using singularity
