@@ -40,8 +40,8 @@ nextflow run UPHL-BioNGS/Grandeur -profile test,singularity
 Prior versions allowed more flexibility about which analyses were run. This was difficult to maintain. There are some processes that can be turned off:
 
 - `params.msa = false` is the default, but this skips multiple sequence alignment.
-- `params.current_datasets = false` will skip downloading genomes from NCBI and will instead use the genomes in the workflow
-- `params.information = false` will skip the information subworkflow
+- `params.current_datasets = false` is the default, but this will skip downloading genomes from NCBI for additional references in NCBI
+- `params.skip_extras = true` will skip the information subworkflow and anything outside of the core workflow
 
 ### What about CLIA validation?
 
@@ -75,9 +75,6 @@ As of the time of writing this README, reference-based alignment of SARS-CoV-2 i
 
 This workflow stands on the shoulders of giants. As such, please cite the individual tools that were useful for your manuscript so that those developers can continue to get funding. They are listed above. Mentioning this workflow in the text as "The Grandeur workflow v.VERSION (www.github.com/UPHL-BioNGS/Grandeur)" is good enough for [@erinyoung](https://github.com/erinyoung)'s ego.
 
-### Can I use roary's QC options with kraken?
-
-No. If there is interest in this feature, please contribute to the conversation at [StaPH-B/docker-builds](https://github.com/StaPH-B/docker-builds/issues/254).
 
 ### Can I re-use files?
 
@@ -94,7 +91,7 @@ A real use case from UPHL with a _Pseudomonas aeruginosa_
 nextflow run UPHL-BioNGS/Grandeur \
   -with-tower \
   -profile singularity,just_msa \
-  --outgroup GCF_000006765.1_ASM676v1_genomic \
+  --iqtree2_outgroup GCF_000006765.1_ASM676v1_genomic \
   --fastas fastas
 ```
 
@@ -111,4 +108,23 @@ directory
 
 ## Why do my E. coli samples have Shigella top hits and _visa versa_?
 
-E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and fastani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigatyper, which is a tool that specifically is used to identify Shigella species. 
+E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and fastani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigatyper, which is a tool that specifically is used to identify Shigella species.
+
+
+## How do I deal with "cannot pull from repository"?
+
+This happens when using `nextflow pull`, which is the recommended use of this workflow.
+
+Sometimes, however, there is an error:
+```
+$ nextflow pull UPHL-BioNGS/Grandeur
+Checking UPHL-BioNGS/Grandeur ...
+UPHL-BioNGS/Grandeur contains uncommitted changes -- cannot pull from repository
+```
+
+That's a nextflow error. The easiest way I've found to resolve this is to delete your local copy, which is likely at `~/.nextflow/assets/UPHL-BioNGS/Grandeur`.
+
+The command is something like
+```
+rm -rf ~/.nextflow/assets/UPHL-BioNGS/Grandeur
+```
