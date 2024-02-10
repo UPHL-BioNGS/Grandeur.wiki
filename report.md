@@ -7,10 +7,12 @@ It is helpful to have a small simple file with a summary of information. This fi
 
 If you are using nextflow tower to run this workflow (not using -with-tower on the command line), these files _should_ appear in the reports section.
 
-Coverage is likely the most important output from this subworkflow, and is dependent on the size of the genome in question. There is a json file with the expected sizes of each organism at [Grandeur/assets/genome_sizes.json](), which is determined by the top fastani hit. The end user can supply their own json file with `params.genome_sizes` or [submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues) if a genome size should be adjusted. 
+## Coverage estimates
+
+Coverage is likely the most important output from this subworkflow, and is dependent on the number of reads, the length of the reads, and the size of the genome in question. There is a json file with the expected sizes of each organism at [Grandeur/assets/genome_sizes.json](https://github.com/UPHL-BioNGS/Grandeur/blob/main/assets/genome_sizes.json), which is determined by the predicted organism. The end user can supply their own json file with `params.genome_sizes`. Please [submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues) if a genome size should be adjusted. 
 
 ## Summary
-Each process is designed to give some sort of output. These output files are collected and merged into the 'grandeur_extended_summary.tsv' (tab delimited) and 'grandeur_extended_summary.txt' (semi-colon delimited) files in the Grandeur/summary directory. These two files have a lot of columns, so a subset of these columns were chose for 'params.outdir/grandeur_summary.tsv' (tab delimited) and 'params.outdir/grandeur_summary.txt' (semi-colon delimited) in the main output directory. 
+Each process is designed to give some sort of output. These output files are collected and merged into the 'grandeur_extended_summary.tsv' (tab delimited) and 'grandeur_extended_summary.txt' (semi-colon delimited) files in the Grandeur/summary directory. These two files have a lot of columns, so a subset of these columns were chose for '{params.outdir}/grandeur_summary.tsv' (tab delimited) and '{params.outdir}/grandeur_summary.txt' (semi-colon delimited) in the main output directory. 
 
 ```mermaid
 ---
@@ -22,7 +24,11 @@ subworkflows --> extended_summary --> final_summary
 
 ## MultiQC
 
-MultiQC is a terrific tool that creates graphs from commonly used tools. The MultiQC_report.html file is located in 'params.outdir/multiqc'.
+MultiQC is a terrific tool that creates graphs from commonly used tools. 
+
+The goal has been to add each analysis to MultiQC is some way - of which some look worse than others.
+
+The MultiQC_report.html file is located in '{params.outdir}/multiqc'.
 
 ```mermaid
 ---
@@ -36,6 +42,9 @@ fastqc --> multiqc
 fastp --> multiqc
 quast --> multiqc
 prokka --> multiqc
+A[custom files] --> mqc_prep
+mqc_prep --> multiqc
+versions --> multiqc
 ```
 
 
