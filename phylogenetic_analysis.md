@@ -30,7 +30,7 @@ Relevant params ('params.msa' has be set to 'true'):
 # skips fastani in addition to the information subworkflow to speed up the workflow
 params.skip_extras       = false
 # allows top fastani hits to be included in phylogenetic analysis
-params.fastani_include   = true
+params.exclude_top_hit   = false
 # specify outgroup for iqtree2
 params.iqtree2_outgroup  = ""
 # must be set to true to allow subworkflow to run
@@ -41,7 +41,7 @@ params.min_core_genes    = 1500
 
 ## Not adding in the top hits from FastANI
 
-Adding in the top hit from FastANI may introduce genomes into the analysis that inhibit the workflow from moving forward. This behavior can be disabled by setting `params.fastani_include` to `false`. This is also the preferred option for when there's a desired outgroup.
+Adding in the top hit from FastANI may introduce genomes into the analysis that inhibit the workflow from moving forward. This behavior can be disabled by setting `params.exclude_top_hit` to `false`. This is also the preferred option for when there's a desired outgroup.
 
 ```mermaid
 ---
@@ -58,12 +58,12 @@ A --> mashtree
 mashtree --> phytreeviz
 ```
 
-Relevant params ('params.msa' and 'params.fastani_include' are changed from their default value):
+Relevant params ('params.msa' and 'params.exclude_top_hit' are changed from their default value):
 ```
 # skips fastani in addition to the information subworkflow to speed up the workflow
 params.skip_extras       = false
 # does not allow top fastani hits to be included in phylogenetic analysis
-params.fastani_include   = false
+params.exclude_top_hit   = true
 # specify outgroup for iqtree2
 params.iqtree2_outgroup  = ""
 # must be set to true to allow subworkflow to run
@@ -77,9 +77,9 @@ This is the rationale behind the 'params.iqtree2_outgroup'.
 
 The default workflow of Grandeur is to add in all the fastani top hits to the subsequent steps of the phylogenetic analysis workflow. These top hits cannot always be predicted beforehand, which makes specifying an outgroup in iqtree2 difficult. If there is a desire to use an outgroup, there are two methods for this:
 
-1. Use the default workflow with `params.fastani_include = true` and set the outgroup params to something that will fail (`params.iqtree2_outgroup = "doesntexist"`). This will cause the iqtree2 process to fail. The workflow can then be resumed with `-resume` and the correct `params.iqtree2_outgroup` ascertained from the sample names in the iqtree2 error.
+1. Use the default workflow with `params.exclude_top_hit = true` and set the outgroup params to something that will fail (`params.iqtree2_outgroup = "doesntexist"`). This will cause the iqtree2 process to fail. The workflow can then be resumed with `-resume` and the correct `params.iqtree2_outgroup` ascertained from the sample names in the iqtree2 error.
 
-2. Do not include the fastani top hits (`params.fastani_include = false`). Instead, use the contig files and other fasta files as input, and designate one of those inputs as the outgroup with `params.iqtree2_outgroup = "outgroup"`. The outgroup name would have to be consistent with the filename (i.e. "representative_genome.fasta" as an input file would be "representative_genome", without the ".fasta").
+2. Do not include the fastani top hits (`params.exclude_top_hit = false`). Instead, use the contig files and other fasta files as input, and designate one of those inputs as the outgroup with `params.iqtree2_outgroup = "outgroup"`. The outgroup name would have to be consistent with the filename (i.e. "representative_genome.fasta" as an input file would be "representative_genome", without the ".fasta").
 
 
 
