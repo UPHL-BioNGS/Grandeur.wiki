@@ -84,7 +84,7 @@ Further information on each of these params and how they affect the workflow are
 - [params.sra_accessions](https://github.com/UPHL-BioNGS/Grandeur/wiki/test#test-subworkflow)
 - [params.minimum_reads](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment#relevant-params-with-their-default-values)
 - [params.datasets_max_genomes](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#option-2-paramscurrent_datasets--true)
-- [params.mash_max_hits](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance)
+- [params.mash_max_hits](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance#relevant-params-with-their-default-values)
 - [params.min_core_genes](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis#phylogenetic-analysis)
 - [params.iqtree2_outgroup](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis#using-an-outgroup)
 - [params.current_datasets](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#option-2-paramscurrent_datasets--true)
