@@ -1,19 +1,45 @@
-# Dr PRG results
-
-Github link : https://github.com/mbhall88/drprg
-
-This process is run with default values.
+Dr PRG
 
 > Dr. PRG - Drug resistance Prediction with Reference Graphs️
 
+About : |
 > As the name suggests, Dr. PRG (pronounced "Doctor P-R-G") is a tool for predicting drug resistance from sequencing data.
-
-Citation : https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.001081
 
 Grandeur only uses Dr. PRG for TB antibiotic susceptible/resistant profiles.
 
-The main susceptible/resistant result from Dr. PRG can be found in the `${sample}.drprg.json` file in the `${params.outdir}/drprg/` directory.
+Documentation : https://github.com/mbhall88/drprg
 
+Citation : https://www.microbiologyresearch.org/content/journal/mgen/10.1099/mgen.0.001081
+
+Directory tree:
+```
+drprg/
+├── drprg_summary.tsv
+├── sample
+│   ├── discover
+│   │   ├── denovo_paths.txt
+│   │   ├── denovo_sequences.fa
+│   │   ├── discover.log
+│   │   └── sample
+│   │       ├── denovo_paths.txt
+│   │       ├── denovo_sequences.fa
+│   │       ├── sample.filtered.sam
+│   │       ├── pandora.consensus.fq.gz
+│   │       └── pandora.pangraph.gfa
+│   ├── kmer_covgs.txt
+│   ├── kmer_probs.txt
+│   ├── sample.drprg.bcf
+│   ├── sample.drprg.json
+│   ├── sample.filtered.sam
+│   ├── pandora.consensus.fq.gz
+│   ├── pandora_consensus.vcf
+│   ├── pandora_genotyped.vcf
+│   ├── pandora.log
+│   └── pandora.pangraph.gfa
+└── sample_drprg.tsv
+```
+
+Example file for an individual sample (sample.drprg.json)
 ```
 {
   "genes": {
@@ -936,4 +962,10 @@ The main susceptible/resistant result from Dr. PRG can be found in the `${sample
     "index": "20230308"
   }
 }
+```
+
+Example file for run (drprg/drprg_summary.tsv)
+```
+sample	genes_present	genes_absent	susceptibility
+myco_GCF_000195955.2	ahpC,ddn,eis,embA,embB,ethA,fabG1,gid,gyrA,gyrB,inhA,katG,pncA,rplC,rpoB,rpsL,rrs,tlyA		Amikacin,Capreomycin,Ciprofloxacin,Delamanid,Ethambutol,Ethionamide,Isoniazid,Kanamycin,Levofloxacin,Linezolid,Moxifloxacin,Ofloxacin,Pyrazinamide,Rifampicin,Streptomycin
 ```
