@@ -1,10 +1,43 @@
-per sample (plasmidfinder/$sample/data.json) - there are more files in there that might be relevant
+plasmidfinder
+
+About: |
+
+> Identifies plasmids in total or partial sequenced isolates of bacteria.
+
+Documentation : https://bitbucket.org/genomicepidemiology/plasmidfinder/src/master/
+
+Citation : https://pubmed.ncbi.nlm.nih.gov/24777092/
+
+Directory tree:
+```
+plasmidfinder/
+├── plasmidfinder_result.tsv
+├── sample
+│   ├── data.json
+│   ├── Hit_in_genome_seq.fsa
+│   ├── Plasmid_seqs.fsa
+│   ├── results_tab.tsv
+│   ├── results.txt
+│   └── tmp
+│       ├── out_enterobacteriaceae.xml
+│       ├── out_Inc18.xml
+│       ├── out_NT_Rep.xml
+│       ├── out_Rep1.xml
+│       ├── out_Rep2.xml
+│       ├── out_Rep3.xml
+│       ├── out_RepA_N.xml
+│       ├── out_RepL.xml
+│       └── out_Rep_trans.xml
+└── sample_plasmidfinder.tsv
+```
+
+Example file for an individual sample (sample/data.json)
 ```
 {"plasmidfinder": {"user_input": {"method": "blast", "filename(s)": ["Acinetobacter_GCF_008632635.1.fasta"], "file_format": "fasta"}, "run_info": {"date": "02.02.2024", "time": "18:22:58"}, "results": {"Enterobacteriaceae": {"enterobacteriaceae": "No hit found"}, "Gram Positive": {"Rep2": "No hit found", "RepL": "No hit found", "NT_Rep": "No hit found", "Inc18": "No hit found", "Rep1": "No hit found", "Rep_trans": "No hit found", "RepA_N": "No hit found", "Rep3": "No hit found"}}}}
 ```
 
 
-per run (plasmidfinder_results.tsv)
+Example file for a run (plasmidfinder_results.tsv)
 ```
 sample	Database	Plasmid	Identity	Query / Template length	Contig	Position in contig	Note	Accession number
 cronobacter_GCF_001277215.2	enterobacteriaceae	IncFIB(pCTU1)	91.1	809 / 809	NZ_CP013941.1 Cronobacter malonaticus LMG 23826 plasmid pCMA1, complete sequence	22368..23176	pCTU1	FN543094
@@ -39,5 +72,4 @@ streppneumo_GCA_000221985.1	Rep3	repUS37	100.0	810 / 810	CP002926.1 Streptococcu
 streppneumo_GCA_000221985.1	Rep_trans	repUS43	100.0	1206 / 1206	CP002925.1 Streptococcus pseudopneumoniae IS7493, complete genome	226996..228201	CDS12738(DOp1)	CP003584
 streppneumo_GCA_002076835.1	Rep1	rep13	100.0	846 / 846	CP020549.1 Streptococcus pneumoniae strain Hu17 chromosome, partial sequence	1116628..1117473	rep(pKH13)	EU170347
 streppneumo_GCA_002076835.1	Rep_trans	repUS43	100.0	1203 / 1206	CP020549.1 Streptococcus pneumoniae strain Hu17 chromosome, partial sequence	1258053..1259255	CDS12738(DOp1)	CP003584
-
 ```
