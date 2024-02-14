@@ -1,4 +1,21 @@
-per sample ($sample_amrfinder_plus.txt)
+AMRFinderPlus
+
+About: |
+> NCBI has developed AMRFinderPlus, a tool that identifies AMR genes, resistance-associated point mutations, and select other classes of genes using protein annotations and/or assembled nucleotide sequence. AMRFinderPlus is used in the [Pathogen Detection pipeline](https://www.ncbi.nlm.nih.gov/pathogens/pathogens_help/#data-processing), and these data are displayed in [NCBI’s Isolate Browser](https://www.ncbi.nlm.nih.gov/pathogens/isolates/). AMRFinderPlus relies on NCBI’s curated [Reference Gene Database](https://www.ncbi.nlm.nih.gov/pathogens/isolates#/refgene/) and curated collection of [Hidden Markov Models](https://ftp.ncbi.nlm.nih.gov/hmm/NCBIfam-AMRFinder/latest).
+
+- https://www.ncbi.nlm.nih.gov/pathogens/antimicrobial-resistance/AMRFinder/
+
+Documentation : https://github.com/ncbi/amr/wiki
+
+Citation : https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208984/
+
+Directory tree:
+```
+ncbi-AMRFinderplus/
+└── sample_amrfinder_plus.txt
+```
+
+Example file for an individual sample (sample_amrfinder_plus.txt)
 ```
 Name	Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference sequence	% Identity to reference sequence	Alignment length	Accession of closest sequence	Name of closest sequence	HMM id	HMM description
 Acinetobacter_GCF_008632635.1	NA	NZ_CP043953.1	1220312	1221460	-	blaADC-26	extended-spectrum class C beta-lactamase ADC-26	core	AMR	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	383	383	100.00	100.00	383	WP_001211238.1	extended-spectrum class C beta-lactamase ADC-26	NA	NA
@@ -8,10 +25,9 @@ Acinetobacter_GCF_008632635.1	NA	NZ_CP043953.1	2475404	2476690	+	abaF	fosfomycin
 Acinetobacter_GCF_008632635.1	NA	NZ_CP043953.1	3332855	3334102	+	nreB	nickel resistance MFS transporter NreB	plus	STRESS	METAL	NICKEL	NICKEL	BLASTX	416	416	100.00	98.32	416	ADY84088.1	nickel resistance MFS transporter NreB	NA	NA
 Acinetobacter_GCF_008632635.1	NA	NZ_CP043953.1	3804664	3805449	-	ant(3'')-IIa	aminoglycoside nucleotidyltransferase ANT(3'')-IIa	core	AMR	AMR	AMINOGLYCOSIDE	SPECTINOMYCIN/STREPTOMYCIN	BLASTX	262	262	100.00	98.47	262	WP_001112624.1	aminoglycoside nucleotidyltransferase ANT(3'')-IIa	NA	NA
 Acinetobacter_GCF_008632635.1	NA	NZ_CP043954.1	6961	7785	+	blaOXA-72	OXA-24 family carbapenem-hydrolyzing class D beta-lactamase OXA-72	core	AMR	AMR	BETA-LACTAM	CARBAPENEM	ALLELEX	275	275	100.00	100.00	275	WP_000713530.1	OXA-24 family carbapenem-hydrolyzing class D beta-lactamase OXA-72	NA	NA
-
 ```
 
-per run (amrfinderplus.txt)
+Example file for a run (amrfinderplus.txt)
 ```
 Name	Protein identifier	Contig id	Start	Stop	Strand	Gene symbol	Sequence name	Scope	Element type	Element subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference sequence	% Identity to reference sequence	Alignment length	Accession of closest sequence	Name of closest sequence	HMM id	HMM description
 Acinetobacter_GCF_008632635.1	NA	NZ_CP043953.1	1220312	1221460	-	blaADC-26	extended-spectrum class C beta-lactamase ADC-26	core	AMR	AMR	BETA-LACTAM	CEPHALOSPORIN	ALLELEX	383	383	100.00	100.00	383	WP_001211238.1	extended-spectrum class C beta-lactamase ADC-26	NA	NA
