@@ -1,4 +1,29 @@
-per sample ($sample/results_tab.tsv)
+SerotypeFinder
+
+About: |
+> SerotypeFinder identifies the serotype in total or partial sequenced isolates of E. coli.
+
+Documentation : https://bitbucket.org/genomicepidemiology/serotypefinder/overview
+
+Citation : 
+
+Directory tree:
+```
+serotypefinder/
+├── sample
+│   ├── data.json
+│   ├── Hit_in_genome_seq.fsa
+│   ├── results_tab.tsv
+│   ├── results.txt
+│   ├── Serotype_allele_seq.fsa
+│   └── tmp
+│       ├── out_H_type.xml
+│       └── out_O_type.xml
+├── sample_serotypefinder.tsv
+└── serotypefinder_results.txt
+```
+
+Example file for an individual sample (sample/results_tab.tsv)
 
 ```
 Database	Gene	Serotype	Identity	Template / HSP length	Contig	Position in contig	Accession number
@@ -9,7 +34,7 @@ O_type	wzx	O71	100.0	1275 / 1275	CP027546.1 Escherichia coli strain 2013C-4187 c
 ```
 
 
-per run (serotypefinder_results.txt)
+Example file for a run (serotypefinder_results.txt)
 ```
 sample	Database	Gene	Serotype	Identity	Template / HSP length	Contig	Position in contig	Accession number
 ecoli_GCA_003019175.1	H_type	fliC	H11	99.93	1459 / 1467	CP027546.1 Escherichia coli strain 2013C-4187 chromosome, complete genome	1705597..1707055	AY337465
