@@ -1,4 +1,25 @@
-single sample results (sample_fastani.csv)
+fastANI
+
+_Currently a core part of species determination in Grandeur_
+
+About: |
+
+> FastANI is developed for fast alignment-free computation of whole-genome Average Nucleotide Identity (ANI). ANI is defined as mean nucleotide identity of orthologous gene pairs shared between two microbial genomes. FastANI supports pairwise comparison of both complete and draft genome assemblies. Its underlying procedure follows a similar workflow as described by [Goris et al. 2007](http://www.ncbi.nlm.nih.gov/pubmed/17220447). However, it avoids expensive sequence alignments and uses [Mashmap](https://github.com/marbl/MashMap) as its MinHash based sequence mapping engine to compute the orthologous mappings and alignment identity estimates. Based on our experiments with complete and draft genomes, its accuracy is on par with [BLAST-based ANI solver](http://enve-omics.ce.gatech.edu/ani/) and it achieves two to three orders of magnitude speedup. Therefore, it is useful for pairwise ANI computation of large number of genome pairs. More details about its speed, accuracy and potential applications are described here: "[High Throughput ANI Analysis of 90K Prokaryotic Genomes Reveals Clear Species Boundaries](https://doi.org/10.1038/s41467-018-07641-9)".
+
+Documentation : https://github.com/ParBLiSS/FastANI
+
+Citation : https://pubmed.ncbi.nlm.nih.gov/30504855/
+
+Directory tree : 
+```
+fastani
+├── fastani_summary.csv
+├── sample_fastani.csv
+├── sample_fastani_len.csv
+└── sample.txt
+```
+
+Example file for an individual sample (sample_fastani.csv)
 ```
 sample,query,reference,ANI estimate,total query sequence fragments,fragments aligned as orthologous matches
 Acinetobacter_GCF_008632635.1,Acinetobacter_GCF_008632635.1.fasta,Acinetobacter_nosocomialis_GCF_005281455.1.fna.gz,91.9055,1121,1326
@@ -16,8 +37,7 @@ Acinetobacter_GCF_008632635.1,Acinetobacter_GCF_008632635.1.fasta,Acinetobacter_
 Acinetobacter_GCF_008632635.1,Acinetobacter_GCF_008632635.1.fasta,Acinetobacter_bereziniae_GCF_016576965.1.fna.gz,79.0598,423,1326
 ```
 
-
-summary for run (fastani_summary.csv)
+Example file for a run (fastani_summary.csv)
 ```
 sample,query,reference,ANI estimate,total query sequence fragments,fragments aligned as orthologous matches
 Acinetobacter_GCF_008632635.1,Acinetobacter_GCF_008632635.1.fasta,Acinetobacter_nosocomialis_GCF_005281455.1.fna.gz,91.9055,1121,1326
