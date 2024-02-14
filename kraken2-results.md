@@ -1,4 +1,26 @@
-per sample ${sample}_kraken2_report.txt
+Kraken2
+
+About: |
+> Kraken 2 is the newest version of Kraken, a taxonomic classification system using exact k-mer matches to achieve high accuracy and fast classification speeds. This classifier matches each k-mer within a query sequence to the lowest common ancestor (LCA) of all genomes containing the given k-mer. The k-mer assignments inform the classification algorithm.
+
+Documentation : https://ccb.jhu.edu/software/kraken2/
+
+Citation : https://genomebiology.biomedcentral.com/articles/10.1186/s13059-019-1891-0
+
+
+Directory tree:
+```
+kraken2/
+├── kraken2_summary.csv
+├── sample.cseqs_1.fastq.gz
+├── sample.cseqs_2.fastq.gz
+├── sample_kraken2_report.txt
+├── sample_reads_summary_kraken2.csv
+├── sample.useqs_1.fastq.gz
+└── sample.useqs_2.fastq.gz
+```
+
+Example file for an individual sample (sample_kraken2_report.txt)
 ```
  15.55	104265	104265	U	0	unclassified
  84.45	566464	723	R	1	root
@@ -627,10 +649,9 @@ per sample ${sample}_kraken2_report.txt
   0.00	4	0	F	2183	              Methanococcaceae
   0.00	4	0	G	2184	                Methanococcus
   0.00	4	4	S	39152	                  Methanococcus maripaludis
-
 ```
 
-per run (kraken2_summary.csv)
+Example file for a run (kraken2_summary.csv)
 ```
 Sample,Percentage of fragments,Number of fragments,Number of fragments assigned directly to this taxon,Rank code,NCBI taxonomic ID number,Scientific name
 82300018,10.47,70250,67638,S,1396,Bacillus_cereus
@@ -641,5 +662,4 @@ SRR14436834,25.84,56011,52581,S,40324,Stenotrophomonas_maltophilia
 SRR14634837,22.93,133316,128702,S,573,Klebsiella_pneumoniae
 SRR7738178,13.14,64174,64139,S,624,Shigella_sonnei
 SRR7889058,19.67,109778,98319,S,28901,Salmonella_enterica
-
 ```
