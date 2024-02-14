@@ -1,11 +1,29 @@
-single sample ($sample.mashdist.txt)
+mash
+
+About: |
+> Fast genome and metagenome distance estimation using MinHash
+
+Documentation : https://mash.readthedocs.io/en/latest/
+
+Citation : https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0997-x
+
+Directory tree:
+```
+mash
+├── mash_summary.csv
+├── sample.fasta.msh
+├── sample.mashdist.txt
+└── sample.summary.mash.csv
+```
+
+Example file for an individual sample (sample.mashdist.txt)
 ```
 NZ_CP043953.1_Acinetobacter_baumannii_strain_K09-14_chromosome_complete_genome	Acinetobacter_GCF_008632635.1.fasta	7.15897e-05	0	997/1000
 NZ_CP040105.1_Acinetobacter_nosocomialis_M2_chromosome_complete_genome	Acinetobacter_GCF_008632635.1.fasta	0.0782587	0	107/1000
 NZ_CP065820.1_Acinetobacter_seifertii_strain_S21_chromosome_complete_genome	Acinetobacter_GCF_008632635.1.fasta	0.0843302	0	93/1000
 ```
 
-summary for run (mash_summary.csv)
+Example file for a run (mash_summary.csv)
 ```
 sample,reference,query,mash-distance,P-value,matching-hashes,organism
 Acinetobacter_GCF_008632635.1,NZ_CP043953.1_Acinetobacter_baumannii_strain_K09-14_chromosome_complete_genome,Acinetobacter_GCF_008632635.1.fasta,7.15897e-05,0,997/1000,Acinetobacter_baumannii
