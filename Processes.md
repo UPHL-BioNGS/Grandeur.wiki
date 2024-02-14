@@ -1,5 +1,9 @@
 Processes
 
+The Grandeur workflow is broken into several [subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows) and each subworkflow calls multiple processes to analyze samples. Each process in Grandeur is intended to be beneficial to the end user in some way.
+
+There are many processes, and each has either been given its own wiki page with examples or is listed in the subworkflow that it functions inside.
+
 # [Processes](https://github.com/UPHL-BioNGS/Grandeur/wiki/Processes)
   * [amrfinderplus](https://github.com/UPHL-BioNGS/Grandeur/wiki/amrfinder)
   * [bbduk](https://github.com/UPHL-BioNGS/Grandeur/wiki/bbduk)
