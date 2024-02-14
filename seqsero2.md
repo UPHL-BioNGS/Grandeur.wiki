@@ -1,11 +1,31 @@
-per sample ($sample/SeqSero_result.tsv)
+SeqSero2
+
+About: |
+
+> Salmonella serotype prediction from genome sequencing data.
+
+Documentation : https://github.com/denglab/SeqSero2
+
+Citation : https://journals.asm.org/doi/10.1128/aem.01746-19
+
+Directory tree:
+```
+seqsero2
+├── sample
+│   ├── SeqSero_log.txt
+│   ├── SeqSero_result.tsv
+│   └── SeqSero_result.txt
+└── seqsero2_results.txt
+```
+
+Example file for an individual sample (sample/SeqSero_result.tsv)
 ```
 sample	Output directory	Input files	O antigen prediction	H1 antigen prediction(fliC)	H2 antigen prediction(fljB)	Predicted identification	Predicted antigenic profile	Predicted serotype	Note
 salm_GCA_001652385.2	/Volumes/IDGenomics_NAS/Bioinformatics/eriny/testing_grandeur/2024-02-02-02/work/37/b0828917a37fc243a4c41eec4e632c/seqsero2/salm_GCA_001652385.2	salm_GCA_001652385.2.fasta	4	i	1,2	Salmonella enterica subspecies enterica (subspecies I)	4:i:1,2	Typhimurium	
 
 ```
 
-per run (seqsero2_results.txt)
+Example file for a run (seqsero2_results.txt)
 ```
 sample	Output directory	Input files	O antigen prediction	H1 antigen prediction(fliC)	H2 antigen prediction(fljB)	Predicted identification	Predicted antigenic profile	Predicted serotype	Note
 salm_GCA_001652385.2	/Volumes/IDGenomics_NAS/Bioinformatics/eriny/testing_grandeur/2024-02-02-02/work/37/b0828917a37fc243a4c41eec4e632c/seqsero2/salm_GCA_001652385.2	salm_GCA_001652385.2.fasta	4	i	1,2	Salmonella enterica subspecies enterica (subspecies I)	4:i:1,2	Typhimurium	
