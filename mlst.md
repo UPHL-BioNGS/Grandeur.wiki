@@ -1,10 +1,29 @@
-sample ($sample_mlst.tsv)
+MLST
+
+About: |
+> Scan contig files against traditional PubMLST typing schemes
+
+Documentation : https://github.com/tseemann/mlst
+
+Citation : |
+
+> The mlst software incorporates components of the [PubMLST database](https://pubmlst.org/policy.shtml) which must be cited in any publications that use mlst:
+> "This publication made use of the PubMLST website (https://pubmlst.org/) developed by Keith Jolley [(Jolley & Maiden 2010, BMC Bioinformatics, 11:595)](https://doi.org/10.1186/1471-2105-11-595) and sited at the University of Oxford. The development of that website was funded by the Wellcome Trust".
+
+Directory tree:
+```
+mlst
+├── mlst_summary.tsv
+└── sample_mlst.tsv
+```
+
+Example file for an individual sample (sample_mlst.tsv)
 ```
 sample	filename	matching PubMLST scheme	ST	ID1	ID2	ID3	ID4	ID5	ID6	ID7	ID8	ID9	ID10	ID11	ID12	ID13	ID14	ID15
 Acinetobacter_GCF_008632635.1	Acinetobacter_GCF_008632635.1.fasta	abaumannii_2	46	Pas_cpn60(5)	Pas_fusA(12)	Pas_gltA(11)	Pas_pyrG(2)	Pas_recA(14)	Pas_rplB(9)	Pas_rpoB(14)
 ```
 
-Per run (mlst_summary.tsv)
+Example file for a run (mlst_summary.tsv)
 ```
 sample	filename	matching PubMLST scheme	ST	ID1	ID2	ID3	ID4	ID5	ID6	ID7	ID8	ID9	ID10	ID11	ID12	ID13	ID14	ID15
 Acinetobacter_GCF_008632635.1	Acinetobacter_GCF_008632635.1.fasta	abaumannii_2	46	Pas_cpn60(5)	Pas_fusA(12)	Pas_gltA(11)	Pas_pyrG(2)	Pas_recA(14)	Pas_rplB(9)	Pas_rpoB(14)
