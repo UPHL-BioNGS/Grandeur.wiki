@@ -1,4 +1,39 @@
-per sample (quast/$sample/report.tsv) - there are more files in there
+Quast
+
+About: |
+
+> QUAST evaluates genome assemblies.
+
+Documentation : https://quast.sourceforge.net/quast.html
+
+Citation : https://academic.oup.com/bioinformatics/article/29/8/1072/228832
+
+Directory tree:
+```
+quast
+├── quast_report.tsv
+├── sample
+│   ├── basic_stats
+│   │   ├── cumulative_plot.pdf
+│   │   ├── GC_content_plot.pdf
+│   │   ├── Nx_plot.pdf
+│   │   └── sample_GC_content_plot.pdf
+│   ├── icarus.html
+│   ├── icarus_viewers
+│   │   └── contig_size_viewer.html
+│   ├── quast.log
+│   ├── report.html
+│   ├── report.pdf
+│   ├── report.tex
+│   ├── report.tsv
+│   ├── report.txt
+│   ├── transposed_report.tex
+│   ├── transposed_report.tsv
+│   └── transposed_report.txt
+└── sample_quast_report.tsv
+```
+
+Example file for an individual sample (sample/report.tsv)
 ```
 Assembly	Acinetobacter_GCF_008632635.1
 # contigs (>= 0 bp)	2
@@ -25,7 +60,7 @@ L90	1
 # N's per 100 kbp	0.00
 ```
 
-per run (quast_report.tsv)
+Example file for a run (quast_report.tsv)
 ```
 sample	Assembly	# contigs (>= 0 bp)	# contigs (>= 1000 bp)	# contigs (>= 5000 bp)	# contigs (>= 10000 bp)	# contigs (>= 25000 bp)	# contigs (>= 50000 bp)	Total length (>= 0 bp)	Total length (>= 1000 bp)	Total length (>= 5000 bp)	Total length (>= 10000 bp)	Total length (>= 25000 bp)	Total length (>= 50000 bp)	# contigs	Largest contig	Total length	GC (%)	N50	N90	auN	L50	L90	# N's per 100 kbp
 Acinetobacter_GCF_008632635.1	Acinetobacter_GCF_008632635.1	2	2	2	1	1	1	3980230	3980230	3980230	3972439	3972439	3972439	2	3972439	3980230	38.99	3972439	3972439	3964678.5	1	1	0.00
@@ -54,5 +89,4 @@ vibrio_GCA_004355205.1	vibrio_GCA_004355205.1	2	2	2	2	2	2	5199428	5199428	519942
 vibrio_GCA_009665315.1	vibrio_GCA_009665315.1	2	2	2	2	2	2	5751647	5751647	5751647	5751647	5751647	5751647	2	3531034	5751647	44.96	3531034	2220613	3025102.8	1	2	0.00
 vibrio_GCA_009665515.2	vibrio_GCA_009665515.2	2	2	2	2	2	2	4098803	4098803	4098803	4098803	4098803	4098803	2	3051680	4098803	47.50	3051680	1047123	2539574.9	1	2	2.44
 vibrio_GCA_009763645.1	vibrio_GCA_009763645.1	2	2	2	2	2	2	5197133	5197133	5197133	5197133	5197133	5197133	2	3343366	5197133	45.31	3343366	1853767	2812040.5	1	2	0.00
-
 ```
