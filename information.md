@@ -1,24 +1,18 @@
 # Serotyping and other information subworkflow
 
-This subworkflow takes the species information from the [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools) (optional), [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2) (optional), [mash](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance), and [fastani](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity) subworkflows to set some flags for downstream species-specific processes as well as relevant processes for all samples. 
+This subworkflow takes the species information from the [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools) (optional), [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2) (optional), [mash](https://github.com/UPHL-BioNGS/Grandeur/wiki/min_hash_distance), and [fastani](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity) subworkflows to set some flags for downstream species-specific processes. 
 
 ```mermaid
 ---
 Information Subworkflow
 ---
 flowchart LR
-Q --> fastqc
-Q["fastq"] --> A
 F["fasta"] --> A
 blobtools .-> A["determine species"]
 kraken2 .-> A
 mash --> A
 fastani --> A
-A -- get size --> fastqscan
 A -- for plus --> AMRfinderPlus
-F --> quast
-F --> MSLT
-F --> plasmidfinder
 A -- if S. pyogenes --> emmtyper
 A -- if S. pneumoniae --> pbptyper
 A -- if Legionella --> elgato
