@@ -1,3 +1,23 @@
+HeatCluster
+
+About: |
+> a Python tool for visualizing SNP (Single Nucleotide Polymorphism) matrices generated via [SNP-dists](https://github.com/tseemann/snp-dists) as heatmaps
+
+Documentation : https://github.com/DrB-S/heatcluster
+
+Citation : 
+
+Directory tree:
+```
+heatcluster/
+├── heatcluster.png
+└── sorted_matrix.csv
+```
+
+Example files:
+
+heatcluster.png
+
 ![heatcluster](https://github.com/UPHL-BioNGS/Grandeur/assets/28793649/0d37f960-062e-44c4-9a61-12551ff8bab3)
 
 sorted_matrix.csv
