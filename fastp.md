@@ -1,8 +1,22 @@
-sample_fastp_R{1,2}.fastq.gz 
+fastp
 
-$sample_fastp.html
-$sample_fastp.json
+About: |
+> A tool designed to provide fast all-in-one preprocessing for FastQ files.
 
+Documentation : https://github.com/OpenGene/fastp
+
+Citation : https://onlinelibrary.wiley.com/doi/10.1002/imt2.107
+
+Directory tree:
+```
+fastp/
+├── sample_fastp.html
+├── sample_fastp.json
+├── sample_fastp_R1.fastq.gz
+└── sample_fastp_R2.fastq.gz
+```
+
+Example file for an individual sample (sample_fastp.json)
 ```
 {
 	"summary": {
