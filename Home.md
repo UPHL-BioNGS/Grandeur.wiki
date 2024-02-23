@@ -7,7 +7,7 @@ Grandeur is a nextflow workflow for working with bacterial isolates in a public 
 See [USAGE](https://github.com/UPHL-BioNGS/Grandeur/wiki/USAGE) for more information and [Examples](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples) for examples.
 
 ```
-nextflow run UPHL-BioNGS/Grandeur -profile docker --reads /path/to/reads/directory --fastas /path/to/fastas/directory --outdir /path/to/where/results/will/be/copied
+nextflow run UPHL-BioNGS/Grandeur -profile docker --sample_sheet sample_sheet.csv --outdir /path/to/where/results/will/be/copied
 ```
 
 ## The Problem
