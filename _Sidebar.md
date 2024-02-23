@@ -29,6 +29,7 @@
   * [blastn](https://github.com/UPHL-BioNGS/Grandeur/wiki/blastn)
   * [blobtools_*](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools-results)
   * [core_genome_evaluation](https://github.com/UPHL-BioNGS/Grandeur/wiki/core-genome-evaluation)
+  * [circulocov](https://github.com/UPHL-BioNGS/Grandeur/wiki/circulocov)
   * [datasets_*](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
   * [drprg](https://github.com/UPHL-BioNGS/Grandeur/wiki/drprg)
   * [elgato](https://github.com/UPHL-BioNGS/Grandeur/wiki/elgato)
