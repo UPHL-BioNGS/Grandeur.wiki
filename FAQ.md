@@ -25,7 +25,7 @@ nextflow run UPHL-BioNGS/Grandeur -profile singularity -c <path to user edited c
 
 ### Do you have test data?
 
-There are three test profiles for "Grandeur", they download reads from the SRA using the [sra-toolkit](https://hpc.nih.gov/apps/sratoolkit.html). 
+There are three test profiles for "Grandeur", they download reads from the [ENA](https://www.ebi.ac.uk/ena/browser/). 
 
 - `test0` downloads six samples from the SRA to run through the workflow with default settings
 - `test1` uses those same samples, but does not download genomes from NCBI
@@ -37,8 +37,9 @@ nextflow run UPHL-BioNGS/Grandeur -profile test,singularity
 
 ### How do I turn processes off?
 
-Prior versions allowed more flexibility about which analyses were run. This was difficult to maintain. There are some processes that can be turned off:
+Prior versions allowed more flexibility about which analyses were run. This was difficult to maintain. 
 
+There are some processes that can be turned off:
 - `params.msa = false` is the default, but this skips multiple sequence alignment.
 - `params.current_datasets = false` is the default, but this will skip downloading genomes from NCBI for additional references in NCBI
 - `params.skip_extras = true` will skip the information subworkflow and anything outside of the core workflow
@@ -68,8 +69,11 @@ Organisms with large genomes can still contribute to disease, but this is not th
 ### What about SARS-CoV-2?
 As of the time of writing this README, reference-based alignment of SARS-CoV-2 is still the norm. "Grandeur" is for _de novo_ assembly of things with small genomes. [Cecret](https://github.com/UPHL-BioNGS/Cecret) would be a better workflow for SARS-CoV-2 sequencing.
 
+### What about TB?
+We wholeheartedly recommend [TB-profiler](https://github.com/jodyphelan/TBProfiler) for Mycobacterium tuberculosis isolates. Grandeur does include some tools, such as [DrPRG](https://github.com/mbhall88/drprg) and [Mykrobe](https://github.com/Mykrobe-tools/mykrobe), but that is because they have proven useful **to us** for Nontuberculous mycobacteria (NTM).
+
 ### What is genome_sizes.json used for?
-[genome_sizes.json](./configs/genome_sizes.json) has a list of commonly sequenced organisms and the approximate expected genome size for each organism. This is only used for the "cg-pipeline" process to estimate coverage. A file from the **End User** can be used instead and specified with `params.genome_sizes`.
+[genome_sizes.json](./configs/genome_sizes.json) has a list of commonly sequenced organisms and the approximate expected genome size for each organism. This is only used for estimating expected coverage. A file from the **End User** can be used instead and specified with `params.genome_sizes`.
 
 ### How do I cite this workflow?
 
@@ -97,21 +101,14 @@ nextflow run UPHL-BioNGS/Grandeur \
 
 ### Can I start with prokka-annotated gff files?
 
-Yes, although this is now a more-hidden option because several **End Users** were trying to use gff files downloaded from NCBI instead of re-using gff files created from prokka.
+No. Prior versions allowed this, but it proved too difficult to support.
 
-Prokka annotated gff files (ending with 'gff') as follows or designate directory with 'params.gff' or '--gff'
-```
-directory
-└── gff
-     └── *gff
-```
-
-## Why do my E. coli samples have Shigella top hits and _visa versa_?
+### Why do my E. coli samples have Shigella top hits and _visa versa_?
 
 E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and fastani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigatyper, which is a tool that specifically is used to identify Shigella species.
 
 
-## How do I deal with "cannot pull from repository"?
+### How do I deal with "cannot pull from repository"?
 
 This happens when using `nextflow pull`, which is the recommended use of this workflow.
 
