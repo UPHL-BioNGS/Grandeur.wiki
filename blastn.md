@@ -15,7 +15,7 @@ blastn
 └── sample.tsv
 ```
 
-Example file for an individual sample (sample_amrfinder_plus.txt)
+Example file for an individual sample (sample.tsv)
 ```
 NODE_1_length_1242649_cov_15.856781	99287	2.645e+05	NODE_1_length_1242649_cov_15.856781	NC_003197.2	99.301	146305	963	31	985543	1131813	1370971	1224692	0.0
 NODE_1_length_1242649_cov_15.856781	1197719	55040	NODE_1_length_1242649_cov_15.856781	NC_021870.1	90.873	41087	3686	49	112636	153694	2245519	2204469	0.0
