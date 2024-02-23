@@ -11,6 +11,7 @@ There are many processes, and each has either been given its own wiki page with 
   * [blobtools_create](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools-results)
   * [blobtools_plot](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools-results)
   * [blobtools_view](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools-results)
+  * [circulocov](https://github.com/UPHL-BioNGS/Grandeur/wiki/circulocov)
   * [core_genome_evaluation](https://github.com/UPHL-BioNGS/Grandeur/wiki/core-genome-evaluation)
   * [datasets_download](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
   * [datasets_summary](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
