@@ -15,7 +15,6 @@ There are many processes, and each has either been given its own wiki page with 
   * [core_genome_evaluation](https://github.com/UPHL-BioNGS/Grandeur/wiki/core-genome-evaluation)
   * [datasets_download](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
   * [datasets_summary](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
-  * [download_sra](https://github.com/UPHL-BioNGS/Grandeur/wiki/test)
   * [drprg](https://github.com/UPHL-BioNGS/Grandeur/wiki/drprg)
   * [elgato](https://github.com/UPHL-BioNGS/Grandeur/wiki/elgato)
   * [emmtyper](https://github.com/UPHL-BioNGS/Grandeur/wiki/emmtyper)
