@@ -11,8 +11,8 @@ Citation : https://pubmed.ncbi.nlm.nih.gov/2231712/
 
 Directory tree:
 ```
-ncbi-AMRFinderplus/
-└── sample_amrfinder_plus.txt
+blastn
+└── sample.tsv
 ```
 
 Example file for an individual sample (sample_amrfinder_plus.txt)
