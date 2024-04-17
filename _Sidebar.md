@@ -39,6 +39,7 @@
   * [fastqc](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastqc)
   * [heatcluster](https://github.com/UPHL-BioNGS/Grandeur/wiki/heatcluster)
   * [iqtree2](https://github.com/UPHL-BioNGS/Grandeur/wiki/iqtree2)
+  * [kaptive](https://github.com/UPHL-BioNGS/Grandeur/wiki/kaptive)
   * [kleborate](https://github.com/UPHL-BioNGS/Grandeur/wiki/kleborate)
   * [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2-results)
   * [mash_*](https://github.com/UPHL-BioNGS/Grandeur/wiki/mash-results)
