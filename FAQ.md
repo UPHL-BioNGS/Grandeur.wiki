@@ -95,7 +95,6 @@ A real use case from UPHL with a _Pseudomonas aeruginosa_
 nextflow run UPHL-BioNGS/Grandeur \
   -with-tower \
   -profile singularity,just_msa \
-  --iqtree2_outgroup GCF_000006765.1_ASM676v1_genomic \
   --fastas fastas
 ```
 
@@ -105,7 +104,7 @@ No. Prior versions allowed this, but it proved too difficult to support.
 
 ### Why do my E. coli samples have Shigella top hits and _visa versa_?
 
-E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and fastani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigatyper, which is a tool that specifically is used to identify Shigella species.
+E. coli and Shigella both belong to family [_Enterobacteriaceae_](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5711669/) and are closely related. Thus, it should be the expectation that mash and skani will match E. coli samples with Shigella references or Shigella samples with E. coli references. We encourage users to place a high priority on the results from Shigapass, which is a tool that specifically is used to identify Shigella species.
 
 
 ### How do I deal with "cannot pull from repository"?
