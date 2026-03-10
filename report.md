@@ -49,7 +49,7 @@ The MultiQC_report.html file is located in '{params.outdir}/multiqc'.
 params.genome_sizes = "/path/to/genome_sizes.json"
 ```
 
-## Included 
+## Included processes
 - MQC_PREP is a custom process that takes the versions.yml files and other input and formats them for MULTIQC.
 - SUMMARY is a custom process that takes the results from ALL processes and creates summary files.
 - VERSIONS is a custom process that takes all the versions.yml files and parses them into one final file for MULTIQC.
