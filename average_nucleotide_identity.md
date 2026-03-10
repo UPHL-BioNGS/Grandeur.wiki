@@ -2,16 +2,17 @@
 
 After a few attempts to use other methods, Average Nucleotide Identity (ANI) seems to be the most robust in identifying isolate organisms. ANI calculates the genetic relatedness between assembled genomes and known reference genomes.
 
-### Custom REFERENCE process
-
 One of the limiting factors of using ANI is a requirement to use some sort of reference sequence. There are millions of available bacterial genomes, however, and the definitions of a species is constantly being adjusted. To maintain a balance between stability and being up-to-date, GRANDEUR has three options in supplying references for ANI prediction.
 
 Also, please note that tools like MASH and SKANI have limitations on species identification. Many closely-related species, such as different 
 _Salmonella enterica_ subspecies or E. coli and Shigella, may have top MASH or SKANI hits in a closely related subtype as opposed to its own subtype.
 
-## Option 1: Using the included reference (default)
+
+### Custom REFERENCE process
 
 UPHL's cloud infrastructure is such that the GitHub repository for Grandeur must be less than 15 MB and any files must be supplied with the workflow as internet connectivity is cut off. Therefore, Grandeur's reference files are packages in a [docker container](https://hub.docker.com/r/staphb/grandeur_ref). This is the primary reason why Grandeur cannot run without some sort of container management system. Nothing substantial is run in the `REFERENCES` process.
+
+## Option 1: Using the included reference (default)
 
 If additional references are wanted, [please submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues).
 
@@ -47,9 +48,7 @@ id7["Extract included references"] --> id6
 
 ### Custom SPECIES process
 
-This workflow uses two custom processes that don't use external tools.
-
-- SPECIES takes the information from KRAKEN2, MASH, SYLPH, and SPESTIMATOR to get a list of accessions and taxons for download. This is given it's own process since some of the files (especially from MASH) are very large and could overload the head node.
+`SPECIES` takes the information from `KRAKEN2`, `MASH`, `SYLPH`, and `SPESTIMATOR` to get a list of accessions and taxons for download. This is given it's own process since some of the files (especially from MASH) are very large and could overload the head node.
 
 ## Option 3: Adding references
 
@@ -91,8 +90,8 @@ params.skip_extras       = false
 ## Included processes
 - [DATASETS_SUMMARY](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
 - [DATASETS_DOWNLOAD](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
-- [REFERENCES]()
+- [REFERENCES](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#custom-reference-process)
 - [SKANI_SKETCH](https://github.com/UPHL-BioNGS/Grandeur/wiki/skani)
 - [SKANI_DIST](https://github.com/UPHL-BioNGS/Grandeur/wiki/skani)
-- [SPECIES]()
+- [SPECIES](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#custom-species-process)
 - [SPESTIMATOR](https://github.com/UPHL-BioNGS/Grandeur/wiki/spestimator)
