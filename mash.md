@@ -7,15 +7,18 @@ The mash reference file `/db/RefSeqSketchesDefaults.msh` found in the [staphb/ma
 A more-current mash reference file prepared for Grandeur has been uploaded to [Zenodo](https://zenodo.org/record/7348463#.Y9galnbMJPY) and can be downloaded via a browser or from the command line with 
 
 ```bash
-wget https://zenodo.org/record/7887021/files/rep-genomes.msh
+wget https://zenodo.org/records/7348463/files/rep-genomes.msh
 ```
 
-Then set the params.mash_db parameter to your new file on the command line or in a config file.
-```
-params.mash_db = "/path/to/rep-genomes.msh"
+## Using the MASH database in GRANDEUR
+
+```bash
+nextflow run UPHL-BioNGS/Grandeur --mash_db rep-genomes.msh
 ```
 
-This file was created with [mash](https://mash.readthedocs.io/en/latest/) and [datasets](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/) with [Grandeur/bin/new_mash_ref.sh](https://github.com/UPHL-BioNGS/Grandeur/tree/main/bin/new_mash_ref.sh)
+## Creating a custom MASH database for GRANDEUR
+
+This file was created with [mash](https://mash.readthedocs.io/en/latest/) and [datasets](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/how-tos/genomes/).
 
 ```bash
 # getting the ids for representative genomes
