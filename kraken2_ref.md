@@ -1,15 +1,19 @@
-# Custom Kraken2 databases
+# Downloading the KRAKEN2 Database
 
-A list of pre-made Kraken2 databases can be found and downloaded at [https://benlangmead.github.io/aws-indexes/k2](https://benlangmead.github.io/aws-indexes/k2)
+GRANDEUR can run KRAKEN2 on clean reads, but there must be a provided KRAKEN2 database. This database is approximately 8GB. A list of pre-made Kraken2 databases can be found and downloaded at [https://benlangmead.github.io/aws-indexes/k2](https://benlangmead.github.io/aws-indexes/k2)
 
 ```bash
-# downloading the Kraken2 database
-wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08gb_20231009.tar.gz
+# downloading the standard 8GB Kraken2 database
+wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20251015.tar.gz
 # extracting the files
-tar -zxvf k2_standard_08gb_20231009.tar.gz
+tar -zxvf k2_standard_08_GB_20251015.tar.gz
 ```
 
-Then set the `params.kraken2_db` parameter to your new directory on the command line, or in a config file.
+## Using the KRAKEN2 database in GRANDEUR
+
+Using the kraken2_db parameter.
+
 ```bash
-params.kraken2_db = '/path/to/kraken2_db'
+nextflow run UPHL-BioNGS/Grandeur --kraken2_db /path/to/extracted/kraken2_database/directory
 ```
+
