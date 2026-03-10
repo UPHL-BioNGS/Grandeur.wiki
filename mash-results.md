@@ -1,4 +1,4 @@
-mash
+#  mash
 
 About: |
 > Fast genome and metagenome distance estimation using MinHash
