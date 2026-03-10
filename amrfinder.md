@@ -1,4 +1,4 @@
-AMRFinderPlus
+# AMRFinderPlus
 
 About: |
 > NCBI has developed AMRFinderPlus, a tool that identifies AMR genes, resistance-associated point mutations, and select other classes of genes using protein annotations and/or assembled nucleotide sequence. AMRFinderPlus is used in the [Pathogen Detection pipeline](https://www.ncbi.nlm.nih.gov/pathogens/pathogens_help/#data-processing), and these data are displayed in [NCBI’s Isolate Browser](https://www.ncbi.nlm.nih.gov/pathogens/isolates/). AMRFinderPlus relies on NCBI’s curated [Reference Gene Database](https://www.ncbi.nlm.nih.gov/pathogens/isolates#/refgene/) and curated collection of [Hidden Markov Models](https://ftp.ncbi.nlm.nih.gov/hmm/NCBIfam-AMRFinder/latest).
