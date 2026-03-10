@@ -1,6 +1,10 @@
 # AVERAGE_NUCLEOTIDE_IDENTITY
 
-One of the limiting factors of using Average Nucleotide Identity (ANI) is a requirement to use some sort of reference sequence. There are millions of available bacterial genomes, however, and the definitions of a species is constantly being adjusted. To maintain a balance between stability and being up-to-date, GRANDEUR has three options in supplying references for ANI prediction.
+After a few attempts to use other methods, Average Nucleotide Identity (ANI) seems to be the most robust in identifying isolate organisms. ANI calculates the genetic relatedness between assembled genomes and known reference genomes.
+
+### Custom REFERENCE process
+
+One of the limiting factors of using ANI is a requirement to use some sort of reference sequence. There are millions of available bacterial genomes, however, and the definitions of a species is constantly being adjusted. To maintain a balance between stability and being up-to-date, GRANDEUR has three options in supplying references for ANI prediction.
 
 Also, please note that tools like MASH and SKANI have limitations on species identification. Many closely-related species, such as different 
 _Salmonella enterica_ subspecies or E. coli and Shigella, may have top MASH or SKANI hits in a closely related subtype as opposed to its own subtype.
@@ -24,7 +28,7 @@ id5["Extract included references"] --> id6["SKANI"]
 
 For this option, set `params.current_datasets = true`. 
 
-Multiple processes in Grandeur have some sort of speciation aspect, including [MASH](https://github.com/marbl/Mash), [SPESTIMATOR](https://github.com/erinyoung/Spestimator), [SYLPH](https://github.com/bluenote-1577/sylph) (optional), and [kraken2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI. The genomes in this list are then downloaded during the workflow and used as the reference in [SKANI](https://github.com/bluenote-1577/skani).
+Multiple processes in Grandeur have some sort of speciation aspect, including [MASH](https://github.com/marbl/Mash), [SPESTIMATOR](https://github.com/erinyoung/Spestimator), [SYLPH](https://github.com/bluenote-1577/sylph) (optional), and [KRAKEN2](https://ccb.jhu.edu/software/kraken2/) (optional). The results from these processes are used to create a list of genomes to download from NCBI. The genomes in this list are then downloaded during the workflow and used as the reference in [SKANI](https://github.com/bluenote-1577/skani).
 
 ```mermaid
 ---
@@ -40,6 +44,12 @@ id2 --> id5["download genomes with datasets"]
 id5 --> id6["SKANI"]
 id7["Extract included references"] --> id6
 ```
+
+### Custom SPECIES process
+
+This workflow uses two custom processes that don't use external tools.
+
+- SPECIES takes the information from KRAKEN2, MASH, SYLPH, and SPESTIMATOR to get a list of accessions and taxons for download. This is given it's own process since some of the files (especially from MASH) are very large and could overload the head node.
 
 ## Option 3: Adding references
 
@@ -82,7 +92,7 @@ params.skip_extras       = false
 - [DATASETS_SUMMARY](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
 - [DATASETS_DOWNLOAD](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
 - [REFERENCES]()
-- [SKANI_SKETCH]()
-- [SKANI_DIST]()
+- [SKANI_SKETCH](https://github.com/UPHL-BioNGS/Grandeur/wiki/skani)
+- [SKANI_DIST](https://github.com/UPHL-BioNGS/Grandeur/wiki/skani)
 - [SPECIES]()
-- [SPESTIMATOR]()
+- [SPESTIMATOR](https://github.com/UPHL-BioNGS/Grandeur/wiki/spestimator)
