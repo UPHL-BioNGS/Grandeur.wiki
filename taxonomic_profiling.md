@@ -41,7 +41,7 @@ More documentation about adding custom references can be found on a separate [wi
 - [kraken2_db](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2_ref)
 
 ## Included processes
-- [KRAKEN2](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
-- [MASH_DIST](https://github.com/UPHL-BioNGS/Grandeur/wiki/datasets)
-- [MASH_SCREEN](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity#custom-reference-process)
-- [SYLPH](https://github.com/UPHL-BioNGS/Grandeur/wiki/spestimator)
+- [KRAKEN2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2-results)
+- [MASH_DIST](https://github.com/UPHL-BioNGS/Grandeur/wiki/mash-results)
+- [MASH_SCREEN](https://github.com/UPHL-BioNGS/Grandeur/wiki/mash-results)
+- [SYLPH](https://github.com/UPHL-BioNGS/Grandeur/wiki/sylph)
