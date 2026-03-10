@@ -6,6 +6,6 @@ Many of the included tools are only as good as their database. As such, there ar
 - [skani]()
 - [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2_ref)
 - [sylph]()
-- [checkm2]()
+- [checkm2](https://github.com/UPHL-BioNGS/Grandeur/wiki/checkm2_database)
 
 Each has their own wiki page for instructions on how to create and use a custom database or reference.
