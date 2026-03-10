@@ -12,7 +12,7 @@
   * [Example Use Cases](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples)
 
 * [Subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows)
-  * [de_novo_alignment](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment)
+  * [DE_NOVO_ALIGNMENT](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment)
   * [quality_assessment](https://github.com/UPHL-BioNGS/Grandeur/wiki/Quality-Assessment)
   * [average_nucleotide_identity](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity)
   * [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools)
