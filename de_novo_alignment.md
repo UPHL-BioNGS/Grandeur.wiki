@@ -21,3 +21,7 @@ contigs --> A
 # samples with less than this value will not proceed to assembly
 params.minimum_reads  = 10000
 ```
+
+## Included processes
+- [fastp](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastp)
+- [spades](https://github.com/UPHL-BioNGS/Grandeur/wiki/spades)
