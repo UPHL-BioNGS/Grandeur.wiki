@@ -1,6 +1,6 @@
 # Downloading the CheckM2 Database
 
-GRANDEUR can run CHECKM2 on assembled congits, but there must be a provided CheckM2 database. This database is approximately 3GB (compressed) and contains the machine learning models and reference data required for metagenome-assembled genome (MAG) quality assessment.
+GRANDEUR can run CHECKM2 on assembled contigs, but there must be a provided CheckM2 database. This database is approximately 3GB (compressed) and contains the machine learning models and reference data required for metagenome-assembled genome (MAG) quality assessment.
 
 Below are two methods for downloading the database, followed by instructions on how to supply it to a Nextflow command.
 
