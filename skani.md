@@ -1,0 +1,176 @@
+# SKANI
+
+About: |
+> skani is a program for calculating average nucleotide identity (ANI) and aligned fraction (AF) for DNA sequences (contigs/MAGs/genomes) and ANI > ~80%.
+> 
+> skani uses an approximate mapping method without base-level alignment to get ANI. It is magnitudes faster than BLAST-based methods and almost as accurate.
+
+Of note, SKANI_SKETCH simply creates a sketch from all input reference files and does not publish any files. This can be adjusted in a config file. The resultant files are from SKANI_SKETCH.
+
+- https://github.com/bluenote-1577/skani
+
+Documentation : https://github.com/bluenote-1577/skani/wiki/skani-basic-usage-guide
+
+Citation : https://doi.org/10.1038/s41592-023-02018-3
+
+Directory tree:
+```
+skani/
+├── skani_summary.tsv
+└── sample_skani.tsv
+```
+
+Example file for an individual sample (sample_skani.tsv)
+```
+Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+Ralstonia_pickettii_GCF_902374465.1.fna.gz	ralstonia_GCF_021173085.1.fasta	91.54	69.85	69.12	NZ_CABKQE010000001.1	NZ_CP076413.1
+```
+
+Example file for a run (skani_summary.tsv)
+```
+sample	Ref_file	Query_file	ANI	Align_fraction_ref	Align_fraction_query	Ref_name	Query_name
+Acinetobacter_GCF_008632635.1	Acinetobacter_baumannii_GCF_008632635.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	100.00	100.00	100.00	NZ_CP043953.1	NZ_CP043953.1
+Acinetobacter_GCF_008632635.1	Acinetobacter_baumannii_GCF_009035845.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	98.08	88.10	88.51	NZ_CP045110.1	NZ_CP043953.1
+Acinetobacter_GCF_008632635.1	Acinetobacter_nosocomialis_GCF_005281455.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	91.74	77.55	74.52	NZ_CP040105.1	NZ_CP043953.1
+Acinetobacter_GCF_008632635.1	Acinetobacter_seifertii_GCF_016064815.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	90.55	67.12	68.65	NZ_CP065820.1	NZ_CP043953.1
+Acinetobacter_GCF_008632635.1	Acinetobacter_pittii_GCF_000191145.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	89.88	63.97	62.08	NC_016603.1	NZ_CP043953.1
+Acinetobacter_GCF_008632635.1	Acinetobacter_lactucae_GCF_013122135.1.fna.gz	Acinetobacter_GCF_008632635.1.fasta	89.17	59.40	59.30	NZ_CP053391.1	NZ_CP043953.1
+Neisseria_GCA_022869645.1	Neisseria_gonorrhoeae_GCF_013030075.1.fna.gz	Neisseria_GCA_022869645.1.fasta	94.73	73.85	73.52	NZ_AP023069.1	CP064367.1
+SRR11725329	Shigella_boydii_GCF_002290485.1.fna.gz	SRR11725329_contigs.fa	96.80	79.63	73.05	NZ_NIYS01000094.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_coli_GCF_000005845.2.fna.gz	SRR11725329_contigs.fa	96.56	82.98	73.22	NC_000913.3	NODE_1_length_621069_cov_19.361990
+SRR11725329	Shigella_dysenteriae_GCF_022354085.1.fna.gz	SRR11725329_contigs.fa	96.56	75.21	74.24	NZ_CP055055.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Shigella_sonnei_GCF_013374815.1.fna.gz	SRR11725329_contigs.fa	96.56	79.91	72.35	NZ_CP055292.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_coli_GCF_002741475.1.fna.gz	SRR11725329_contigs.fa	96.40	77.74	73.19	NZ_CP024245.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_coli_GCF_000008865.2.fna.gz	SRR11725329_contigs.fa	96.40	69.40	73.82	NC_002695.2	NODE_1_length_621069_cov_19.361990
+SRR11725329	Shigella_flexneri_GCF_000006925.2.fna.gz	SRR11725329_contigs.fa	96.40	73.12	67.12	NC_004337.2	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_fergusonii_GCF_020097475.1.fna.gz	SRR11725329_contigs.fa	91.65	50.86	44.92	NZ_CP083638.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_fergusonii_GCF_000026225.1.fna.gz	SRR11725329_contigs.fa	91.60	50.80	44.85	NC_011740.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_albertii_GCF_016904755.1.fna.gz	SRR11725329_contigs.fa	90.12	61.97	54.57	NZ_CP070290.1	NODE_1_length_621069_cov_19.361990
+SRR11725329	Escherichia_albertii_GCF_000512125.1.fna.gz	SRR11725329_contigs.fa	90.04	59.17	52.89	NZ_CP007025.1	NODE_1_length_621069_cov_19.361990
+SRR13643280	Acinetobacter_baumannii_GCF_008632635.1.fna.gz	SRR13643280_contigs.fa	98.08	86.98	88.93	NZ_CP043953.1	NODE_1_length_234757_cov_25.682543
+SRR13643280	Acinetobacter_baumannii_GCF_009035845.1.fna.gz	SRR13643280_contigs.fa	98.08	87.44	89.83	NZ_CP045110.1	NODE_1_length_234757_cov_25.682543
+SRR13643280	Acinetobacter_nosocomialis_GCF_005281455.1.fna.gz	SRR13643280_contigs.fa	91.90	74.52	73.23	NZ_CP040105.1	NODE_1_length_234757_cov_25.682543
+SRR13643280	Acinetobacter_seifertii_GCF_016064815.1.fna.gz	SRR13643280_contigs.fa	90.65	63.94	66.86	NZ_CP065820.1	NODE_1_length_234757_cov_25.682543
+SRR13643280	Acinetobacter_pittii_GCF_000191145.1.fna.gz	SRR13643280_contigs.fa	89.72	62.19	61.71	NC_016603.1	NODE_1_length_234757_cov_25.682543
+SRR13643280	Acinetobacter_lactucae_GCF_013122135.1.fna.gz	SRR13643280_contigs.fa	89.13	58.07	59.27	NZ_CP053391.1	NODE_1_length_234757_cov_25.682543
+SRR14436834	Stenotrophomonas_maltophilia_GCF_900475405.1.fna.gz	SRR14436834_contigs.fa	92.13	72.72	69.54	NZ_LS483377.1	NODE_1_length_126274_cov_11.949745
+SRR14634837	Klebsiella_pneumoniae_GCF_022869665.1.fna.gz	SRR14634837_contigs.fa	99.02	85.14	83.21	NZ_CP064368.1	NODE_1_length_712991_cov_19.756847
+SRR14634837	Klebsiella_pneumoniae_GCF_000240185.1.fna.gz	SRR14634837_contigs.fa	98.92	87.61	87.45	NC_016845.1	NODE_1_length_712991_cov_19.756847
+SRR14634837	Klebsiella_pneumoniae_GCF_022699345.1.fna.gz	SRR14634837_contigs.fa	98.81	80.27	85.67	NZ_CP093854.1	NODE_1_length_712991_cov_19.756847
+SRR14634837	Klebsiella_variicola_GCF_009648975.1.fna.gz	SRR14634837_contigs.fa	94.55	80.87	78.65	NZ_CP045783.1	NODE_1_length_712991_cov_19.756847
+SRR14634837	Klebsiella_quasipneumoniae_GCF_020099175.1.fna.gz	SRR14634837_contigs.fa	93.92	80.26	77.53	NZ_CP083633.1	NODE_1_length_712991_cov_19.756847
+SRR14634837	Klebsiella_quasipneumoniae_GCF_016415705.1.fna.gz	SRR14634837_contigs.fa	93.89	82.04	77.69	NZ_CP065838.1	NODE_1_length_712991_cov_19.756847
+SRR7738178	Escherichia_coli_GCF_002741475.1.fna.gz	SRR7738178_contigs.fa	98.76	80.62	85.08	NZ_CP024245.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Shigella_sonnei_GCF_013374815.1.fna.gz	SRR7738178_contigs.fa	98.72	84.23	85.49	NZ_CP055292.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Shigella_boydii_GCF_002290485.1.fna.gz	SRR7738178_contigs.fa	98.63	80.97	83.26	NZ_NIYS01000094.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_coli_GCF_000005845.2.fna.gz	SRR7738178_contigs.fa	98.41	84.11	83.20	NC_000913.3	NODE_1_length_88339_cov_15.813325
+SRR7738178	Shigella_flexneri_GCF_000006925.2.fna.gz	SRR7738178_contigs.fa	98.20	76.94	79.18	NC_004337.2	NODE_1_length_88339_cov_15.813325
+SRR7738178	Shigella_dysenteriae_GCF_022354085.1.fna.gz	SRR7738178_contigs.fa	98.08	75.06	83.06	NZ_CP055055.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_coli_GCF_000008865.2.fna.gz	SRR7738178_contigs.fa	97.87	70.58	84.14	NC_002695.2	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_fergusonii_GCF_020097475.1.fna.gz	SRR7738178_contigs.fa	91.89	47.22	46.75	NZ_CP083638.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_fergusonii_GCF_000026225.1.fna.gz	SRR7738178_contigs.fa	91.89	47.17	46.68	NC_011740.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_albertii_GCF_016904755.1.fna.gz	SRR7738178_contigs.fa	90.17	57.39	56.65	NZ_CP070290.1	NODE_1_length_88339_cov_15.813325
+SRR7738178	Escherichia_albertii_GCF_000512125.1.fna.gz	SRR7738178_contigs.fa	90.10	56.04	56.15	NZ_CP007025.1	NODE_1_length_88339_cov_15.813325
+SRR7889058	Salmonella_enterica_GCF_000006945.2.fna.gz	SRR7889058_contigs.fa	98.97	91.13	95.22	NC_003197.2	NODE_1_length_1242649_cov_15.857142
+SRR7889058	Salmonella_enterica_GCA_011388235.1.fna.gz	SRR7889058_contigs.fa	98.80	93.83	92.14	CP035639.1	NODE_1_length_1242649_cov_15.857142
+SRR7889058	Salmonella_enterica_GCA_013588055.1.fna.gz	SRR7889058_contigs.fa	90.02	67.57	63.32	CP045914.1	NODE_1_length_1242649_cov_15.857142
+SRR7889058	Salmonella_bongori_GCF_000439255.1.fna.gz	SRR7889058_contigs.fa	90.02	63.56	64.02	NC_021870.1	NODE_1_length_1242649_cov_15.857142
+burkholderia_GCF_009586235.1	Burkholderia_cepacia_GCF_009586235.1.fna.gz	burkholderia_GCF_009586235.1.fasta	100.00	100.00	100.00	NZ_CP045235.1	NZ_CP045235.1
+burkholderia_GCF_009586235.1	Burkholderia_multivorans_GCF_003019965.1.fna.gz	burkholderia_GCF_009586235.1.fasta	88.80	48.72	36.82	NZ_CP020397.1	NZ_CP045235.1
+cronobacter_GCF_001277215.2	Cronobacter_malonaticus_GCF_001277215.2.fna.gz	cronobacter_GCF_001277215.2.fasta	100.00	100.00	100.00	NZ_CP013940.1	NZ_CP013940.1
+cronobacter_GCF_001277215.2	Cronobacter_sakazakii_GCF_003516125.1.fna.gz	cronobacter_GCF_001277215.2.fasta	94.82	86.23	85.54	NZ_CP027107.1	NZ_CP013940.1
+cronobacter_GCF_001277215.2	Cronobacter_universalis_GCF_001277175.1.fna.gz	cronobacter_GCF_001277215.2.fasta	94.27	86.30	85.59	NZ_CP012257.1	NZ_CP013940.1
+cronobacter_GCF_001277215.2	Cronobacter_turicensis_GCF_011605535.1.fna.gz	cronobacter_GCF_001277215.2.fasta	92.97	82.31	82.17	NZ_JAANQI010000005.1	NZ_CP013940.1
+cronobacter_GCF_001277215.2	Cronobacter_dublinensis_GCF_001277235.1.fna.gz	cronobacter_GCF_001277215.2.fasta	90.05	66.58	68.88	NZ_CP012266.1	NZ_CP013940.1
+cronobacter_GCF_001277215.2	Cronobacter_muytjensii_GCF_001277195.1.fna.gz	cronobacter_GCF_001277215.2.fasta	89.79	68.27	66.60	NZ_CP012268.1	NZ_CP013940.1
+ecoli_GCA_003019175.1	Shigella_sonnei_GCF_013374815.1.fna.gz	ecoli_GCA_003019175.1.fasta	99.02	92.61	78.69	NZ_CP055292.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_coli_GCF_002741475.1.fna.gz	ecoli_GCA_003019175.1.fasta	98.92	88.87	78.51	NZ_CP024245.1	CP027546.1
+ecoli_GCA_003019175.1	Shigella_boydii_GCF_002290485.1.fna.gz	ecoli_GCA_003019175.1.fasta	98.84	87.92	75.69	NZ_NIYS01000094.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_coli_GCF_000005845.2.fna.gz	ecoli_GCA_003019175.1.fasta	98.47	91.06	75.40	NC_000913.3	CP027546.1
+ecoli_GCA_003019175.1	Shigella_flexneri_GCF_000006925.2.fna.gz	ecoli_GCA_003019175.1.fasta	98.26	80.64	69.47	NC_004337.2	CP027546.1
+ecoli_GCA_003019175.1	Shigella_dysenteriae_GCF_022354085.1.fna.gz	ecoli_GCA_003019175.1.fasta	98.00	80.69	74.75	NZ_CP055055.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_coli_GCF_000008865.2.fna.gz	ecoli_GCA_003019175.1.fasta	97.82	83.15	82.99	NC_002695.2	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_fergusonii_GCF_020097475.1.fna.gz	ecoli_GCA_003019175.1.fasta	92.05	51.40	42.60	NZ_CP083638.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_fergusonii_GCF_000026225.1.fna.gz	ecoli_GCA_003019175.1.fasta	91.97	51.30	42.50	NC_011740.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_albertii_GCF_000512125.1.fna.gz	ecoli_GCA_003019175.1.fasta	90.36	60.27	50.55	NZ_CP007025.1	CP027546.1
+ecoli_GCA_003019175.1	Escherichia_albertii_GCF_016904755.1.fna.gz	ecoli_GCA_003019175.1.fasta	90.16	61.73	51.01	NZ_CP070290.1	CP027546.1
+ecoli_GCA_009738455.1	Escherichia_coli_GCF_000008865.2.fna.gz	ecoli_GCA_009738455.1.fasta	99.87	97.31	97.06	NC_002695.2	CP046527.1
+ecoli_GCA_009738455.1	Shigella_dysenteriae_GCF_022354085.1.fna.gz	ecoli_GCA_009738455.1.fasta	98.41	86.27	79.86	NZ_CP055055.1	CP046527.1
+ecoli_GCA_009738455.1	Shigella_sonnei_GCF_013374815.1.fna.gz	ecoli_GCA_009738455.1.fasta	97.97	87.75	74.51	NZ_CP055292.1	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_coli_GCF_000005845.2.fna.gz	ecoli_GCA_009738455.1.fasta	97.93	88.00	72.82	NC_000913.3	CP046527.1
+ecoli_GCA_009738455.1	Shigella_boydii_GCF_002290485.1.fna.gz	ecoli_GCA_009738455.1.fasta	97.89	83.96	72.23	NZ_NIYS01000094.1	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_coli_GCF_002741475.1.fna.gz	ecoli_GCA_009738455.1.fasta	97.75	84.11	74.26	NZ_CP024245.1	CP046527.1
+ecoli_GCA_009738455.1	Shigella_flexneri_GCF_000006925.2.fna.gz	ecoli_GCA_009738455.1.fasta	97.69	77.88	67.05	NC_004337.2	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_fergusonii_GCF_020097475.1.fna.gz	ecoli_GCA_009738455.1.fasta	91.97	50.64	41.94	NZ_CP083638.1	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_fergusonii_GCF_000026225.1.fna.gz	ecoli_GCA_009738455.1.fasta	91.65	50.95	42.18	NC_011740.1	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_albertii_GCF_000512125.1.fna.gz	ecoli_GCA_009738455.1.fasta	90.48	60.29	50.53	NZ_CP007025.1	CP046527.1
+ecoli_GCA_009738455.1	Escherichia_albertii_GCF_016904755.1.fna.gz	ecoli_GCA_009738455.1.fasta	90.33	61.66	50.92	NZ_CP070290.1	CP046527.1
+ecoli_GCA_023823105.1	Escherichia_coli_GCF_000005845.2.fna.gz	ecoli_GCA_023823105.1.fasta	97.46	88.16	81.12	NC_000913.3	CP090402.1
+ecoli_GCA_023823105.1	Shigella_sonnei_GCF_013374815.1.fna.gz	ecoli_GCA_023823105.1.fasta	97.33	86.81	81.96	NZ_CP055292.1	CP090402.1
+ecoli_GCA_023823105.1	Shigella_dysenteriae_GCF_022354085.1.fna.gz	ecoli_GCA_023823105.1.fasta	97.31	82.64	85.06	NZ_CP055055.1	CP090402.1
+ecoli_GCA_023823105.1	Shigella_flexneri_GCF_000006925.2.fna.gz	ecoli_GCA_023823105.1.fasta	97.30	76.83	73.54	NC_004337.2	CP090402.1
+ecoli_GCA_023823105.1	Shigella_boydii_GCF_002290485.1.fna.gz	ecoli_GCA_023823105.1.fasta	97.25	84.13	80.47	NZ_NIYS01000094.1	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_coli_GCF_002741475.1.fna.gz	ecoli_GCA_023823105.1.fasta	97.21	83.53	82.00	NZ_CP024245.1	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_coli_GCF_000008865.2.fna.gz	ecoli_GCA_023823105.1.fasta	97.19	75.05	83.23	NC_002695.2	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_fergusonii_GCF_000026225.1.fna.gz	ecoli_GCA_023823105.1.fasta	92.05	51.40	47.31	NC_011740.1	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_fergusonii_GCF_020097475.1.fna.gz	ecoli_GCA_023823105.1.fasta	91.90	50.94	46.91	NZ_CP083638.1	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_albertii_GCF_016904755.1.fna.gz	ecoli_GCA_023823105.1.fasta	90.16	61.25	56.24	NZ_CP070290.1	CP090402.1
+ecoli_GCA_023823105.1	Escherichia_albertii_GCF_000512125.1.fna.gz	ecoli_GCA_023823105.1.fasta	90.02	59.13	55.11	NZ_CP007025.1	CP090402.1
+kleb_GCF_000240185.1	Klebsiella_pneumoniae_GCF_000240185.1.fna.gz	kleb_GCF_000240185.1.fasta	100.00	100.00	100.00	NC_016845.1	NC_016845.1
+kleb_GCF_000240185.1	Klebsiella_pneumoniae_GCF_022869665.1.fna.gz	kleb_GCF_000240185.1.fasta	99.13	86.69	84.88	NZ_CP064368.1	NC_016845.1
+kleb_GCF_000240185.1	Klebsiella_pneumoniae_GCF_022699345.1.fna.gz	kleb_GCF_000240185.1.fasta	98.92	79.63	85.14	NZ_CP093854.1	NC_016845.1
+kleb_GCF_000240185.1	Klebsiella_variicola_GCF_009648975.1.fna.gz	kleb_GCF_000240185.1.fasta	94.54	80.87	78.79	NZ_CP045783.1	NC_016845.1
+kleb_GCF_000240185.1	Klebsiella_quasipneumoniae_GCF_016415705.1.fna.gz	kleb_GCF_000240185.1.fasta	93.91	81.05	76.90	NZ_CP065838.1	NC_016845.1
+kleb_GCF_000240185.1	Klebsiella_quasipneumoniae_GCF_020099175.1.fna.gz	kleb_GCF_000240185.1.fasta	93.89	80.31	77.71	NZ_CP083633.1	NC_016845.1
+kleb_GCF_003812925.1	Klebsiella_oxytoca_GCF_003812925.1.fna.gz	kleb_GCF_003812925.1.fasta	100.00	100.00	100.00	NZ_CP033844.1	NZ_CP033844.1
+kleb_GCF_003812925.1	Klebsiella_michiganensis_GCF_015139575.1.fna.gz	kleb_GCF_003812925.1.fasta	92.74	74.40	76.46	NZ_AP022547.1	NZ_CP033844.1
+kleb_GCF_003812925.1	Klebsiella_pasteurii_GCF_018139045.1.fna.gz	kleb_GCF_003812925.1.fasta	91.47	73.59	73.99	NZ_CP073236.1	NZ_CP033844.1
+kleb_GCF_015139575.1	Klebsiella_michiganensis_GCF_015139575.1.fna.gz	kleb_GCF_015139575.1.fasta	100.00	100.00	100.00	NZ_AP022547.1	NZ_AP022547.1
+kleb_GCF_015139575.1	Klebsiella_pasteurii_GCF_018139045.1.fna.gz	kleb_GCF_015139575.1.fasta	94.04	81.87	80.09	NZ_CP073236.1	NZ_AP022547.1
+kleb_GCF_015139575.1	Klebsiella_oxytoca_GCF_003812925.1.fna.gz	kleb_GCF_015139575.1.fasta	92.74	76.46	74.40	NZ_CP033844.1	NZ_AP022547.1
+legionella_GCA_001753085.1	Legionella_pneumophila_GCF_001753085.1.fna.gz	legionella_GCA_001753085.1.fasta	100.00	100.00	100.00	NZ_CP015941.1	CP015941.1
+myco_GCF_000195955.2	Mycobacterium_tuberculosis_GCF_000195955.2.fna.gz	myco_GCF_000195955.2.fasta	100.00	100.00	100.00	NC_000962.3	NC_000962.3
+ralstonia_GCF_021173085.1	Ralstonia_pickettii_GCF_902374465.1.fna.gz	ralstonia_GCF_021173085.1.fasta	91.54	69.85	69.12	NZ_CABKQE010000001.1	NZ_CP076413.1
+salm_GCA_001652385.2	Salmonella_enterica_GCF_000006945.2.fna.gz	salm_GCA_001652385.2.fasta	99.64	96.15	96.56	NC_003197.2	CP075141.1
+salm_GCA_001652385.2	Salmonella_enterica_GCA_011388235.1.fna.gz	salm_GCA_001652385.2.fasta	98.90	95.08	89.74	CP035639.1	CP075141.1
+salm_GCA_001652385.2	Salmonella_enterica_GCA_013588055.1.fna.gz	salm_GCA_001652385.2.fasta	90.33	66.81	60.17	CP045914.1	CP075141.1
+salm_GCA_001652385.2	Salmonella_bongori_GCF_000439255.1.fna.gz	salm_GCA_001652385.2.fasta	90.16	63.00	60.99	NC_021870.1	CP075141.1
+salm_GCA_013344545.1	Salmonella_enterica_GCA_011388235.1.fna.gz	salm_GCA_013344545.1.fasta	98.75	93.10	85.99	CP035639.1	AP020332.1
+salm_GCA_013344545.1	Salmonella_enterica_GCF_000006945.2.fna.gz	salm_GCA_013344545.1.fasta	98.58	88.47	86.95	NC_003197.2	AP020332.1
+salm_GCA_013344545.1	Salmonella_enterica_GCA_013588055.1.fna.gz	salm_GCA_013344545.1.fasta	90.48	67.36	59.36	CP045914.1	AP020332.1
+salm_GCA_013344545.1	Salmonella_bongori_GCF_000439255.1.fna.gz	salm_GCA_013344545.1.fasta	90.08	63.08	59.77	NC_021870.1	AP020332.1
+salm_GCA_019710395.3	Salmonella_enterica_GCF_000006945.2.fna.gz	salm_GCA_019710395.3.fasta	99.93	95.02	93.74	NC_003197.2	CP081189.2
+salm_GCA_019710395.3	Salmonella_enterica_GCA_011388235.1.fna.gz	salm_GCA_019710395.3.fasta	98.86	94.33	87.46	CP035639.1	CP081189.2
+salm_GCA_019710395.3	Salmonella_bongori_GCF_000439255.1.fna.gz	salm_GCA_019710395.3.fasta	90.33	62.74	59.67	NC_021870.1	CP081189.2
+salm_GCA_019710395.3	Salmonella_enterica_GCA_013588055.1.fna.gz	salm_GCA_019710395.3.fasta	90.33	66.12	58.49	CP045914.1	CP081189.2
+strep1_GCA_001412635.1	Streptococcus_anginosus_GCF_001412635.1.fna.gz	strep1_GCA_001412635.1.fasta	100.00	99.99	99.99	NZ_CP012805.1	CP012805.1
+strep1_GCA_016724885.1	Streptococcus_dysgalactiae_GCF_016724885.1.fna.gz	strep1_GCA_016724885.1.fasta	100.00	99.99	99.99	NZ_CP068057.1	CP068057.1
+strep1_GCA_016724885.1	Streptococcus_pyogenes_GCF_900475035.1.fna.gz	strep1_GCA_016724885.1.fasta	88.47	37.17	30.18	NZ_LS483338.1	CP068057.1
+strep1_GCA_016724885.1	Streptococcus_pyogenes_GCF_002055535.1.fna.gz	strep1_GCA_016724885.1.fasta	88.42	34.74	30.92	NZ_LN831034.1	CP068057.1
+strep1_GCA_900475035.1	Streptococcus_pyogenes_GCF_900475035.1.fna.gz	strep1_GCA_900475035.1.fasta	100.00	100.00	100.00	NZ_LS483338.1	LS483338.1
+strep1_GCA_900475035.1	Streptococcus_pyogenes_GCF_002055535.1.fna.gz	strep1_GCA_900475035.1.fasta	98.92	86.91	95.29	NZ_LN831034.1	LS483338.1
+strep1_GCA_900475035.1	Streptococcus_dysgalactiae_GCF_016724885.1.fna.gz	strep1_GCA_900475035.1.fasta	88.47	30.18	37.17	NZ_CP068057.1	LS483338.1
+streppneumo_GCA_000221985.1	Streptococcus_pseudopneumoniae_GCF_000221985.1.fna.gz	streppneumo_GCA_000221985.1.fasta	100.00	99.94	99.94	NC_015875.1	CP002925.1
+streppneumo_GCA_000221985.1	Streptococcus_pneumoniae_GCF_002076835.1.fna.gz	streppneumo_GCA_000221985.1.fasta	94.25	66.91	65.65	NZ_CP020549.1	CP002925.1
+streppneumo_GCA_002076835.1	Streptococcus_pneumoniae_GCF_002076835.1.fna.gz	streppneumo_GCA_002076835.1.fasta	100.00	100.00	100.00	NZ_CP020549.1	CP020549.1
+streppneumo_GCA_002076835.1	Streptococcus_pseudopneumoniae_GCF_000221985.1.fna.gz	streppneumo_GCA_002076835.1.fasta	94.25	65.65	66.91	NC_015875.1	CP020549.1
+vibrio_GCA_002953375.1	Vibrio_fluvialis_GCF_009665355.1.fna.gz	vibrio_GCA_002953375.1.fasta	97.28	93.81	89.71	NZ_CP035779.1	CP014033.1
+vibrio_GCA_002953375.1	Vibrio_furnissii_GCF_009665335.1.fna.gz	vibrio_GCA_002953375.1.fasta	88.23	48.85	50.19	NZ_CP035696.1	CP014033.1
+vibrio_GCA_004355205.1	Vibrio_vulnificus_GCF_009665475.1.fna.gz	vibrio_GCA_004355205.1.fasta	98.20	89.83	87.77	NZ_CP035731.1	CP037931.1
+vibrio_GCA_004355205.1	Vibrio_vulnificus_GCF_002204915.1.fna.gz	vibrio_GCA_004355205.1.fasta	96.85	89.90	88.49	NZ_CP016321.1	CP037931.1
+vibrio_GCA_004355205.1	Vibrio_vulnificus_GCF_009665455.1.fna.gz	vibrio_GCA_004355205.1.fasta	95.11	84.79	81.80	NZ_CP035784.1	CP037931.1
+vibrio_GCA_009665315.1	Vibrio_harveyi_GCF_009665315.1.fna.gz	vibrio_GCA_009665315.1.fasta	100.00	100.00	100.00	NZ_CP035693.1	CP035693.1
+vibrio_GCA_009665515.2	Vibrio_cholerae_GCA_009665515.2.fna.gz	vibrio_GCA_009665515.2.fasta	100.00	100.00	100.00	CP038178.2	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_cholerae_GCF_000006745.1.fna.gz	vibrio_GCA_009665515.2.fasta	99.92	99.11	97.53	NC_002505.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_cholerae_GCF_000153785.1.fna.gz	vibrio_GCA_009665515.2.fasta	98.26	88.80	87.86	NZ_DS265352.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_cholerae_GCF_000736765.1.fna.gz	vibrio_GCA_009665515.2.fasta	98.22	90.67	85.35	NZ_JIDK01000001.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_cholerae_GCF_008369605.1.fna.gz	vibrio_GCA_009665515.2.fasta	98.18	87.30	88.15	NZ_CP043554.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_paracholerae_GCA_003311965.1.fna.gz	vibrio_GCA_009665515.2.fasta	96.05	85.18	80.95	QKKR01000020.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_metoecus_GCF_009665255.1.fna.gz	vibrio_GCA_009665515.2.fasta	90.56	55.15	53.55	NZ_CP035686.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_metoecus_GCF_009665275.1.fna.gz	vibrio_GCA_009665515.2.fasta	89.40	52.25	50.84	NZ_CP035688.1	CP038178.2
+vibrio_GCA_009665515.2	Vibrio_mimicus_GCF_009665195.1.fna.gz	vibrio_GCA_009665515.2.fasta	87.91	37.85	41.33	NZ_CP035682.1	CP038178.2
+vibrio_GCA_009763645.1	Vibrio_parahaemolyticus_GCF_000196095.1.fna.gz	vibrio_GCA_009763645.1.fasta	98.50	92.39	91.83	NC_004603.1	CP046808.1
+vibrio_GCA_009763645.1	Vibrio_parahaemolyticus_GCF_009665495.1.fna.gz	vibrio_GCA_009763645.1.fasta	98.26	89.52	92.96	NZ_CP035701.1	CP046808.1
+vibrio_GCA_009763645.1	Vibrio_alginolyticus_GCF_009665435.1.fna.gz	vibrio_GCA_009763645.1.fasta	87.65	34.96	34.57	NZ_CP035700.1	CP046808.1
+vibrio_GCA_009763645.1	Vibrio_alginolyticus_GCA_023650915.1.fna.gz	vibrio_GCA_009763645.1.fasta	87.50	36.10	35.78	CP098033.1	CP046808.1
+```
