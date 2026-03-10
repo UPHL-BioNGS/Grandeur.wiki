@@ -142,7 +142,6 @@ grandeur/
 │   ├── vibrio_GCA_009665315.1_amrfinder.txt
 │   ├── vibrio_GCA_009665515.2_amrfinder.txt
 │   └── vibrio_GCA_009763645.1_amrfinder.txt
-├── burkholderia_GCF_009586235.1_mlst_summary.txt
 ├── checkm2
 │   ├── 82300018-UT-M70330-230725
 │   │   ├── checkm2.log
@@ -405,7 +404,6 @@ grandeur/
 │   ├── SRR14634837_contigs.fa
 │   ├── SRR7738178_contigs.fa
 │   └── SRR7889058_contigs.fa
-├── cronobacter_GCF_001277215.2_mlst_summary.txt
 ├── drprg
 │   ├── drprg_summary.tsv
 │   └── myco_GCF_000195955.2
@@ -429,9 +427,6 @@ grandeur/
 │       ├── pandora_genotyped.vcf
 │       ├── pandora.log
 │       └── pandora.pangraph.gfa
-├── ecoli_GCA_003019175.1_mlst_summary.txt
-├── ecoli_GCA_009738455.1_mlst_summary.txt
-├── ecoli_GCA_023823105.1_mlst_summary.txt
 ├── elgato
 │   ├── elgato_summary.tsv
 │   └── legionella_GCA_001753085.1
@@ -497,6 +492,8 @@ grandeur/
 │   ├── SRR7889058_2_fastqc.html
 │   ├── SRR7889058_2_fastqc.zip
 │   └── SRR7889058_summary.csv
+├── grandeur_summary.tsv
+├── grandeur_summary.txt
 ├── kaptive
 │   ├── kaptive_summary.txt
 │   ├── vibrio_GCA_002953375.1_table.txt
@@ -514,9 +511,6 @@ grandeur/
 │   ├── vibrio_GCA_009763645.1_table.txt
 │   ├── vibrio_GCA_009763645.1_VibrioPara_Kaptivedb_K.txt
 │   └── vibrio_GCA_009763645.1_VibrioPara_Kaptivedb_O.txt
-├── kleb_GCF_000240185.1_mlst_summary.txt
-├── kleb_GCF_003812925.1_mlst_summary.txt
-├── kleb_GCF_015139575.1_mlst_summary.txt
 ├── kleborate
 │   ├── kleb_GCF_000240185.1
 │   │   ├── klebsiella_pneumo_complex_hAMRonization_output.txt
@@ -538,349 +532,348 @@ grandeur/
 │   ├── SRR14634837_kraken2_report.txt
 │   ├── SRR7738178_kraken2_report.txt
 │   └── SRR7889058_kraken2_report.txt
-├── legionella_GCA_001753085.1_mlst_summary.txt
 ├── logs
 │   ├── GRANDEUR:AVERAGE_NUCLEOTIDE_IDENTITY:SKANI_DIST
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:DE_NOVO_ALIGNMENT:FASTP
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:DE_NOVO_ALIGNMENT:SPADES
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:QUALITY_ASSESSMENT:AMRFINDER
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:QUALITY_ASSESSMENT:CHECKM2
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:QUALITY_ASSESSMENT:FASTQC
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:QUALITY_ASSESSMENT:PLASMIDFINDER
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:QUALITY_ASSESSMENT:QUAST
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:REPORT:MULTIQC
-│   │   └── GRANDEUR:REPORT:MULTIQC.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   └── GRANDEUR:REPORT:MULTIQC.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:DRPRG
-│   │   └── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   └── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:ELGATO
-│   │   └── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   └── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:EMMTYPER
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:KAPTIVE
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:KLEBORATE
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:MYKROBE
-│   │   └── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   └── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:NGMASTER
-│   │   └── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   └── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:PBPTYPER
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:SEQSERO2
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:SEQSERO2S
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:SEROTYPEFINDER
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:SUBTYPING:SHIGAPASS
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:TAXONOMIC_PROFILING:KRAKEN2
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   ├── GRANDEUR:TAXONOMIC_PROFILING:MASH_DIST
-│   │   ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│   │   └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│   │   ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│   │   └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 │   └── GRANDEUR:TAXONOMIC_PROFILING:SYLPH
-│       ├── 82300018-UT-M70330-230725.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── Acinetobacter_GCF_008632635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── burkholderia_GCF_009586235.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── cronobacter_GCF_001277215.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── ecoli_GCA_003019175.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── ecoli_GCA_009738455.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── ecoli_GCA_023823105.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── kleb_GCF_000240185.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── kleb_GCF_003812925.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── kleb_GCF_015139575.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── legionella_GCA_001753085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── myco_GCF_000195955.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── Neisseria_GCA_022869645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── Neisseria_GCF_005221285.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── Neisseria_GCF_005221305.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── ralstonia_GCF_021173085.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── salm_GCA_001652385.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── salm_GCA_013344545.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── salm_GCA_019710395.3.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── shinella_GCF_020883495.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR11725329.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR13643280.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR14436834.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR14634837.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR7738178.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── SRR7889058.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── strep1_GCA_001412635.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── strep1_GCA_016724885.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── strep1_GCA_900475035.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── streppneumo_GCA_000221985.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── streppneumo_GCA_002076835.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── vibrio_GCA_002953375.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── vibrio_GCA_004355205.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── vibrio_GCA_009665315.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       ├── vibrio_GCA_009665515.2.15640a7b-315e-43ad-b915-18e29c76ca42.log
-│       └── vibrio_GCA_009763645.1.15640a7b-315e-43ad-b915-18e29c76ca42.log
+│       ├── 82300018-UT-M70330-230725.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── Acinetobacter_GCF_008632635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── burkholderia_GCF_009586235.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── cronobacter_GCF_001277215.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── ecoli_GCA_003019175.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── ecoli_GCA_009738455.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── ecoli_GCA_023823105.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── kleb_GCF_000240185.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── kleb_GCF_003812925.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── kleb_GCF_015139575.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── legionella_GCA_001753085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── myco_GCF_000195955.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── Neisseria_GCA_022869645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── Neisseria_GCF_005221285.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── Neisseria_GCF_005221305.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── ralstonia_GCF_021173085.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── salm_GCA_001652385.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── salm_GCA_013344545.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── salm_GCA_019710395.3.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── shinella_GCF_020883495.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR11725329.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR13643280.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR14436834.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR14634837.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR7738178.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── SRR7889058.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── strep1_GCA_001412635.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── strep1_GCA_016724885.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── strep1_GCA_900475035.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── streppneumo_GCA_000221985.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── streppneumo_GCA_002076835.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── vibrio_GCA_002953375.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── vibrio_GCA_004355205.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── vibrio_GCA_009665315.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       ├── vibrio_GCA_009665515.2.bc5fa987-e46a-4702-903c-239617fc0eff.log
+│       └── vibrio_GCA_009763645.1.bc5fa987-e46a-4702-903c-239617fc0eff.log
 ├── mash
 │   ├── 82300018-UT-M70330-230725.mashdist.txt
 │   ├── 82300018-UT-M70330-230725.mashscreen.txt
@@ -961,7 +954,43 @@ grandeur/
 │   ├── meningotype_summary.tsv
 │   └── Neisseria_GCA_022869645.1.tsv
 ├── mlst
-│   └── mlst_summary.tsv
+│   ├── 82300018-UT-M70330-230725_mlst.txt
+│   ├── Acinetobacter_GCF_008632635.1_mlst.txt
+│   ├── burkholderia_GCF_009586235.1_mlst.txt
+│   ├── cronobacter_GCF_001277215.2_mlst.txt
+│   ├── ecoli_GCA_003019175.1_mlst.txt
+│   ├── ecoli_GCA_009738455.1_mlst.txt
+│   ├── ecoli_GCA_023823105.1_mlst.txt
+│   ├── kleb_GCF_000240185.1_mlst.txt
+│   ├── kleb_GCF_003812925.1_mlst.txt
+│   ├── kleb_GCF_015139575.1_mlst.txt
+│   ├── legionella_GCA_001753085.1_mlst.txt
+│   ├── mlst_summary.tsv
+│   ├── myco_GCF_000195955.2_mlst.txt
+│   ├── Neisseria_GCA_022869645.1_mlst.txt
+│   ├── Neisseria_GCF_005221285.1_mlst.txt
+│   ├── Neisseria_GCF_005221305.1_mlst.txt
+│   ├── ralstonia_GCF_021173085.1_mlst.txt
+│   ├── salm_GCA_001652385.2_mlst.txt
+│   ├── salm_GCA_013344545.1_mlst.txt
+│   ├── salm_GCA_019710395.3_mlst.txt
+│   ├── shinella_GCF_020883495.1_mlst.txt
+│   ├── SRR11725329_mlst.txt
+│   ├── SRR13643280_mlst.txt
+│   ├── SRR14436834_mlst.txt
+│   ├── SRR14634837_mlst.txt
+│   ├── SRR7738178_mlst.txt
+│   ├── SRR7889058_mlst.txt
+│   ├── strep1_GCA_001412635.1_mlst.txt
+│   ├── strep1_GCA_016724885.1_mlst.txt
+│   ├── strep1_GCA_900475035.1_mlst.txt
+│   ├── streppneumo_GCA_000221985.1_mlst.txt
+│   ├── streppneumo_GCA_002076835.1_mlst.txt
+│   ├── vibrio_GCA_002953375.1_mlst.txt
+│   ├── vibrio_GCA_004355205.1_mlst.txt
+│   ├── vibrio_GCA_009665315.1_mlst.txt
+│   ├── vibrio_GCA_009665515.2_mlst.txt
+│   └── vibrio_GCA_009763645.1_mlst.txt
 ├── multiqc
 │   ├── multiqc_data
 │   │   ├── checkm2-first-table.txt
@@ -1026,14 +1055,10 @@ grandeur/
 │   │   ├── quast_num_contigs.txt
 │   │   └── quast_table.txt
 │   └── multiqc_report.html
-├── myco_GCF_000195955.2_mlst_summary.txt
 ├── mykrobe
 │   ├── myco_GCF_000195955.2.csv
 │   ├── myco_GCF_000195955.2.json
 │   └── mykrobe_summary.csv
-├── Neisseria_GCA_022869645.1_mlst_summary.txt
-├── Neisseria_GCF_005221285.1_mlst_summary.txt
-├── Neisseria_GCF_005221305.1_mlst_summary.txt
 ├── ngmaster
 │   ├── Neisseria_GCA_022869645.1_ngmaster.csv
 │   └── ngmaster_summary.csv
@@ -1044,444 +1069,84 @@ grandeur/
 │   ├── streppneumo_GCA_002076835.1.tblastn.tsv
 │   └── streppneumo_GCA_002076835.1.tsv
 ├── pipeline_info
-│   ├── execution_report_2026-03-06_17-53-32.html
-│   ├── execution_timeline_2026-03-06_17-53-32.html
-│   ├── execution_trace_2026-03-06_17-53-32.txt
-│   └── pipeline_dag_2026-03-06_17-53-32.html
+│   ├── execution_report_2026-03-10_14-05-50.html
+│   ├── execution_timeline_2026-03-10_14-05-50.html
+│   ├── execution_trace_2026-03-10_14-05-50.txt
+│   └── pipeline_dag_2026-03-10_14-05-50.html
 ├── plasmidfinder
 │   ├── 82300018-UT-M70330-230725
-│   │   ├── results_82300018-UT-M70330-230725_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_82300018-UT-M70330-230725_plasmidfinder.json
 │   ├── Acinetobacter_GCF_008632635.1
-│   │   ├── results_Acinetobacter_GCF_008632635.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_Acinetobacter_GCF_008632635.1_plasmidfinder.json
 │   ├── burkholderia_GCF_009586235.1
-│   │   ├── results_burkholderia_GCF_009586235.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_burkholderia_GCF_009586235.1_plasmidfinder.json
 │   ├── cronobacter_GCF_001277215.2
-│   │   ├── results_cronobacter_GCF_001277215.2_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_cronobacter_GCF_001277215.2_plasmidfinder.json
 │   ├── ecoli_GCA_003019175.1
-│   │   ├── results_ecoli_GCA_003019175.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_ecoli_GCA_003019175.1_plasmidfinder.json
 │   ├── ecoli_GCA_009738455.1
-│   │   ├── results_ecoli_GCA_009738455.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_ecoli_GCA_009738455.1_plasmidfinder.json
 │   ├── ecoli_GCA_023823105.1
-│   │   ├── results_ecoli_GCA_023823105.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_ecoli_GCA_023823105.1_plasmidfinder.json
 │   ├── kleb_GCF_000240185.1
-│   │   ├── results_kleb_GCF_000240185.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_kleb_GCF_000240185.1_plasmidfinder.json
 │   ├── kleb_GCF_003812925.1
-│   │   ├── results_kleb_GCF_003812925.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_kleb_GCF_003812925.1_plasmidfinder.json
 │   ├── kleb_GCF_015139575.1
-│   │   ├── results_kleb_GCF_015139575.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_kleb_GCF_015139575.1_plasmidfinder.json
 │   ├── legionella_GCA_001753085.1
-│   │   ├── results_legionella_GCA_001753085.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_legionella_GCA_001753085.1_plasmidfinder.json
 │   ├── myco_GCF_000195955.2
-│   │   ├── results_myco_GCF_000195955.2_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_myco_GCF_000195955.2_plasmidfinder.json
 │   ├── Neisseria_GCA_022869645.1
-│   │   ├── results_Neisseria_GCA_022869645.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_Neisseria_GCA_022869645.1_plasmidfinder.json
 │   ├── Neisseria_GCF_005221285.1
-│   │   ├── results_Neisseria_GCF_005221285.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_Neisseria_GCF_005221285.1_plasmidfinder.json
 │   ├── Neisseria_GCF_005221305.1
-│   │   ├── results_Neisseria_GCF_005221305.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_Neisseria_GCF_005221305.1_plasmidfinder.json
 │   ├── plasmidfinder_result.json
 │   ├── ralstonia_GCF_021173085.1
-│   │   ├── results_ralstonia_GCF_021173085.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_ralstonia_GCF_021173085.1_plasmidfinder.json
 │   ├── salm_GCA_001652385.2
-│   │   ├── results_salm_GCA_001652385.2_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_salm_GCA_001652385.2_plasmidfinder.json
 │   ├── salm_GCA_013344545.1
-│   │   ├── results_salm_GCA_013344545.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_salm_GCA_013344545.1_plasmidfinder.json
 │   ├── salm_GCA_019710395.3
-│   │   ├── results_salm_GCA_019710395.3_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_salm_GCA_019710395.3_plasmidfinder.json
 │   ├── shinella_GCF_020883495.1
-│   │   ├── results_shinella_GCF_020883495.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_shinella_GCF_020883495.1_plasmidfinder.json
 │   ├── SRR11725329
-│   │   ├── results_SRR11725329_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR11725329_plasmidfinder.json
 │   ├── SRR13643280
-│   │   ├── results_SRR13643280_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR13643280_plasmidfinder.json
 │   ├── SRR14436834
-│   │   ├── results_SRR14436834_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR14436834_plasmidfinder.json
 │   ├── SRR14634837
-│   │   ├── results_SRR14634837_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR14634837_plasmidfinder.json
 │   ├── SRR7738178
-│   │   ├── results_SRR7738178_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR7738178_plasmidfinder.json
 │   ├── SRR7889058
-│   │   ├── results_SRR7889058_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_SRR7889058_plasmidfinder.json
 │   ├── strep1_GCA_001412635.1
-│   │   ├── results_strep1_GCA_001412635.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_strep1_GCA_001412635.1_plasmidfinder.json
 │   ├── strep1_GCA_016724885.1
-│   │   ├── results_strep1_GCA_016724885.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_strep1_GCA_016724885.1_plasmidfinder.json
 │   ├── strep1_GCA_900475035.1
-│   │   ├── results_strep1_GCA_900475035.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_strep1_GCA_900475035.1_plasmidfinder.json
 │   ├── streppneumo_GCA_000221985.1
-│   │   ├── results_streppneumo_GCA_000221985.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_streppneumo_GCA_000221985.1_plasmidfinder.json
 │   ├── streppneumo_GCA_002076835.1
-│   │   ├── results_streppneumo_GCA_002076835.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_streppneumo_GCA_002076835.1_plasmidfinder.json
 │   ├── vibrio_GCA_002953375.1
-│   │   ├── results_vibrio_GCA_002953375.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_vibrio_GCA_002953375.1_plasmidfinder.json
 │   ├── vibrio_GCA_004355205.1
-│   │   ├── results_vibrio_GCA_004355205.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_vibrio_GCA_004355205.1_plasmidfinder.json
 │   ├── vibrio_GCA_009665315.1
-│   │   ├── results_vibrio_GCA_009665315.1_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_vibrio_GCA_009665315.1_plasmidfinder.json
 │   ├── vibrio_GCA_009665515.2
-│   │   ├── results_vibrio_GCA_009665515.2_plasmidfinder.json
-│   │   └── tmp
-│   │       ├── out_enterobacteriales.xml
-│   │       ├── out_Inc18.xml
-│   │       ├── out_NT_Rep.xml
-│   │       ├── out_Rep1.xml
-│   │       ├── out_Rep2.xml
-│   │       ├── out_Rep3.xml
-│   │       ├── out_RepA_N.xml
-│   │       ├── out_RepL.xml
-│   │       └── out_Rep_trans.xml
+│   │   └── results_vibrio_GCA_009665515.2_plasmidfinder.json
 │   └── vibrio_GCA_009763645.1
-│       ├── results_vibrio_GCA_009763645.1_plasmidfinder.json
-│       └── tmp
-│           ├── out_enterobacteriales.xml
-│           ├── out_Inc18.xml
-│           ├── out_NT_Rep.xml
-│           ├── out_Rep1.xml
-│           ├── out_Rep2.xml
-│           ├── out_Rep3.xml
-│           ├── out_RepA_N.xml
-│           ├── out_RepL.xml
-│           └── out_Rep_trans.xml
+│       └── results_vibrio_GCA_009763645.1_plasmidfinder.json
 ├── quast
 │   ├── 82300018-UT-M70330-230725_quast_report.tsv
 │   ├── Acinetobacter_GCF_008632635.1_quast_report.tsv
@@ -1521,10 +1186,6 @@ grandeur/
 │   ├── vibrio_GCA_009665315.1_quast_report.tsv
 │   ├── vibrio_GCA_009665515.2_quast_report.tsv
 │   └── vibrio_GCA_009763645.1_quast_report.tsv
-├── ralstonia_GCF_021173085.1_mlst_summary.txt
-├── salm_GCA_001652385.2_mlst_summary.txt
-├── salm_GCA_013344545.1_mlst_summary.txt
-├── salm_GCA_019710395.3_mlst_summary.txt
 ├── seqsero2
 │   ├── salm_GCA_001652385.2
 │   │   ├── SeqSero_log.txt
@@ -1609,7 +1270,6 @@ grandeur/
 │   │   └── ShigaPass_summary.csv
 │   └── SRR7738178
 │       └── ShigaPass_summary.csv
-├── shinella_GCF_020883495.1_mlst_summary.txt
 ├── skani
 │   ├── 82300018-UT-M70330-230725_skani.tsv
 │   ├── Acinetobacter_GCF_008632635.1_skani.tsv
@@ -1771,436 +1431,50 @@ grandeur/
 │       ├── scaffolds.paths
 │       ├── spades.log
 │       └── warnings.log
-├── SRR11725329_mlst_summary.txt
-├── SRR13643280_mlst_summary.txt
-├── SRR14436834_mlst_summary.txt
-├── SRR14634837_mlst_summary.txt
-├── SRR7738178_mlst_summary.txt
-├── SRR7889058_mlst_summary.txt
-├── strep1_GCA_001412635.1_mlst_summary.txt
-├── strep1_GCA_016724885.1_mlst_summary.txt
-├── strep1_GCA_900475035.1_mlst_summary.txt
-├── streppneumo_GCA_000221985.1_mlst_summary.txt
-├── streppneumo_GCA_002076835.1_mlst_summary.txt
 ├── summary
+│   ├── grandeur_extended_summary.tsv
+│   ├── grandeur_extended_summary.txt
 │   ├── software_versions_mqc.yml
 │   ├── software_versions.yml
 │   └── sylph_download_summary.tsv
-├── sylph
-│   ├── 82300018-UT-M70330-230725_sylph.tsv
-│   ├── Acinetobacter_GCF_008632635.1_sylph.tsv
-│   ├── burkholderia_GCF_009586235.1_sylph.tsv
-│   ├── cronobacter_GCF_001277215.2_sylph.tsv
-│   ├── ecoli_GCA_003019175.1_sylph.tsv
-│   ├── ecoli_GCA_009738455.1_sylph.tsv
-│   ├── ecoli_GCA_023823105.1_sylph.tsv
-│   ├── kleb_GCF_000240185.1_sylph.tsv
-│   ├── kleb_GCF_003812925.1_sylph.tsv
-│   ├── kleb_GCF_015139575.1_sylph.tsv
-│   ├── legionella_GCA_001753085.1_sylph.tsv
-│   ├── myco_GCF_000195955.2_sylph.tsv
-│   ├── Neisseria_GCA_022869645.1_sylph.tsv
-│   ├── Neisseria_GCF_005221285.1_sylph.tsv
-│   ├── Neisseria_GCF_005221305.1_sylph.tsv
-│   ├── ralstonia_GCF_021173085.1_sylph.tsv
-│   ├── salm_GCA_001652385.2_sylph.tsv
-│   ├── salm_GCA_013344545.1_sylph.tsv
-│   ├── salm_GCA_019710395.3_sylph.tsv
-│   ├── shinella_GCF_020883495.1_sylph.tsv
-│   ├── SRR11725329_sylph.tsv
-│   ├── SRR13643280_sylph.tsv
-│   ├── SRR14436834_sylph.tsv
-│   ├── SRR14634837_sylph.tsv
-│   ├── SRR7738178_sylph.tsv
-│   ├── SRR7889058_sylph.tsv
-│   ├── strep1_GCA_001412635.1_sylph.tsv
-│   ├── strep1_GCA_016724885.1_sylph.tsv
-│   ├── strep1_GCA_900475035.1_sylph.tsv
-│   ├── streppneumo_GCA_000221985.1_sylph.tsv
-│   ├── streppneumo_GCA_002076835.1_sylph.tsv
-│   ├── sylph_summary.tsv
-│   ├── vibrio_GCA_002953375.1_sylph.tsv
-│   ├── vibrio_GCA_004355205.1_sylph.tsv
-│   ├── vibrio_GCA_009665315.1_sylph.tsv
-│   ├── vibrio_GCA_009665515.2_sylph.tsv
-│   └── vibrio_GCA_009763645.1_sylph.tsv
-
-
-
-grandeur/
-├── grandeur_summary.tsv
-├── grandeur_summary.txt                                                           # a table with a summary from all the serotyping and QC tools
-├── contigs
-│   └── sample_contigs.fa                                                          # fasta file of contigs
-├── amrfinder
-│   ├── amrfinderplus.txt
-│   └── sample_amrfinder.txt
-├── datasets
-│   ├── Organism_specific_genomes.csv
-│   └── datasets_summary.csv
-├── emmtyper
-├── fastani
-│   ├── fastani.out
-│   └── sample.txt
-├── fastani
-│   ├── fastani_summary.csv
-│   ├── sample.txt
-│   └── sample.txt.matrix
-├── fastp
-│   ├── sample_fastp.html
-│   ├── sample_fastp.json
-│   ├── sample_fastp_R1.fastq.gz
-│   └── sample_fastp_R2.fastq.gz
-├── fastqc
-│   ├── sample_fastqc.html
-│   ├── sample_fastqc.zip
-│   ├── sample_fastqc.html
-│   └── sample_fastqc.zip
-├── flag
-│   ├── flag_summary.csv
-│   └── sample_flag.csv
-├── gff
-│   └── sample.gff                                                                 # gff file created by prokka
-├── grandeur_results.tsv                                                           # summary file
-├── iqtree2
-│   ├── iqtree.ckp.gz
-│   ├── iqtree.contree                                                             # treefile without node values
-│   ├── iqtree.iqtree
-│   ├── iqtree.log
-│   ├── iqtree.splits.nex
-│   └── iqtree.treefile
-├── kleborate
-│   ├── sample_results.txt
-│   └── kleborate_results.txt                                                      # klebsiella hypervirulence scoring
-├── kraken2
-│   └── sample_kraken2_report.txt
-├── legsta
-├── logs
-├── mash
-│   ├── sample_mashdist.txt                                                        # mash distances
-│   └── sample.msh
-├── mlst
-│   ├── sample_mlst.txt
-│   └── mlst_result.tsv                                                            # mlst of organism (if found)
-├── multiqc
-│   ├── multiqc_data
-│   │   └── *
-│   └── multiqc_report.html
-├── ncbi-AMRFinderplus
-│   ├── amrfinderplus.txt
-│   └── sample_amrfinder_plus.txt
-├── pbptyper
-├── plasmidfinder
-│   └── sample
-│       ├── data.json
-│       └── tmp
-│           ├── out_enterobacteriaceae.xml
-│           ├── out_Inc18.xml
-│           ├── out_NT_Rep.xml
-│           ├── out_Rep1.xml
-│           ├── out_Rep2.xml
-│           ├── out_Rep3.xml
-│           ├── out_RepA_N.xml
-│           ├── out_RepL.xml
-│           └── out_Rep_trans.xml
-├── prokka                                                                         # optional, but may save time by pre-generating gff files
-│   └── sample
-│       ├── sample.err
-│       ├── sample.faa
-│       ├── sample.ffn
-│       ├── sample.fna
-│       ├── sample.fsa
-│       ├── sample.gbk
-│       ├── sample.gff                                                             # annotated contig file that can be used via roary
-│       ├── sample.log
-│       ├── sample.sqn
-│       ├── sample.tbl
-│       ├── sample.tsv
-│       └── sample.txt
-├── quast
-│   ├── sample
-│   │   ├── basic_stats
-│   │   │   ├── cumulative_plot.pdf
-│   │   │   ├── GC_content_plot.pdf
-│   │   │   ├── sample_GC_content_plot.pdf
-│   │   │   └── Nx_plot.pdf
-│   │   ├── icarus.html
-│   │   ├── icarus_viewers
-│   │   │   └── contig_size_viewer.html
-│   │   ├── quast.log
-│   │   ├── report.html
-│   │   ├── report.pdf
-│   │   ├── report.tex
-│   │   ├── report.tsv
-│   │   ├── report.txt
-│   │   ├── transposed_report.tex
-│   │   ├── transposed_report.tsv
-│   │   └── transposed_report.txt
-│   └── report.tsv                                                               # QC for contigs
-├── roary
-│   ├── accessory_binary_genes.fa
-│   ├── accessory_binary_genes.fa.newick
-│   ├── accessory_graph.dot
-│   ├── accessory.header.embl
-│   ├── accessory.tab
-│   ├── blast_identity_frequency.Rtab
-│   ├── clustered_proteins
-│   ├── core_accessory_graph.dot
-│   ├── core_accessory.header.embl
-│   ├── core_accessory.tab
-│   ├── core_alignment_header.embl
-│   ├── core_gene_alignment.aln                                                 # core genome alignment
-│   ├── fixed_input_files
-│   │   └── sample.gff
-│   ├── gene_presence_absence.csv
-│   ├── gene_presence_absence.Rtab
-│   ├── number_of_conserved_genes.Rtab
-│   ├── number_of_genes_in_pan_genome.Rtab
-│   ├── number_of_new_genes.Rtab
-│   ├── number_of_unique_genes.Rtab
-│   ├── pan_genome_reference.fa
-│   └── summary_statistics.txt                                                 # important file with the number of genes involved in core genome
-├── seqsero2
-│   ├── sample
-│   │   ├── sample_H_and_O_and_specific_genes.fasta_mem.fasta
-│   │   ├── blasted_output.xml
-│   │   ├── data_log.txt
-│   │   ├── Extracted_antigen_alleles.fasta
-│   │   ├── SeqSero_log.txt
-│   │   ├── SeqSero_result.tsv
-│   │   └── SeqSero_result.txt
-│   └── SeqSero_result.tsv                                                       # Salmonella serotypes
-├── serotypefinder
-│   └── sample
-│       ├── data.json
-│       ├── Hit_in_genome_seq.fsa
-│       ├── results_tab.tsv                                                      # E. coli serotypes
-│       ├── results.txt
-│       ├── Serotype_allele_seq.fsa
-│       └── tmp
-│           ├── out_H_type.xml
-│           └── out_O_type.xml
-├── shigatyper                                                                                 # Shigatyper serotypes
-│   ├── shigatyper_results.txt
-│   └── sample_shigatyper.tsv                  
-├── size
-│   ├── size_results.csv
-│   └── sample_size.csv
-├── spades
-│   └── sample
-│       ├── assembly_graph_after_simplification.gfa
-│       ├── assembly_graph.fastg
-│       ├── assembly_graph_with_scaffolds.gfa
-│       ├── before_rr.fasta
-│       ├── contigs.fasta
-│       ├── contigs.paths
-│       ├── dataset.info
-│       ├── input_dataset.yaml
-│       ├── K127
-│       │   ├── assembly_graph_after_simplification.gfa
-│       │   ├── assembly_graph.fastg
-│       │   ├── assembly_graph_with_scaffolds.gfa
-│       │   ├── before_rr.fasta
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final_contigs.fasta
-│       │   ├── final_contigs.paths
-│       │   ├── final.lib_data
-│       │   ├── path_extend
-│       │   ├── scaffolds.fasta
-│       │   └── scaffolds.paths
-│       ├── K21
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final.lib_data
-│       │   └── simplified_contigs
-│       │       ├── contigs_info
-│       │       ├── contigs.off
-│       │       └── contigs.seq
-│       ├── K33
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final.lib_data
-│       │   └── simplified_contigs
-│       │       ├── contigs_info
-│       │       ├── contigs.off
-│       │       └── contigs.seq
-│       ├── K55
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final.lib_data
-│       │   └── simplified_contigs
-│       │       ├── contigs_info
-│       │       ├── contigs.off
-│       │       └── contigs.seq
-│       ├── K77
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final.lib_data
-│       │   └── simplified_contigs
-│       │       ├── contigs_info
-│       │       ├── contigs.off
-│       │       └── contigs.seq
-│       ├── K99
-│       │   ├── configs
-│       │   │   ├── careful_mda_mode.info
-│       │   │   ├── careful_mode.info
-│       │   │   ├── config.info
-│       │   │   ├── construction.info
-│       │   │   ├── detail_info_printer.info
-│       │   │   ├── distance_estimation.info
-│       │   │   ├── hmm_mode.info
-│       │   │   ├── isolate_mode.info
-│       │   │   ├── large_genome_mode.info
-│       │   │   ├── mda_mode.info
-│       │   │   ├── meta_mode.info
-│       │   │   ├── metaplasmid_mode.info
-│       │   │   ├── metaviral_mode.info
-│       │   │   ├── moleculo_mode.info
-│       │   │   ├── pe_params.info
-│       │   │   ├── plasmid_mode.info
-│       │   │   ├── rna_mode.info
-│       │   │   ├── rnaviral_mode.info
-│       │   │   ├── simplification.info
-│       │   │   ├── toy.info
-│       │   │   └── tsa.info
-│       │   ├── final.lib_data
-│       │   └── simplified_contigs
-│       │       ├── contigs_info
-│       │       ├── contigs.off
-│       │       └── contigs.seq
-│       ├── misc
-│       │   └── broken_scaffolds.fasta
-│       ├── params.txt
-│       ├── pipeline_state
-│       │   ├── stage_0_before_start
-│       │   ├── stage_10_bs
-│       │   ├── stage_11_terminate
-│       │   ├── stage_1_as_start
-│       │   ├── stage_2_k21
-│       │   ├── stage_3_k33
-│       │   ├── stage_4_k55
-│       │   ├── stage_5_k77
-│       │   ├── stage_6_k99
-│       │   ├── stage_7_k127
-│       │   ├── stage_8_copy_files
-│       │   └── stage_9_as_finish
-│       ├── run_spades.sh
-│       ├── run_spades.yaml
-│       ├── scaffolds.fasta
-│       ├── scaffolds.paths
-│       ├── spades.log
-│       └── tmp
-├── snp-dists
-│   ├── roary_metrics_mqc.csv
-│   ├── SNP_matrix_mqc.png
-│   ├── SNP_matrix.pdf
-│   ├── SNP_matrix.png                      # image of SNP matrix
-│   ├── snp_matrix.txt                      # SNP matrix counting the number of SNPs that each sample differs by
-│   └── snp_matrix_with_qc.txt              # SNP matrix with QC information
-└── summary
-    ├── grandeur_extended_summary.tsv
-    └── grandeur_extended_summary.txt
+└── sylph
+    ├── 82300018-UT-M70330-230725_sylph.tsv
+    ├── Acinetobacter_GCF_008632635.1_sylph.tsv
+    ├── burkholderia_GCF_009586235.1_sylph.tsv
+    ├── cronobacter_GCF_001277215.2_sylph.tsv
+    ├── ecoli_GCA_003019175.1_sylph.tsv
+    ├── ecoli_GCA_009738455.1_sylph.tsv
+    ├── ecoli_GCA_023823105.1_sylph.tsv
+    ├── kleb_GCF_000240185.1_sylph.tsv
+    ├── kleb_GCF_003812925.1_sylph.tsv
+    ├── kleb_GCF_015139575.1_sylph.tsv
+    ├── legionella_GCA_001753085.1_sylph.tsv
+    ├── myco_GCF_000195955.2_sylph.tsv
+    ├── Neisseria_GCA_022869645.1_sylph.tsv
+    ├── Neisseria_GCF_005221285.1_sylph.tsv
+    ├── Neisseria_GCF_005221305.1_sylph.tsv
+    ├── ralstonia_GCF_021173085.1_sylph.tsv
+    ├── salm_GCA_001652385.2_sylph.tsv
+    ├── salm_GCA_013344545.1_sylph.tsv
+    ├── salm_GCA_019710395.3_sylph.tsv
+    ├── shinella_GCF_020883495.1_sylph.tsv
+    ├── SRR11725329_sylph.tsv
+    ├── SRR13643280_sylph.tsv
+    ├── SRR14436834_sylph.tsv
+    ├── SRR14634837_sylph.tsv
+    ├── SRR7738178_sylph.tsv
+    ├── SRR7889058_sylph.tsv
+    ├── strep1_GCA_001412635.1_sylph.tsv
+    ├── strep1_GCA_016724885.1_sylph.tsv
+    ├── strep1_GCA_900475035.1_sylph.tsv
+    ├── streppneumo_GCA_000221985.1_sylph.tsv
+    ├── streppneumo_GCA_002076835.1_sylph.tsv
+    ├── sylph_summary.tsv
+    ├── vibrio_GCA_002953375.1_sylph.tsv
+    ├── vibrio_GCA_004355205.1_sylph.tsv
+    ├── vibrio_GCA_009665315.1_sylph.tsv
+    ├── vibrio_GCA_009665515.2_sylph.tsv
+    └── vibrio_GCA_009763645.1_sylph.tsv
              
 ```
 
