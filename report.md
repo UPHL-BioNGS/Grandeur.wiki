@@ -7,6 +7,17 @@ It is helpful to have a small simple file with a summary of information. This fi
 
 If you are using nextflow tower to run this workflow (not using -with-tower on the command line), these files _should_ appear in the reports section.
 
+
+```
+grandeur_summary.tsv
+grandeur_summary.txt
+summary/
+├── grandeur_extended_summary.tsv
+├── grandeur_extended_summary.txt
+├── software_versions_mqc.yml
+└── software_versions.yml
+```
+
 ## Coverage estimates
 
 Coverage is likely the most important output from this subworkflow, and is dependent on the number of reads, the length of the reads, and the size of the genome in question. There is a json file with the expected sizes of each organism at [Grandeur/assets/genome_sizes.json](https://github.com/UPHL-BioNGS/Grandeur/blob/main/assets/genome_sizes.json), which is determined by the predicted organism. The end user can supply their own json file with `params.genome_sizes`. Please [submit an issue](https://github.com/UPHL-BioNGS/Grandeur/issues) if a genome size should be adjusted. 
@@ -30,26 +41,10 @@ The goal has been to add each analysis to MultiQC is some way - of which some lo
 
 The MultiQC_report.html file is located in '{params.outdir}/multiqc'.
 
-```mermaid
----
-MultiQC
----
-flowchart TD
-bbmap --> multiqc
-bbduk --> multiqc
-kraken2 --> multiqc
-fastqc --> multiqc
-fastp --> multiqc
-quast --> multiqc
-prokka --> multiqc
-A[custom files] --> mqc_prep
-mqc_prep --> multiqc
-versions --> multiqc
-```
-
 
 ## Relevant params with their default values:
 ```
 # used to designate some default values for genomes sizes
+# mostly for dev testing
 params.genome_sizes = "/path/to/genome_sizes.json"
 ```
