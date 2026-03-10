@@ -9,3 +9,12 @@ Grandeur is split into several subworkflows. Each subworkflow has its own wiki p
 - [PHYLOGENETIC_ANALYSIS](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis) (skipped by default, set params.msa = true)
 - [REPORT](https://github.com/UPHL-BioNGS/Grandeur/wiki/report)
 - [TEST](https://github.com/UPHL-BioNGS/Grandeur/wiki/test) (downloads files from ENA and NCBI)
+
+
+
+
+## Relevant params with their default values
+```
+# when true, will skip QUALITY_ASSESSMENT, AVERAGE_NUCLEOTIDE_IDENTITY, TAXONOMIC_PROFILING, SUBTYPING, and REPORT
+params.skip_extras = false
+```
