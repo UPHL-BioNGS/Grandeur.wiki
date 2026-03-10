@@ -12,13 +12,14 @@
   * [Example Use Cases](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples)
 
 * [Subworkflows](https://github.com/UPHL-BioNGS/Grandeur/wiki/subworkflows)
+  * [TEST](https://github.com/UPHL-BioNGS/Grandeur/wiki/test)
   * [DE_NOVO_ALIGNMENT](https://github.com/UPHL-BioNGS/Grandeur/wiki/de_novo_alignment)
   * [QUALITY_ASSESSMENT](https://github.com/UPHL-BioNGS/Grandeur/wiki/Quality-Assessment)
+  * [TAXONOMIC_PROFILING](https://github.com/UPHL-BioNGS/Grandeur/wiki/taxonomic_profiling)
   * [AVERAGE_NUCLEOTIDE_IDENTITY](https://github.com/UPHL-BioNGS/Grandeur/wiki/average_nucleotide_identity)
-  * [information](https://github.com/UPHL-BioNGS/Grandeur/wiki/information)
-  * [phylogenetic_analysis](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
-  * [report](https://github.com/UPHL-BioNGS/Grandeur/wiki/report)
-  * [test](https://github.com/UPHL-BioNGS/Grandeur/wiki/test)
+  * [SUBTYPING](https://github.com/UPHL-BioNGS/Grandeur/wiki/information)
+  * [PHYLOGENETIC_ANALYSIS](https://github.com/UPHL-BioNGS/Grandeur/wiki/phylogenetic_analysis)
+  * [REPORT](https://github.com/UPHL-BioNGS/Grandeur/wiki/report)
 
 * [Processes](https://github.com/UPHL-BioNGS/Grandeur/wiki/Processes)
   * [amrfinderplus](https://github.com/UPHL-BioNGS/Grandeur/wiki/amrfinder)
