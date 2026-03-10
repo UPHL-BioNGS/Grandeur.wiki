@@ -31,6 +31,6 @@ More information about CHECKM2 databases can be found on [another wiki page](htt
 - [AMRFINDER](https://github.com/UPHL-BioNGS/Grandeur/wiki/amrfinder)
 - [CHECKM2](https://github.com/UPHL-BioNGS/Grandeur/wiki/checkm2)
 - [FASTQC](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastqc)
-- [MLST](https://github.com/UPHL-BioNGS/Grandeur/wiki/mlst)'
+- [MLST](https://github.com/UPHL-BioNGS/Grandeur/wiki/mlst)
 - [PLASMIDFINDER](https://github.com/UPHL-BioNGS/Grandeur/wiki/plasmidfinder)
 - [QUAST](https://github.com/UPHL-BioNGS/Grandeur/wiki/quast)
