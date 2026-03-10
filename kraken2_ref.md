@@ -9,6 +9,30 @@ wget https://genome-idx.s3.amazonaws.com/kraken/k2_standard_08_GB_20251015.tar.g
 tar -zxvf k2_standard_08_GB_20251015.tar.gz
 ```
 
+This will unpack the following files
+```
+├── database100mers.kmer_distrib
+├── database150mers.kmer_distrib
+├── database200mers.kmer_distrib
+├── database250mers.kmer_distrib
+├── database300mers.kmer_distrib
+├── database50mers.kmer_distrib
+├── database75mers.kmer_distrib
+├── hash.k2d
+├── inspect.txt
+├── k2_standard_08_GB_20251015.tar.gz
+├── ktaxonomy.tsv
+├── library_report.tsv
+├── names.dmp
+├── nodes.dmp
+├── opts.k2d
+├── seqid2taxid.map
+├── taxo.k2d
+└── unmapped_accessions.txt
+```
+
+These files are not directly fed into GRANDEUR, instead the **directory** these are in is used instead.
+
 ## Using the KRAKEN2 database in GRANDEUR
 
 Using the kraken2_db parameter.
