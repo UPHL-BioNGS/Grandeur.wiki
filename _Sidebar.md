@@ -60,9 +60,10 @@
   * [spades](https://github.com/UPHL-BioNGS/Grandeur/wiki/spades)
 
 * [User supplied reference files and databases (optional)](https://github.com/UPHL-BioNGS/Grandeur/wiki/User-supplied-reference-files-and-databases)
-  * [blobtools](https://github.com/UPHL-BioNGS/Grandeur/wiki/blobtools_ref)
   * [mash](https://github.com/UPHL-BioNGS/Grandeur/wiki/mash)
-  * [fastani](https://github.com/UPHL-BioNGS/Grandeur/wiki/fastani)
+  * [skani](https://github.com/UPHL-BioNGS/Grandeur/wiki/references)
   * [kraken2](https://github.com/UPHL-BioNGS/Grandeur/wiki/kraken2_ref)
+  * [sylph](https://github.com/UPHL-BioNGS/Grandeur/wiki/sylph_db)
+  * [checkm2](https://github.com/UPHL-BioNGS/Grandeur/wiki/checkm2_database)
 
 * [FAQ](https://github.com/UPHL-BioNGS/Grandeur/wiki/FAQ)
