@@ -9,6 +9,6 @@ wget http://faust.compbio.cs.cmu.edu/sylph-stuff/gtdb-r226-c1000-dbv1.syldb
 ## Using the SYLPH database in GRANDEUR
 
 Using the sylph_db parameter.
-```
+```bash
 nextflow run UPHL-BioNGS/Grandeur --checkm2_db /path/to/extracted/CheckM2_database.dmnd
 ```
