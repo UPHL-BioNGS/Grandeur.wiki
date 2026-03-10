@@ -1,7 +1,10 @@
-Datasets
+# DATASETS_SUMMARY and DATASETS_DOWNLOAD
 
 About: |
 > NCBI Datasets is a new resource that lets you easily gather data from across NCBI databases.
+
+- `DATASETS_SUMMARY` uses datasets to get accession information from input taxons. This process is run for each taxon.
+- `DATASETS_DOWNLOAD` uses datasets to download fasta files from a collected list of accessions.
 
 Documentation : https://www.ncbi.nlm.nih.gov/datasets/docs/v2/getting_started/
 
