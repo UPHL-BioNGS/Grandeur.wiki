@@ -11,9 +11,9 @@ SKANI --> A["determine species"]
 A -- if S. pyogenes --> EMMTYPER
 A -- if S. pneumoniae --> PBPTYPER
 A -- if Legionella --> ELGATO
-A -- if Klebsiella --> KLEBORATE
-A -- if E. coli --> SEROTYPEFINDER
-A -- if E. coli --> SHIGAPASS
+A -- if Klebsiella or Escherichia --> KLEBORATE
+A -- if Escherichia --> SEROTYPEFINDER
+A -- if Escherichia --> SHIGAPASS
 A -- if Vibrio --> KAPTIVE
 A -- if Salmonella --> SEQSERO2
 A -- if Salmonella --> SEQSERO2S
