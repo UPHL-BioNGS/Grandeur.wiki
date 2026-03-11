@@ -14,7 +14,7 @@ A -- if Legionella --> ELGATO
 A -- if Klebsiella or Escherichia --> KLEBORATE
 A -- if Escherichia --> SEROTYPEFINDER
 A -- if Escherichia --> SHIGAPASS
-A -- if Vibrio --> KAPTIVE
+A -- if Vibrio or Acinetobacter --> KAPTIVE
 A -- if Salmonella --> SEQSERO2
 A -- if Salmonella --> SEQSERO2S
 A -- if Neisseria --> NGMASTER
