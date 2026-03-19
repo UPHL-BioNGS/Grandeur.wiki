@@ -10,6 +10,13 @@ Citation : http://www.iqtree.org/doc/Home#how-to-cite-iq-tree
 Directory tree:
 ```
 iqtree/
+├── iqtree_core_gene_alignment.ckp.gz
+├── iqtree_core_gene_alignment.contree
+├── iqtree_core_gene_alignment.iqtree
+├── iqtree_core_gene_alignment.log
+├── iqtree_core_gene_alignment.splits.nex
+├── iqtree_core_gene_alignment.treefile
+├── iqtree_core_gene_alignment.treefile.nwk
 ├── iqtree_ska_alignment.ckp.gz
 ├── iqtree_ska_alignment.contree
 ├── iqtree_ska_alignment.iqtree
@@ -17,6 +24,7 @@ iqtree/
 ├── iqtree_ska_alignment.splits.nex
 ├── iqtree_ska_alignment.treefile
 └── iqtree_ska_alignment.treefile.nwk
+
 ```
 
 Example files:
