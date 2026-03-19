@@ -10,7 +10,8 @@ Citation :
 Directory tree:
 ```
 snp-dists/
-└── snp_matrix.txt
+├── snpdists_core_gene_alignment.txt
+└── snpdists_ska_alignment.txt
 ```
 
 Example files:
