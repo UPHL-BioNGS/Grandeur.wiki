@@ -10,8 +10,10 @@ Citation :
 Directory tree:
 ```
 heatcluster/
-├── heatcluster.png
-└── sorted_matrix.csv
+├── heatcluster_snpdists_core_gene_alignment.png
+├── heatcluster_snpdists_core_gene_alignment_sorted.csv
+├── heatcluster_snpdists_ska_alignment.png
+└── heatcluster_snpdists_ska_alignment_sorted.csv
 ```
 
 Example files:
