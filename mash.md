@@ -7,13 +7,14 @@ The mash reference file `/db/RefSeqSketchesDefaults.msh` found in the [staphb/ma
 A more-current mash reference file prepared for Grandeur has been uploaded to [Zenodo](https://zenodo.org/record/7348463#.Y9galnbMJPY) and can be downloaded via a browser or from the command line with 
 
 ```bash
-wget https://zenodo.org/records/7348463/files/rep-genomes.msh
+wget https://zenodo.org/records/19211013/files/RefSeqSketches_234.msh.gz
+gzip -d RefSeqSketches_234.msh.gz
 ```
 
 ## Using the MASH database in GRANDEUR
 
 ```bash
-nextflow run UPHL-BioNGS/Grandeur --mash_db rep-genomes.msh
+nextflow run UPHL-BioNGS/Grandeur --mash_db RefSeqSketches_234.msh
 ```
 
 ## Creating a custom MASH database for GRANDEUR
