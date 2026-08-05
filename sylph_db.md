@@ -10,5 +10,5 @@ wget http://faust.compbio.cs.cmu.edu/sylph-stuff/gtdb-r226-c1000-dbv1.syldb
 
 Using the sylph_db parameter.
 ```bash
-nextflow run UPHL-BioNGS/Grandeur --checkm2_db /path/to/extracted/CheckM2_database.dmnd
+nextflow run UPHL-BioNGS/Grandeur --sylph_db /path/to/gtdb-r226-c1000-dbv1.syldb
 ```
