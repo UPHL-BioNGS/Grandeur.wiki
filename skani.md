@@ -5,7 +5,7 @@ About: |
 > 
 > skani uses an approximate mapping method without base-level alignment to get ANI. It is magnitudes faster than BLAST-based methods and almost as accurate.
 
-Of note, SKANI_SKETCH simply creates a sketch from all input reference files and does not publish any files. This can be adjusted in a config file. The resultant files are from SKANI_SKETCH.
+Of note, SKANI_SKETCH simply creates a sketch from all input reference files and does not publish any files. This can be adjusted in a config file. The resultant files are from SKANI_DIST.
 
 - https://github.com/bluenote-1577/skani
 
