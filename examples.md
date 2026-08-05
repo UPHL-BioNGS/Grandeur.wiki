@@ -11,7 +11,9 @@ nextflow run <workflow> --<name of param> <value of parameter>
 ```
 
 In a config file it looks like
-sample.config
+
+
+In a file named 'sample.config'
 ```
 params.<name of param> = '<value of parameter>'
 ```
