@@ -33,7 +33,6 @@ Table of contents:
 - [Example 9](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-9)
 - [Example 10](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-10)
 - [Example 11](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-11)
-- [Example 12](https://github.com/UPHL-BioNGS/Grandeur/wiki/examples#example-12)
 
 ## Example 1
 
@@ -172,33 +171,8 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
+
 ## Example 6
-
-What if there was the idea of using the fasta file from NCBI as the outgroup for iqtree2? This throws errors frequently as iqtree2 determines sample names independently of this workflow. In general, if the fasta file had a base filename of 'GCA_008632635.1.fna', the iqtree2_outgroup would be GCA_008632635.1.
-
-### Command line:
-```bash
-nextflow run UPHL-BioNGS/Grandeur -profile singularity,msa --fastas fastas --iqtree2_outgroup GCA_008632635.1
-```
-### Config file:
-
-sample.config
-```
-params.fastas                   = 'fastas'
-params.iqtree2_outgroup         = 'GCA_008632635.1'
-params.msa                      = true
-singularity.enabled             = true
-singularity.autoMounts          = true
-singularity.runOptions          = ''
-singularity.engineOptions       = ''
-singularity.cacheDir            = ''
-```
-Using the config file
-```bash
-nextflow run UPHL-BioNGS/Grandeur -c sample.config
-```
-
-## Example 7
 
 What if you have samples in a sample sheet and you'd like to use a Kraken2 database? Specifying a Kraken2 database in a directory named 'database' to use on reads specified by a sample sheet named 'sampleSheet.csv' using docker.
 
@@ -228,7 +202,7 @@ Using the config file
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-## Example 8
+## Example 7
 
 What about using a custom mash reference? Using a custom mash reference file named 'refseqv215_mash_reference.msh' and Kraken2 database in a directory named 'database' for fasta files in a directory named 'fastas' using singularity
 
@@ -253,7 +227,7 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 9
+## Example 8
 
 Adding a genome 'cool_genome.fasta' to the fastani references to be run with fasta files in a directory named 'contigs' including phylogenetic analysis and using singularity for container management
 ### Command line:
@@ -277,7 +251,7 @@ Using the config file
 ```bash
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
-## Example 10
+## Example 9
 
 Skipping all "non-essential" processes while creating a phylogenetic tree for some fastas in a directory named 'contigs' using singularity
 ### Command line:
@@ -305,7 +279,7 @@ Using the config file
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-## Example 11
+## Example 10
 
 What if there's an organism that need additional references for fastani? There is a param called 'current_datasets' that, when set to 'true', will look up each species from mash, kraken2 (optional), and blobtools (optional) and download the representative genome for each relevant species and use that with fastani. This requires an internet connection.
 
@@ -331,7 +305,7 @@ Using the config file
 nextflow run UPHL-BioNGS/Grandeur -c sample.config
 ```
 
-## Example 12
+## Example 11
 
 Changing where the final files are using a sample sheet and singularity
 
